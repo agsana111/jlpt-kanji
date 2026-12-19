@@ -39,6 +39,8 @@ export interface CardData {
   m: string;
   en: string[];
   ex: Example | null;
+  /** uses a kanji outside the jōyō list: JLPT writes the word in kana (綺麗 -> きれい) */
+  kana?: boolean;
 }
 
 export interface DeckData {

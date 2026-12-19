@@ -136,6 +136,9 @@ export function CardBack({ card, deck, progress, decks, onOpenCard, onOpenKanji 
       </div>
       <div className="reading">{card.r}</div>
       <div className="meaning">{card.m}</div>
+      {card.kana && (
+        <div className="kana-note">상용한자가 아닌 한자 · 시험엔 かな로 나와요. 읽기·뜻만 알면 앎</div>
+      )}
       <details className="en">
         <summary>영어 원문 뜻</summary>
         <ol>

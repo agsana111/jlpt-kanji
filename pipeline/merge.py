@@ -25,6 +25,10 @@ for _p in sorted(ROOT.glob("ko/n[0-9].json")) + [ROOT / "ko" / "life.json"]:
         continue
     ALL_HUN.update(json.load(open(_p, encoding="utf-8")).get("kanji", {}))
 BASE_CH = re.compile(r"[一-鿿々ヶ]")
+# jōyō kanji (kanji-data grade 1-6 school, 8 secondary). A word with any other kanji (綺麗 飴 嬉しい)
+# is written in kana on the JLPT, so its card says the kanji only needs to be recognised.
+_KD = json.load(open(ROOT / "raw" / "kanji-data.json", encoding="utf-8"))
+JOYO = {k for k, v in _KD.items() if v.get("grade") in (1, 2, 3, 4, 5, 6, 8)}
 
 
 def parse_ruby(s: str):
@@ -104,6 +108,8 @@ for level in (5, 4, 3, 2, 0):
             "id": cid, "w": c["word"], "r": c["reading"], "f": c["furigana"],
             "k": c["kanji"], "m": meaning, "en": c["gloss_en"], "ex": out_ex,
         })
+        if any(k not in JOYO for k in c["kanji"]):
+            cards[-1]["kana"] = True
 
     kanji = {}
     for k, v in deck["kanji"].items():
