@@ -416,15 +416,27 @@ def keep_rank(seq):
     return (c["text"] in PREFER, 1 if vadj else 0, c["waller"] or 0, c["freq"], -len(c["text"]))
 
 
+# the decks as they were before 2026-12-19 decide which cards are hidden, so a rebuild gives the same
+# result (later app data no longer has the hidden cards). Ids in deck order.
+BEFORE = {int(k[1:]): v for k, v in json.load(open(OUT / "cards-before-2026-12-19.json", encoding="utf-8")).items()}
 STEMS, TEXTS, HIDE = set(), {}, set()
 _groups = defaultdict(list)
 for _n in (5, 4, 3, 2):
-    for seq in KEEP.get("order", {}).get(_n, []):
-        _c = next(c for c in _JM_CARDS[_n] if c["id"] == "j" + seq)
-        TEXTS[_c["w"]] = _c["r"]
-        st = stem_of(_c["f"], _c["w"])
+    for _id in BEFORE[_n]:
+        seq = _id[1:]
+        _c = CAND_BY_SEQ[seq]
+        TEXTS[_c["text"]] = _c["reading"]
+        st = stem_of(_c["furigana"], _c["text"])
         if st:
             _groups[st].append(seq)
+            STEMS.add(st)
+# cards the app already has (added since) count as taken too, so their variants stay out
+APP_IDS = {c["id"] for cs in _JM_CARDS.values() for c in cs}
+for _n, _cs in _JM_CARDS.items():
+    for _c in _cs:
+        TEXTS.setdefault(_c["w"], _c["r"])
+        st = stem_of(_c["f"], _c["w"])
+        if st:
             STEMS.add(st)
 for st, seqs in _groups.items():
     if len(seqs) > 1:
@@ -436,6 +448,8 @@ print(" hidden variant cards:", len(HIDE))
 def overlaps(c):
     """True if this new word repeats a card we already have."""
     w, r = c["text"], c["reading"]
+    if "j" + c["seq"] in APP_IDS:
+        return False  # already a card in the app (maybe in another deck now): keep it
     if w in TEXTS:
         return True  # 上 / 金: another JMdict entry with the same spelling
     if ("お" + w) in TEXTS or (w.startswith("お") and w[1:] in TEXTS):
@@ -449,6 +463,12 @@ def overlaps(c):
     st = stem_of(c["furigana"], w)
     return bool(st and st in STEMS)
 
+
+# N2-vocab words written with easier kanji (公害 給与 体制 in the N3 deck) that were added on
+# 2026-12-19 are studied with N2: they go to the end of the N2 deck, not the deck of their kanji.
+# Cards that were in a deck before that day stay where they are.
+BEFORE = {k: set(v) for k, v in BEFORE.items()}
+TO_N2 = []
 
 report = {}
 for level in LEVELS:
@@ -564,6 +584,12 @@ for level in LEVELS:
                 "en": ex["en"], "ko_tatoeba": J2K.get(ex["tid"]),
             },
         })
+    if level > 2:
+        later = [c for c in cards if c["waller"] == 2 and c["id"] not in BEFORE.get(level, set())]
+        TO_N2.extend(dict(c, from_deck=f"N{level}") for c in later)
+        cards = [c for c in cards if c not in later]
+    else:
+        cards += TO_N2
     used = sorted({k for c in cards for k in c["kanji"]})
     kanji = {}
     for k in used:

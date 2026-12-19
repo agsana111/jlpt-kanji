@@ -24,6 +24,13 @@ for _p in sorted(ROOT.glob("ko/n[0-9].json")) + [ROOT / "ko" / "life.json"]:
     if not _p.exists():
         continue
     ALL_HUN.update(json.load(open(_p, encoding="utf-8")).get("kanji", {}))
+# Korean text of cards that moved between decks (N2-vocab words moved to N2 on 2026-12-19)
+# stays in the file of the deck it was written for; look it up from any deck.
+ALL_KO = {"cards": {}, "sentences": {}, "ruby": {}}
+for _p in sorted(ROOT.glob("ko/n[0-9].json")):
+    _k = json.load(open(_p, encoding="utf-8"))
+    for _f in ALL_KO:
+        ALL_KO[_f].update(_k.get(_f, {}))
 BASE_CH = re.compile(r"[一-鿿々ヶ]")
 # jōyō kanji (kanji-data grade 1-6 school, 8 secondary). A word with any other kanji (綺麗 飴 嬉しい)
 # is written in kana on the JLPT, so its card says the kanji only needs to be recognised.
@@ -71,6 +78,10 @@ for level in (5, 4, 3, 2, 0):
     cards = []
     for c in deck["cards"]:
         cid = c["id"]
+        if c.get("from_deck"):
+            for _f in ALL_KO:
+                if cid in ALL_KO[_f]:
+                    ko.setdefault(_f, {}).setdefault(cid, ALL_KO[_f][cid])
         meaning = ko["cards"].get(cid)
         if not meaning:
             errors.append(f"{tag} {cid} {c['word']}: no Korean meaning")
@@ -81,7 +92,7 @@ for level in (5, 4, 3, 2, 0):
         if not HIRA_RE.match(c["reading"]):
             errors.append(f"{tag} {cid}: reading not hiragana: {c['reading']}")
         # deck assignment: highest-level kanji decides
-        if level and min(levels[k] for k in c["kanji"]) != level:
+        if level and min(levels[k] for k in c["kanji"]) != level and not (level == 2 and c.get("from_deck")):
             errors.append(f"{tag} {cid} {c['word']}: belongs to another deck")
         ex = c["example"]
         out_ex = None
