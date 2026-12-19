@@ -55,6 +55,7 @@ export function buildBatch(
   mode: "full" | "quick",
   seen: string[],
   brk: BreakState = { phase: "none", plan: null },
+  reviewOnly = false,
 ): Batch {
   const exclude = new Set(seen);
   const due = dueCards(deck, progress, exclude, brk);
@@ -67,6 +68,9 @@ export function buildBatch(
   if (capLeft === 0 && due.length) notice = `오늘 복습 상한(${settings.reviewCap}장)에 닿아서 남은 복습은 내일로 넘겼어요.`;
   const overdue = due.filter((p) => isOverdue(p)).length;
   let newIds: string[] = [];
+  // 복습만: clears the backlog without pulling new cards (before 2026-12-19 every batch took new cards,
+  // so reviews beyond one batch could only be reached by learning more new cards)
+  if (reviewOnly) return { newIds, reviewIds, notice };
   if (brk.phase === "pre") {
     notice = "쉬는 기간 직전이라 신규는 쉬고, 쉬는 동안 돌아올 카드를 미리 복습해요.";
   } else if (overdue > settings.backlogStop) {

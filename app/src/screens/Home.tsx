@@ -10,7 +10,7 @@ const WEEKDAY = ["일", "월", "화", "수", "목", "금", "토"];
 interface Props {
   data: AppData;
   session: Session | null;
-  onStart: (deck: string, mode: "full" | "quick") => void;
+  onStart: (deck: string, mode: "full" | "quick", reviewOnly?: boolean) => void;
   onNav: (s: Screen) => void;
   onBackup: () => void;
 }
@@ -177,6 +177,11 @@ export function Home({ data, session, onStart, onNav, onBackup }: Props) {
                   <button className="primary" onClick={() => onStart(entry.id, resumable ? session!.mode : "full")}>
                     {resumable ? "이어하기" : st.startedAt ? "학습 시작" : "시작하기"}
                   </button>
+                  {st.startedAt && !resumable && (
+                    <button onClick={() => onStart(entry.id, "full", true)} disabled={due === 0}>
+                      복습만{due ? ` (${due}장)` : ""}
+                    </button>
+                  )}
                   {st.startedAt && !resumable && (
                     <button onClick={() => onStart(entry.id, "quick")} disabled={due === 0}>
                       5분 모드

@@ -120,16 +120,16 @@ export default function App() {
 
   // ------------------------------------------------------------ session actions
   const start = useCallback(
-    async (deckId: string, mode: "full" | "quick") => {
+    async (deckId: string, mode: "full" | "quick", reviewOnly = false) => {
       if (!data) return;
       if (session && session.deck === deckId && session.day === dayKey()) {
         setScreen("study");
         return;
       }
       const deck = data.decks[deckId];
-      const b = buildBatch(deck, data.progress, data.settings, mode, [], breakState(data.breakPlan));
+      const b = buildBatch(deck, data.progress, data.settings, mode, [], breakState(data.breakPlan), reviewOnly);
       if (!b.newIds.length && !b.reviewIds.length) {
-        setToast(b.notice ?? (mode === "quick" ? "지금 급한 복습이 없어요." : "오늘 이 덱에서 할 카드가 없어요."));
+        setToast(b.notice ?? (mode === "quick" || reviewOnly ? "지금 할 복습이 없어요." : "오늘 이 덱에서 할 카드가 없어요."));
         return;
       }
       const s = startFromBatch(
@@ -210,12 +210,12 @@ export default function App() {
     [updateProgress, logReport, advance, persistSession],
   );
 
-  const nextBatch = useCallback(async () => {
+  const nextBatch = useCallback(async (reviewOnly = false) => {
     const session = sessionRef.current;
     const data = dataRef.current;
     if (!session || !data) return;
     const deck = data.decks[session.deck];
-    const b = buildBatch(deck, data.progress, data.settings, "full", session.seen, breakState(data.breakPlan));
+    const b = buildBatch(deck, data.progress, data.settings, "full", session.seen, breakState(data.breakPlan), reviewOnly);
     if (!b.newIds.length && !b.reviewIds.length) {
       setToast(b.notice ?? "이 덱에서 오늘 더 할 카드가 없어요. 마무리 테스트로 가요.");
       return;
@@ -383,7 +383,8 @@ export default function App() {
           onReveal={reveal}
           onNext={next}
           onGrade={grade}
-          onNextBatch={nextBatch}
+          onNextBatch={() => nextBatch(false)}
+          onReviewBatch={() => nextBatch(true)}
           onFinal={finalTest}
           onToReport={toReport}
           onClose={closeSession}

@@ -20,6 +20,7 @@ interface Props {
   onNext: () => void;
   onGrade: (g: Grade3) => void;
   onNextBatch: () => void;
+  onReviewBatch: () => void;
   onFinal: () => void;
   onToReport: () => void;
   onClose: () => void;
@@ -80,7 +81,12 @@ export function Study(p: Props) {
             <button className="primary" onClick={p.onFinal}>
               마무리 테스트 ({s.seen.length}장)
             </button>
-            {(moreNew > 0 || moreDue > 0) && <button onClick={p.onNextBatch}>다음 묶음 하기</button>}
+            {moreDue > 0 && (
+              <button onClick={p.onReviewBatch}>
+                복습만 더 하기 ({Math.min(moreDue, data.settings.reviewPerBatch)}장{moreDue > data.settings.reviewPerBatch ? ` / 남은 ${moreDue}장` : ""})
+              </button>
+            )}
+            {moreNew > 0 && <button onClick={p.onNextBatch}>다음 묶음 하기 (신규 {nextNew}장 + 복습)</button>}
             <button className="text-btn" onClick={p.onToReport}>
               마무리 없이 끝내기
             </button>
