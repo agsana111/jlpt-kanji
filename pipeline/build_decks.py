@@ -35,6 +35,11 @@ EXCLUDE = {
     "2839962",  # 零 ゼロ (katakana reading; 零 れい is kept)
     "1502850",  # 分 ぶ (one-tenth; 3 mm) - 分 ぶん/ふん are kept
     "2423740",  # 無 ぶ (prefix) - 無 む is kept
+    "1213870",  # 看護婦 (dated; 看護師 is today's word)
+    "2038290",  # 隻 (counter for ships)
+    "1576030",  # 一昨昨日 いっさくさくじつ (rare)
+    "1693840",  # 御手洗 みたらし (shrine font; お手洗い is in N3)
+    "1589250",  # 落し物 (odd spelling of 落とし物)
 }
 
 
@@ -55,6 +60,17 @@ LEVEL = {k: v["jlpt_new"] for k, v in kdata.items() if v.get("jlpt_new") in (2, 
 LEVEL_FIX = {"分": 5, "身": 3, "的": 3, "無": 3, "可": 3, "畑": 2, "坊": 2}
 for _k, _v in LEVEL_FIX.items():
     LEVEL.setdefault(_k, _v)
+# kanji with an old-JLPT level (4級-2級) but no new one, e.g. 結 案 基 保 健 康 (found 2026-12-19):
+# old 3級 -> N4, old 2級 -> N3 if taught by grade 4, else N2
+LEVEL_GAP = {}
+for _k, _v in kdata.items():
+    if _k not in LEVEL and _v.get("jlpt_old") in (2, 3, 4):
+        LEVEL_GAP[_k] = 4 if _v["jlpt_old"] >= 3 else (3 if (_v.get("grade") or 9) <= 4 else 2)
+LEVEL.update(LEVEL_GAP)
+# N5/N4 vocab-list words whose kanji have no lower level (誰 嫌い 驚く 嬉しい ...): seq -> deck.
+# Their kanji join that deck, but only these words use them (other words with them stay out).
+BASIC_WORDS = {}
+BASIC_KANJI = {}
 KFREQ = {k: (v.get("freq") or 9999) for k, v in kdata.items()}
 
 print("loading waller vocab lists")
@@ -111,6 +127,28 @@ for sid, text in JPN.items():
 
 print("loading jmdict")
 jm = json.load(open(RAW / "jmdict-examples-eng-3.6.2.json", encoding="utf-8"))
+_JM = {e["id"]: e for e in jm["words"]}
+for _n in (5, 4):
+    with open(RAW / f"waller-n{_n}.csv", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            _e = _JM.get(row["jmdict_seq"])
+            if not _e or row["jmdict_seq"] in BASIC_WORDS or row["jmdict_seq"] in EXCLUDE or "uk" in _e["sense"][0]["misc"]:
+                continue
+            _cf = [k for k in _e["kanji"] if k["common"] and kanji_of(k["text"]) and not (set(k["tags"]) & BAD_FORM_TAGS)]
+            if not _cf:
+                continue
+            _miss = [c for c in kanji_of(_cf[0]["text"]) if c not in LEVEL]
+            if not _miss:
+                continue
+            BASIC_WORDS[row["jmdict_seq"]] = (_n, kanji_of(_cf[0]["text"]))
+# a new kanji goes to the deck its word lands in (看護婦 -> 看 is N2, so 護 is N2 too)
+for _seq, (_n, _ks) in BASIC_WORDS.items():
+    _d = min([_n] + [LEVEL[c] for c in _ks if c in LEVEL])
+    for c in _ks:
+        if c not in LEVEL:
+            BASIC_KANJI[c] = max(BASIC_KANJI.get(c, 0), _d)
+LEVEL.update(BASIC_KANJI)
+print(" basic words with new kanji:", len(BASIC_WORDS), "kanji:", len(BASIC_KANJI))
 
 
 def sentence_ok(text: str, level: int) -> bool:
@@ -132,7 +170,6 @@ for e in jm["words"]:
     if seq in EXCLUDE:
         continue
     listed = seq in WALLER or seq in WALLER_N2
-    via_n2 = seq not in WALLER and seq in WALLER_N2  # only allowed into the N2 deck
     forms = [
         k for k in e["kanji"]
         if kanji_of(k["text"]) and not (set(k["tags"]) & BAD_FORM_TAGS)
@@ -148,6 +185,8 @@ for e in jm["words"]:
     text = form["text"]
     ks = kanji_of(text)
     if any(c not in LEVEL for c in ks):
+        continue
+    if seq not in BASIC_WORDS and any(c in BASIC_KANJI for c in ks):
         continue
     if len(text) > 5:
         continue
@@ -188,10 +227,9 @@ for e in jm["words"]:
                 examples.append({"tid": ex["source"]["value"], "ja": ja, "en": en})
     furi = FURI.get((text, reading)) or [[text, reading]]
     level = min(LEVEL[c] for c in ks)
-    if via_n2 and level != 2:
-        continue
+    # N2-list words may now go to any deck (上下 uses N5 kanji): they are JLPT vocab all the same
     waller = WALLER.get(seq)
-    if waller is None and level == 2 and seq in WALLER_N2:
+    if waller is None and seq in WALLER_N2:
         waller = 2
     CANDS.append({
         "seq": seq, "text": text, "reading": reading, "kanji": ks,
@@ -323,10 +361,12 @@ for c in CANDS:
 
 # cards already in the app stay exactly where they are (study records point at them)
 KEEP = {}
+_JM_CARDS = {}
 for _n in (5, 4, 3, 2):
     _p = ROOT.parent / "app" / "public" / "data" / f"n{_n}.json"
     if _p.exists():
-        KEEP_ORDER = [c["id"][1:] for c in json.load(open(_p, encoding="utf-8"))["cards"]]
+        _JM_CARDS[_n] = json.load(open(_p, encoding="utf-8"))["cards"]
+        KEEP_ORDER = [c["id"][1:] for c in _JM_CARDS[_n]]
         KEEP[_n] = set(KEEP_ORDER)
         KEEP.setdefault("order", {})[_n] = KEEP_ORDER
 # their example sentences stay too: the Korean translations in ko/ are keyed to them
@@ -337,6 +377,79 @@ for _n in (5, 4, 3, 2):
         for _c in json.load(open(_p, encoding="utf-8"))["cards"]:
             PREV_EX[_c["id"]] = _c["example"]
 
+# hand-checked: same kanji reading, but a different everyday word -> keep as its own card
+NOT_VARIANT = {"確か", "向こう", "厚かましい"}
+PREFER = {"恋"}  # keep 恋 rather than 恋しい
+
+
+def stem_of(furi, word=None):
+    """The kanji readings of a word, when only its kana ending tells it apart from a sibling:
+    見る/見せる -> ((見, み),), 出会い/出会う -> ((出, で), (会, あ)). None for other words."""
+    word = word or "".join(a for a, _ in furi)
+    segs = tuple((a, b) for a, b in furi if b)
+    if word in NOT_VARIANT:
+        return None
+    if not segs or word[0] in "おご" or "の" in word or word.endswith(("さん", "ちゃん", "や")):
+        return None  # お金, 湯のみ, 赤ちゃん, 坊や are words of their own
+    nk = len(kanji_of(word))
+    if nk == 1 and len(segs) == 1:
+        return segs
+    if nk >= 2 and any(not KANJI_RE.match(ch) for ch in word):
+        return segs
+    return None
+
+
+# "one kanji + one reading = one card": 見せる next to 見る, 始める next to 始まる teach the same
+# kanji reading again (grammar, not kanji). The later card of such a pair is hidden (2026-12-19);
+# its study record stays in the phone's database, the app just no longer shows it.
+# Of such a group the verb / i-adjective is kept (歌う over 歌, 白い over 白, 帰る over 帰り),
+# then the easier JLPT list, then the more frequent word (見る over 見せる).
+CAND_BY_SEQ = {c["seq"]: c for c in CANDS}
+
+
+def keep_rank(seq):
+    c = CAND_BY_SEQ.get(seq)
+    if not c:
+        return (0, 0, 0, 0, 0)
+    pos = c["pos"]
+    vadj = any(p.startswith("v") and not p.startswith("vs") for p in pos) or "adj-i" in pos
+    return (c["text"] in PREFER, 1 if vadj else 0, c["waller"] or 0, c["freq"], -len(c["text"]))
+
+
+STEMS, TEXTS, HIDE = set(), {}, set()
+_groups = defaultdict(list)
+for _n in (5, 4, 3, 2):
+    for seq in KEEP.get("order", {}).get(_n, []):
+        _c = next(c for c in _JM_CARDS[_n] if c["id"] == "j" + seq)
+        TEXTS[_c["w"]] = _c["r"]
+        st = stem_of(_c["f"], _c["w"])
+        if st:
+            _groups[st].append(seq)
+            STEMS.add(st)
+for st, seqs in _groups.items():
+    if len(seqs) > 1:
+        best = max(seqs, key=keep_rank)
+        HIDE.update(x for x in seqs if x != best)
+print(" hidden variant cards:", len(HIDE))
+
+
+def overlaps(c):
+    """True if this new word repeats a card we already have."""
+    w, r = c["text"], c["reading"]
+    if w in TEXTS:
+        return True  # 上 / 金: another JMdict entry with the same spelling
+    if ("お" + w) in TEXTS or (w.startswith("お") and w[1:] in TEXTS):
+        return True
+    for t, tr in TEXTS.items():
+        # 火曜 next to 火曜日 (one extra kanji at the end, reading continues the other)
+        if len(t) == len(w) + 1 and t.startswith(w) and KANJI_RE.match(t[-1]) and tr.startswith(r):
+            return True
+        if len(w) == len(t) + 1 and w.startswith(t) and KANJI_RE.match(w[-1]) and r.startswith(tr):
+            return True
+    st = stem_of(c["furigana"], w)
+    return bool(st and st in STEMS)
+
+
 report = {}
 for level in LEVELS:
     deck_kanji = sorted([k for k, v in LEVEL.items() if v == level], key=lambda k: KFREQ.get(k, 9999))
@@ -344,11 +457,13 @@ for level in LEVELS:
     for c in pool:
         c["_score"] = score(c, level)
     pool.sort(key=lambda c: -c["_score"])
-    chosen = {c["seq"]: c for c in pool if c["seq"] in KEEP.get(level, set())}
-    lost = KEEP.get(level, set()) - set(chosen)
+    chosen = {c["seq"]: c for c in pool if c["seq"] in KEEP.get(level, set()) and c["seq"] not in HIDE}
+    lost = KEEP.get(level, set()) - set(chosen) - HIDE
     if lost:
         print(f"N{level}: {len(lost)} existing cards are no longer candidates:", sorted(lost)[:10])
     for k in deck_kanji:
+        if k in BASIC_KANJI:
+            continue
         mine = [c for c in pool if k in c["kanji"]]
         already = [c for c in chosen.values() if k in c["kanji"]]
         readings = {kanji_reading_in(c, k) for c in already}
@@ -370,8 +485,13 @@ for level in LEVELS:
                 ok = listed or (c["waller"] is not None and c["freq"] >= 300)
             else:
                 ok = len(picks) < 2 and listed and c["_score"] >= 70
+            if ok and overlaps(c):
+                ok = False
             if ok:
                 c["_round"] = len(picks)
+                TEXTS[c["text"]] = c["reading"]
+                if stem_of(c["furigana"], c["text"]):
+                    STEMS.add(stem_of(c["furigana"], c["text"]))
                 picks.append(c)
                 chosen[c["seq"]] = c
                 readings.add(r)
@@ -379,17 +499,36 @@ for level in LEVELS:
     # so 自分, 気分, 十分 are not skipped just because their kanji's picks were already full
     for c in pool:
         if c["seq"] not in chosen and c["waller"] is not None and any(k in LEVEL_FIX for k in c["kanji"]):
-            if ("お" + c["text"]) in {p["text"] for p in chosen.values()}:
+            if ("お" + c["text"]) in {p["text"] for p in chosen.values()} or c["seq"] in HIDE or overlaps(c):
                 continue
+            TEXTS[c["text"]] = c["reading"]
+            if stem_of(c["furigana"], c["text"]):
+                STEMS.add(stem_of(c["furigana"], c["text"]))
             c["_round"] = 3
             chosen[c["seq"]] = c
     # core vocab: every same-level JLPT vocab word written with this deck's kanji
     for c in pool:
         if c["waller"] == level and c["seq"] not in chosen:
-            if ("お" + c["text"]) in {p["text"] for p in chosen.values()}:
+            if ("お" + c["text"]) in {p["text"] for p in chosen.values()} or c["seq"] in HIDE or overlaps(c):
                 continue
+            TEXTS[c["text"]] = c["reading"]
+            if stem_of(c["furigana"], c["text"]):
+                STEMS.add(stem_of(c["furigana"], c["text"]))
             c["_round"] = 3
             chosen[c["seq"]] = c
+    # every remaining JLPT-listed word (N5-N2 lists) whose kanji this deck teaches, and the
+    # N5/N4 basics with new kanji (誰 嫌い ...); easy lists first, repeats of existing cards skipped
+    for c in sorted(pool, key=lambda c: -(c["waller"] or 0)):
+        if c["seq"] in chosen or c["seq"] in HIDE or c["waller"] is None:
+            continue
+        if overlaps(c):
+            continue
+        c["_round"] = 3
+        chosen[c["seq"]] = c
+        TEXTS[c["text"]] = c["reading"]
+        if stem_of(c["furigana"], c["text"]):
+            STEMS.add(stem_of(c["furigana"], c["text"]))
+    deck_kanji = [k for k in deck_kanji if k not in BASIC_KANJI or any(k in c["kanji"] for c in chosen.values())]
     missing =[k for k in deck_kanji if not any(k in c["kanji"] for c in chosen.values())]
 
     cards = []
@@ -402,7 +541,8 @@ for level in LEVELS:
     # cards already in the app keep their order (it decides which new card comes next); new ones go after them
     old_order = {seq: i for i, seq in enumerate(KEEP.get("order", {}).get(level, []))}
     ordered = sorted((c for c in chosen.values() if c["seq"] in old_order), key=lambda c: old_order[c["seq"]])
-    ordered += sorted((c for c in chosen.values() if c["seq"] not in old_order), key=order_key)
+    ordered += sorted((c for c in chosen.values() if c["seq"] not in old_order),
+                      key=lambda c: (-(c["waller"] or 1), order_key(c)))
     for c in ordered:
         cid = "j" + c["seq"]
         if cid in PREV_EX and c["seq"] in KEEP.get(level, set()):

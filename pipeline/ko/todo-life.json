@@ -82,15 +82,6 @@
    ]
   },
   {
-   "id": "j1582820",
-   "word": "入口",
-   "reading": "いりぐち",
-   "ko": "입구",
-   "en": [
-    "entrance; entry; gate"
-   ]
-  },
-  {
    "id": "j1200850",
    "word": "改札口",
    "reading": "かいさつぐち",
@@ -154,15 +145,6 @@
    ]
   },
   {
-   "id": "j1435540",
-   "word": "定休日",
-   "reading": "ていきゅうび",
-   "ko": "정기 휴일",
-   "en": [
-    "regular holiday; fixed day off; regular closing day"
-   ]
-  },
-  {
    "id": "j1173450",
    "word": "営業時間",
    "reading": "えいぎょうじかん",
@@ -196,15 +178,6 @@
    "ko": "세금 별도",
    "en": [
     "tax excluded; excluding tax"
-   ]
-  },
-  {
-   "id": "j1541690",
-   "word": "有料",
-   "reading": "ゆうりょう",
-   "ko": "유료",
-   "en": [
-    "fee-charging; paid; not free"
    ]
   },
   {
@@ -278,15 +251,6 @@
    ]
   },
   {
-   "id": "j1457830",
-   "word": "内科",
-   "reading": "ないか",
-   "ko": "내과",
-   "en": [
-    "internal medicine"
-   ]
-  },
-  {
    "id": "j1365460",
    "word": "診察",
    "reading": "しんさつ",
@@ -311,15 +275,6 @@
    "ko": "처방전",
    "en": [
     "prescription"
-   ]
-  },
-  {
-   "id": "j1538200",
-   "word": "薬局",
-   "reading": "やっきょく",
-   "ko": "약국",
-   "en": [
-    "pharmacy; drugstore; chemist's (shop)"
    ]
   },
   {
@@ -404,15 +359,6 @@
    ]
   },
   {
-   "id": "j1192270",
-   "word": "家賃",
-   "reading": "やちん",
-   "ko": "집세, 월세",
-   "en": [
-    "rent"
-   ]
-  },
-  {
    "id": "j1497040",
    "word": "敷金",
    "reading": "しききん",
@@ -458,48 +404,12 @@
    ]
   },
   {
-   "id": "j1260490",
-   "word": "鍵",
-   "reading": "かぎ",
-   "ko": "열쇠",
-   "en": [
-    "key"
-   ]
-  },
-  {
-   "id": "j1554280",
-   "word": "料金",
-   "reading": "りょうきん",
-   "ko": "요금",
-   "en": [
-    "fee; charge; fare"
-   ]
-  },
-  {
    "id": "j1381330",
    "word": "請求書",
    "reading": "せいきゅうしょ",
    "ko": "청구서",
    "en": [
     "bill; account; invoice"
-   ]
-  },
-  {
-   "id": "j1419660",
-   "word": "断水",
-   "reading": "だんすい",
-   "ko": "단수",
-   "en": [
-    "suspension of water supply; water outage"
-   ]
-  },
-  {
-   "id": "j1267180",
-   "word": "故障",
-   "reading": "こしょう",
-   "ko": "고장",
-   "en": [
-    "fault; trouble; breakdown"
    ]
   },
   {
@@ -746,15 +656,6 @@
    ]
   },
   {
-   "id": "j1598350",
-   "word": "手続き",
-   "reading": "てつづき",
-   "ko": "절차",
-   "en": [
-    "procedure; process; proceedings"
-   ]
-  },
-  {
    "id": "j2214950",
    "word": "必要書類",
    "reading": "ひつようしょるい",
@@ -770,15 +671,6 @@
    "ko": "제출",
    "en": [
     "presentation (of documents); submission (of an application, report, etc.); production (e.g. of evidence)"
-   ]
-  },
-  {
-   "id": "j1220560",
-   "word": "期限",
-   "reading": "きげん",
-   "ko": "기한",
-   "en": [
-    "term; period; time frame"
    ]
   },
   {
@@ -836,24 +728,6 @@
    ]
   },
   {
-   "id": "j1334080",
-   "word": "住所",
-   "reading": "じゅうしょ",
-   "ko": "주소",
-   "en": [
-    "address (of a home, business, etc.); residence; domicile"
-   ]
-  },
-  {
-   "id": "j1379410",
-   "word": "生年月日",
-   "reading": "せいねんがっぴ",
-   "ko": "생년월일",
-   "en": [
-    "birth date; date of birth; DOB"
-   ]
-  },
-  {
    "id": "j1375520",
    "word": "性別",
    "reading": "せいべつ",
@@ -896,15 +770,6 @@
    "ko": "필수",
    "en": [
     "indispensable; essential; requisite"
-   ]
-  },
-  {
-   "id": "j1528040",
-   "word": "未満",
-   "reading": "みまん",
-   "ko": "미만",
-   "en": [
-    "less than; under; below"
    ]
   },
   {
@@ -1022,15 +887,6 @@
    "ko": "비상구",
    "en": [
     "emergency exit"
-   ]
-  },
-  {
-   "id": "j1272500",
-   "word": "交番",
-   "reading": "こうばん",
-   "ko": "파출소",
-   "en": [
-    "police box; koban; small neighborhood police station"
    ]
   },
   {
@@ -1167,15 +1023,6 @@
    ]
   },
   {
-   "id": "j1513940",
-   "word": "保存",
-   "reading": "ほぞん",
-   "ko": "저장",
-   "en": [
-    "preservation; conservation; storage"
-   ]
-  },
-  {
    "id": "j1386060",
    "word": "設定",
    "reading": "せってい",
@@ -1221,15 +1068,6 @@
    ]
   },
   {
-   "id": "j1507720",
-   "word": "平日",
-   "reading": "へいじつ",
-   "ko": "평일",
-   "en": [
-    "weekday; ordinary days (i.e. non-holiday)"
-   ]
-  },
-  {
    "id": "j1523110",
    "word": "本日",
    "reading": "ほんじつ",
@@ -1245,24 +1083,6 @@
    "ko": "마감",
    "en": [
     "deadline; closing; cut-off"
-   ]
-  },
-  {
-   "id": "j1424410",
-   "word": "中止",
-   "reading": "ちゅうし",
-   "ko": "중지, 취소",
-   "en": [
-    "interruption; discontinuance; suspension"
-   ]
-  },
-  {
-   "id": "j1355270",
-   "word": "乗車",
-   "reading": "じょうしゃ",
-   "ko": "승차",
-   "en": [
-    "boarding (a train, bus, etc.); getting into (e.g. a taxi)"
    ]
   },
   {
@@ -1365,15 +1185,6 @@
    ]
   },
   {
-   "id": "j1332950",
-   "word": "終点",
-   "reading": "しゅうてん",
-   "ko": "종점",
-   "en": [
-    "terminus; last stop (e.g. train)"
-   ]
-  },
-  {
    "id": "j1447790",
    "word": "東口",
    "reading": "ひがしぐち",
@@ -1434,24 +1245,6 @@
    "ko": "시간표",
    "en": [
     "timetable; schedule"
-   ]
-  },
-  {
-   "id": "j1477500",
-   "word": "発車",
-   "reading": "はっしゃ",
-   "ko": "발차, 출발",
-   "en": [
-    "departure (of a train, car, etc.); starting; leaving"
-   ]
-  },
-  {
-   "id": "j1435080",
-   "word": "停留所",
-   "reading": "ていりゅうじょ",
-   "ko": "정류장",
-   "en": [
-    "stop (bus, tram, etc.); station; stopping place"
    ]
   },
   {
@@ -1518,15 +1311,6 @@
    ]
   },
   {
-   "id": "j1592970",
-   "word": "交差点",
-   "reading": "こうさてん",
-   "ko": "교차로",
-   "en": [
-    "crossing; intersection"
-   ]
-  },
-  {
    "id": "j1180910",
    "word": "横断歩道",
    "reading": "おうだんほどう",
@@ -1590,15 +1374,6 @@
    ]
   },
   {
-   "id": "j1606950",
-   "word": "割引",
-   "reading": "わりびき",
-   "ko": "할인",
-   "en": [
-    "discount; reduction; rebate"
-   ]
-  },
-  {
    "id": "j1600190",
    "word": "値引き",
    "reading": "ねびき",
@@ -1653,15 +1428,6 @@
    ]
   },
   {
-   "id": "j1473870",
-   "word": "売り切れ",
-   "reading": "うりきれ",
-   "ko": "매진",
-   "en": [
-    "sold-out"
-   ]
-  },
-  {
    "id": "j1264670",
    "word": "限定",
    "reading": "げんてい",
@@ -1704,24 +1470,6 @@
    "ko": "잔돈, 동전",
    "en": [
     "small change; pocket change; coins"
-   ]
-  },
-  {
-   "id": "j1270550",
-   "word": "お釣り",
-   "reading": "おつり",
-   "ko": "거스름돈",
-   "en": [
-    "change (for a purchase)"
-   ]
-  },
-  {
-   "id": "j1402870",
-   "word": "送料",
-   "reading": "そうりょう",
-   "ko": "배송료",
-   "en": [
-    "postage; carriage; shipping charge"
    ]
   },
   {
@@ -1797,15 +1545,6 @@
    ]
   },
   {
-   "id": "j1449210",
-   "word": "当日",
-   "reading": "とうじつ",
-   "ko": "당일",
-   "en": [
-    "day in question; appointed day; that very day"
-   ]
-  },
-  {
    "id": "j1358440",
    "word": "食券",
    "reading": "しょっけん",
@@ -1878,15 +1617,6 @@
    ]
   },
   {
-   "id": "j1432460",
-   "word": "追加",
-   "reading": "ついか",
-   "ko": "추가",
-   "en": [
-    "addition; supplement; appending"
-   ]
-  },
-  {
    "id": "j1609630",
    "word": "辛口",
    "reading": "からくち",
@@ -1920,15 +1650,6 @@
    "ko": "도시락",
    "en": [
     "bento; Japanese box lunch"
-   ]
-  },
-  {
-   "id": "j1476410",
-   "word": "箸",
-   "reading": "はし",
-   "ko": "젓가락",
-   "en": [
-    "chopsticks"
    ]
   },
   {
@@ -1982,75 +1703,12 @@
    ]
   },
   {
-   "id": "j1457440",
-   "word": "豚肉",
-   "reading": "ぶたにく",
-   "ko": "돼지고기",
-   "en": [
-    "pork"
-   ]
-  },
-  {
-   "id": "j1253020",
-   "word": "鶏肉",
-   "reading": "とりにく",
-   "ko": "닭고기",
-   "en": [
-    "chicken meat"
-   ]
-  },
-  {
    "id": "j1588720",
    "word": "海老",
    "reading": "えび",
    "ko": "새우",
    "en": [
     "prawn; shrimp; lobster"
-   ]
-  },
-  {
-   "id": "j1595020",
-   "word": "醤油",
-   "reading": "しょうゆ",
-   "ko": "간장",
-   "en": [
-    "soy sauce; soya sauce; shoyu"
-   ]
-  },
-  {
-   "id": "j1527040",
-   "word": "味噌",
-   "reading": "みそ",
-   "ko": "된장",
-   "en": [
-    "miso; fermented condiment usu. made from soybeans"
-   ]
-  },
-  {
-   "id": "j1291600",
-   "word": "砂糖",
-   "reading": "さとう",
-   "ko": "설탕",
-   "en": [
-    "sugar"
-   ]
-  },
-  {
-   "id": "j1378450",
-   "word": "生",
-   "reading": "なま",
-   "ko": "날것; 생",
-   "en": [
-    "raw; uncooked; fresh"
-   ]
-  },
-  {
-   "id": "j1190470",
-   "word": "加熱",
-   "reading": "かねつ",
-   "ko": "가열",
-   "en": [
-    "heating; application of heat"
    ]
   },
   {
@@ -2076,15 +1734,6 @@
    "ko": "의원",
    "en": [
     "doctor's office; doctor's surgery; clinic"
-   ]
-  },
-  {
-   "id": "j1203380",
-   "word": "外科",
-   "reading": "げか",
-   "ko": "외과",
-   "en": [
-    "surgery (branch of medicine)"
    ]
   },
   {
@@ -2214,15 +1863,6 @@
    ]
   },
   {
-   "id": "j1409250",
-   "word": "体温",
-   "reading": "たいおん",
-   "ko": "체온",
-   "en": [
-    "body temperature"
-   ]
-  },
-  {
    "id": "j1204300",
    "word": "咳",
    "reading": "せき",
@@ -2274,33 +1914,6 @@
    "ko": "화상",
    "en": [
     "burn; scald"
-   ]
-  },
-  {
-   "id": "j1426590",
-   "word": "注射",
-   "reading": "ちゅうしゃ",
-   "ko": "주사",
-   "en": [
-    "injection; jab; shot"
-   ]
-  },
-  {
-   "id": "j1257890",
-   "word": "検査",
-   "reading": "けんさ",
-   "ko": "검사",
-   "en": [
-    "inspection (e.g. customs, factory); examination; test"
-   ]
-  },
-  {
-   "id": "j1536530",
-   "word": "夜間",
-   "reading": "やかん",
-   "ko": "야간",
-   "en": [
-    "night; nighttime"
    ]
   },
   {
@@ -2367,30 +1980,12 @@
    ]
   },
   {
-   "id": "j1500100",
-   "word": "風呂",
-   "reading": "ふろ",
-   "ko": "목욕; 욕실",
-   "en": [
-    "bath; bathing; bathtub"
-   ]
-  },
-  {
    "id": "j1391070",
    "word": "洗面所",
    "reading": "せんめんじょ",
    "ko": "세면실",
    "en": [
     "washroom; bathroom"
-   ]
-  },
-  {
-   "id": "j1263400",
-   "word": "玄関",
-   "reading": "げんかん",
-   "ko": "현관",
-   "en": [
-    "entrance; front door; entryway"
    ]
   },
   {
@@ -2430,15 +2025,6 @@
    ]
   },
   {
-   "id": "j1242350",
-   "word": "近所",
-   "reading": "きんじょ",
-   "ko": "근처, 이웃",
-   "en": [
-    "neighbourhood; neighborhood; vicinity"
-   ]
-  },
-  {
    "id": "j1601880",
    "word": "引っ越し",
    "reading": "ひっこし",
@@ -2448,39 +2034,12 @@
    ]
   },
   {
-   "id": "j1332400",
-   "word": "修理",
-   "reading": "しゅうり",
-   "ko": "수리",
-   "en": [
-    "repair; mending; fixing"
-   ]
-  },
-  {
    "id": "j1441540",
    "word": "点検",
    "reading": "てんけん",
    "ko": "점검",
    "en": [
     "detailed inspection; thorough examination; checking"
-   ]
-  },
-  {
-   "id": "j1557290",
-   "word": "冷房",
-   "reading": "れいぼう",
-   "ko": "냉방",
-   "en": [
-    "air conditioning; air cooling"
-   ]
-  },
-  {
-   "id": "j1419860",
-   "word": "暖房",
-   "reading": "だんぼう",
-   "ko": "난방",
-   "en": [
-    "(indoor) heating"
    ]
   },
   {
@@ -2570,15 +2129,6 @@
    ]
   },
   {
-   "id": "j1601650",
-   "word": "引き出し",
-   "reading": "ひきだし",
-   "ko": "인출",
-   "en": [
-    "drawer"
-   ]
-  },
-  {
    "id": "j2531100",
    "word": "預け入れ",
    "reading": "あずけいれ",
@@ -2630,15 +2180,6 @@
    "ko": "보내는 사람",
    "en": [
     "sender (e.g. of mail)"
-   ]
-  },
-  {
-   "id": "j1589960",
-   "word": "書留",
-   "reading": "かきとめ",
-   "ko": "등기",
-   "en": [
-    "registered mail; registered post; registration (of mail)"
    ]
   },
   {
@@ -2784,15 +2325,6 @@
    ]
   },
   {
-   "id": "j1155180",
-   "word": "以内",
-   "reading": "いない",
-   "ko": "이내",
-   "en": [
-    "within; inside of; less than"
-   ]
-  },
-  {
    "id": "j1545790",
    "word": "様",
    "reading": "さま",
@@ -2862,15 +2394,6 @@
    "ko": "분실물",
    "en": [
     "lost property; something dropped and left behind"
-   ]
-  },
-  {
-   "id": "j1448500",
-   "word": "盗難",
-   "reading": "とうなん",
-   "ko": "도난",
-   "en": [
-    "theft; robbery"
    ]
   },
   {
@@ -3012,15 +2535,6 @@
    ]
   },
   {
-   "id": "j1255560",
-   "word": "月給",
-   "reading": "げっきゅう",
-   "ko": "월급",
-   "en": [
-    "monthly salary"
-   ]
-  },
-  {
    "id": "j2235270",
    "word": "給与明細",
    "reading": "きゅうよめいさい",
@@ -3054,15 +2568,6 @@
    "ko": "근무 시간",
    "en": [
     "office hours; business hours; working hours"
-   ]
-  },
-  {
-   "id": "j1338600",
-   "word": "出勤",
-   "reading": "しゅっきん",
-   "ko": "출근",
-   "en": [
-    "going to work; leaving for work; attendance (at work)"
    ]
   },
   {
@@ -3117,15 +2622,6 @@
    "ko": "정규직",
    "en": [
     "regular employee; permanent employee; full-time employee"
-   ]
-  },
-  {
-   "id": "j1258660",
-   "word": "研修",
-   "reading": "けんしゅう",
-   "ko": "연수",
-   "en": [
-    "training (esp. in-service); induction course"
    ]
   },
   {
@@ -3201,15 +2697,6 @@
    ]
   },
   {
-   "id": "j1433470",
-   "word": "通知",
-   "reading": "つうち",
-   "ko": "알림",
-   "en": [
-    "notice; notification; report"
-   ]
-  },
-  {
    "id": "j1334390",
    "word": "充電",
    "reading": "じゅうでん",
@@ -3273,15 +2760,6 @@
    ]
   },
   {
-   "id": "j1438770",
-   "word": "天気予報",
-   "reading": "てんきよほう",
-   "ko": "일기예보",
-   "en": [
-    "weather forecast; weather report"
-   ]
-  },
-  {
    "id": "j2235800",
    "word": "降水確率",
    "reading": "こうすいかくりつ",
@@ -3324,15 +2802,6 @@
    "ko": "전날",
    "en": [
     "previous day; day before; eve"
-   ]
-  },
-  {
-   "id": "j1524690",
-   "word": "毎週",
-   "reading": "まいしゅう",
-   "ko": "매주",
-   "en": [
-    "every week"
    ]
   },
   {
@@ -3396,15 +2865,6 @@
    "ko": "신상품",
    "en": [
     "new product"
-   ]
-  },
-  {
-   "id": "j1455250",
-   "word": "特売",
-   "reading": "とくばい",
-   "ko": "특가 판매",
-   "en": [
-    "special sale; bargain sale"
    ]
   },
   {
@@ -3741,15 +3201,6 @@
    ]
   },
   {
-   "id": "j1405030",
-   "word": "速達",
-   "reading": "そくたつ",
-   "ko": "속달",
-   "en": [
-    "express; special delivery"
-   ]
-  },
-  {
    "id": "j1261050",
    "word": "元払い",
    "reading": "もとばらい",
@@ -3828,15 +3279,6 @@
    "ko": "미기입",
    "en": [
     "blank (book)"
-   ]
-  },
-  {
-   "id": "j1270530",
-   "word": "御中",
-   "reading": "おんちゅう",
-   "ko": "귀중(편지 받는 단체)",
-   "en": [
-    "... and Company; Messrs; for the attention of ..."
    ]
   },
   {
@@ -3990,18 +3432,6 @@
    ]
   },
   {
-   "k": "保",
-   "eum": [
-    "보"
-   ],
-   "en": [
-    "protect",
-    "guarantee",
-    "keep",
-    "preserve"
-   ]
-  },
-  {
    "k": "証",
    "eum": [
     "정"
@@ -4048,18 +3478,6 @@
    ]
   },
   {
-   "k": "救",
-   "eum": [
-    "구"
-   ],
-   "en": [
-    "salvation",
-    "save",
-    "help",
-    "rescue"
-   ]
-  },
-  {
    "k": "緊",
    "eum": [
     "긴"
@@ -4069,18 +3487,6 @@
     "solid",
     "hard",
     "reliable"
-   ]
-  },
-  {
-   "k": "賃",
-   "eum": [
-    "임"
-   ],
-   "en": [
-    "fare",
-    "fee",
-    "hire",
-    "rent"
    ]
   },
   {
@@ -4109,15 +3515,6 @@
    ]
   },
   {
-   "k": "鍵",
-   "eum": [
-    "건"
-   ],
-   "en": [
-    "key"
-   ]
-  },
-  {
    "k": "請",
    "eum": [
     "청"
@@ -4126,29 +3523,6 @@
     "solicit",
     "invite",
     "ask"
-   ]
-  },
-  {
-   "k": "故",
-   "eum": [
-    "고"
-   ],
-   "en": [
-    "happenstance",
-    "especially",
-    "intentionally",
-    "reason"
-   ]
-  },
-  {
-   "k": "障",
-   "eum": [
-    "장"
-   ],
-   "en": [
-    "hinder",
-    "hurt",
-    "harm"
    ]
   },
   {
@@ -4219,28 +3593,6 @@
    ]
   },
   {
-   "k": "健",
-   "eum": [
-    "건"
-   ],
-   "en": [
-    "healthy",
-    "health",
-    "strength",
-    "persistence"
-   ]
-  },
-  {
-   "k": "康",
-   "eum": [
-    "강"
-   ],
-   "en": [
-    "ease",
-    "peace"
-   ]
-  },
-  {
    "k": "氏",
    "eum": [
     "씨"
@@ -4299,43 +3651,6 @@
    ]
   },
   {
-   "k": "器",
-   "eum": [
-    "기"
-   ],
-   "en": [
-    "utensil",
-    "vessel",
-    "receptacle",
-    "implement"
-   ]
-  },
-  {
-   "k": "厳",
-   "eum": [
-    "엄"
-   ],
-   "en": [
-    "stern",
-    "strictness",
-    "severity",
-    "rigidity"
-   ]
-  },
-  {
-   "k": "履",
-   "eum": [
-    "리",
-    "이"
-   ],
-   "en": [
-    "perform",
-    "complete",
-    "footgear",
-    "shoes"
-   ]
-  },
-  {
    "k": "憩",
    "eum": [
     "게"
@@ -4370,18 +3685,6 @@
    ]
   },
   {
-   "k": "締",
-   "eum": [
-    "체"
-   ],
-   "en": [
-    "tighten",
-    "tie",
-    "shut",
-    "lock"
-   ]
-  },
-  {
    "k": "往",
    "eum": [
     "왕"
@@ -4391,18 +3694,6 @@
     "travel",
     "chase away",
     "let go"
-   ]
-  },
-  {
-   "k": "整",
-   "eum": [
-    "정"
-   ],
-   "en": [
-    "organize",
-    "arranging",
-    "tune",
-    "tone"
    ]
   },
   {
@@ -4452,18 +3743,6 @@
    ]
   },
   {
-   "k": "釣",
-   "eum": [
-    "조"
-   ],
-   "en": [
-    "angling",
-    "fish",
-    "catch",
-    "allure"
-   ]
-  },
-  {
    "k": "尾",
    "eum": [
     "미"
@@ -4473,17 +3752,6 @@
     "end",
     "counter for fish",
     "lower slope of mountain"
-   ]
-  },
-  {
-   "k": "盛",
-   "eum": [
-    "성"
-   ],
-   "en": [
-    "boom",
-    "prosper",
-    "copulate"
    ]
   },
   {
@@ -4518,39 +3786,6 @@
    ]
   },
   {
-   "k": "司",
-   "eum": [
-    "사"
-   ],
-   "en": [
-    "director",
-    "official",
-    "govt office",
-    "rule"
-   ]
-  },
-  {
-   "k": "弁",
-   "eum": [
-    "변"
-   ],
-   "en": [
-    "valve",
-    "petal",
-    "braid",
-    "speech"
-   ]
-  },
-  {
-   "k": "箸",
-   "eum": [
-    "저"
-   ],
-   "en": [
-    "chopsticks"
-   ]
-  },
-  {
    "k": "豆",
    "eum": [
     "두"
@@ -4559,54 +3794,6 @@
     "beans",
     "pea",
     "midget"
-   ]
-  },
-  {
-   "k": "豚",
-   "eum": [
-    "돈"
-   ],
-   "en": [
-    "pork",
-    "pig"
-   ]
-  },
-  {
-   "k": "鶏",
-   "eum": [
-    "계"
-   ],
-   "en": [
-    "chicken"
-   ]
-  },
-  {
-   "k": "醤",
-   "eum": [
-    "장"
-   ],
-   "en": [
-    "a kind of miso"
-   ]
-  },
-  {
-   "k": "噌",
-   "eum": [
-    "쟁",
-    "증"
-   ],
-   "en": [
-    "boisterous"
-   ]
-  },
-  {
-   "k": "糖",
-   "eum": [
-    "당",
-    "탕"
-   ],
-   "en": [
-    "sugar"
    ]
   },
   {
@@ -4639,17 +3826,6 @@
     "dose",
     "medicine",
     "drug"
-   ]
-  },
-  {
-   "k": "邪",
-   "eum": [
-    "사"
-   ],
-   "en": [
-    "wicked",
-    "injustice",
-    "wrong"
    ]
   },
   {
@@ -4694,96 +3870,6 @@
     "hurt",
     "injure",
     "impair"
-   ]
-  },
-  {
-   "k": "射",
-   "eum": [
-    "사"
-   ],
-   "en": [
-    "shoot",
-    "shine into",
-    "onto",
-    "archery"
-   ]
-  },
-  {
-   "k": "検",
-   "eum": [
-    "검"
-   ],
-   "en": [
-    "examination",
-    "investigate"
-   ]
-  },
-  {
-   "k": "呂",
-   "eum": [
-    "려",
-    "여"
-   ],
-   "en": [
-    "spine",
-    "backbone"
-   ]
-  },
-  {
-   "k": "玄",
-   "eum": [
-    "현"
-   ],
-   "en": [
-    "mysterious",
-    "occultness",
-    "black",
-    "deep"
-   ]
-  },
-  {
-   "k": "騒",
-   "eum": [
-    "소"
-   ],
-   "en": [
-    "boisterous",
-    "make noise",
-    "clamor",
-    "disturb"
-   ]
-  },
-  {
-   "k": "修",
-   "eum": [
-    "수"
-   ],
-   "en": [
-    "discipline",
-    "conduct oneself well",
-    "study",
-    "master"
-   ]
-  },
-  {
-   "k": "房",
-   "eum": [
-    "방"
-   ],
-   "en": [
-    "tassel",
-    "tuft",
-    "fringe",
-    "bunch"
-   ]
-  },
-  {
-   "k": "暖",
-   "eum": [
-    "난"
-   ],
-   "en": [
-    "warmth"
    ]
   },
   {
@@ -4866,16 +3952,6 @@
    ]
   },
   {
-   "k": "撮",
-   "eum": [
-    "촬"
-   ],
-   "en": [
-    "snapshot",
-    "take pictures"
-   ]
-  },
-  {
    "k": "影",
    "eum": [
     "영"
@@ -4896,18 +3972,6 @@
     "entertain",
     "thresh",
     "strip"
-   ]
-  },
-  {
-   "k": "応",
-   "eum": [
-    "응"
-   ],
-   "en": [
-    "apply",
-    "answer",
-    "yes",
-    "OK"
    ]
   },
   {
@@ -4957,20 +4021,6 @@
    ]
   },
   {
-   "k": "率",
-   "eum": [
-    "률",
-    "솔",
-    "율"
-   ],
-   "en": [
-    "ratio",
-    "rate",
-    "proportion",
-    "%"
-   ]
-  },
-  {
    "k": "梅",
    "eum": [
     "매"
@@ -4989,18 +4039,6 @@
     "tie up",
     "arrest",
     "constrict"
-   ]
-  },
-  {
-   "k": "授",
-   "eum": [
-    "수"
-   ],
-   "en": [
-    "impart",
-    "instruct",
-    "grant",
-    "confer"
    ]
   },
   {
@@ -5089,16 +4127,6 @@
     "gain",
     "profit",
     "advantage"
-   ]
-  },
-  {
-   "k": "覧",
-   "eum": [
-    "람"
-   ],
-   "en": [
-    "perusal",
-    "see"
    ]
   },
   {
@@ -5201,7 +4229,7 @@
   {
    "id": "j1422030",
    "word": "遅延",
-   "ja": "大雪のため電車は遅延していた。",
+   "ja": "僕は電車が遅延したので遅刻した。",
    "ko_tatoeba": null
   },
   {
@@ -5220,12 +4248,6 @@
    "id": "j1600520",
    "word": "乗り場",
    "ja": "７番バスの乗り場はどこですか。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1582820",
-   "word": "入口",
-   "ja": "警官が横に列を組んで入口を固めた。",
    "ko_tatoeba": null
   },
   {
@@ -5265,12 +4287,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1541690",
-   "word": "有料",
-   "ja": "この道路は有料です。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1351980",
    "word": "賞味期限",
    "ja": "彼女は賞味期限切れの牛乳を飲んだ。",
@@ -5295,12 +4311,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1457830",
-   "word": "内科",
-   "ja": "内科医は普通外科医と区別されている。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1365460",
    "word": "診察",
    "ja": "診察券は要らないんですか。",
@@ -5317,12 +4327,6 @@
    "word": "処方箋",
    "ja": "吸入器は処方箋無しで買えますか？",
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1538200",
-   "word": "薬局",
-   "ja": "この近くに薬局はありますか？",
-   "ko_tatoeba": "이 근처에 약국 있어요?"
   },
   {
    "id": "j1500400",
@@ -5373,12 +4377,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1192270",
-   "word": "家賃",
-   "ja": "彼の収入の大部分は家賃で消える。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1497040",
    "word": "敷金",
    "ja": "２ヶ月分の敷金を入れていただきます。",
@@ -5387,8 +4385,8 @@
   {
    "id": "j1250190",
    "word": "契約",
-   "ja": "彼は彼らと家具の売買契約をした。",
-   "ko_tatoeba": null
+   "ja": "僕と契約して魔法少女になってよ。",
+   "ko_tatoeba": "나와 계약해서 마법소녀가 되어줘."
   },
   {
    "id": "j1250210",
@@ -5403,34 +4401,10 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1260490",
-   "word": "鍵",
-   "ja": "このドアは内側から鍵が掛かっている。",
-   "ko_tatoeba": "이 문은 안쪽에서 열쇠가 잠겨져 있다."
-  },
-  {
-   "id": "j1554280",
-   "word": "料金",
-   "ja": "４月から公共料金が値上げになる。",
-   "ko_tatoeba": "4월부터 공공 요금이 인상된다."
-  },
-  {
    "id": "j1381330",
    "word": "請求書",
    "ja": "請求書は合計２５ドル以上になった。",
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1419660",
-   "word": "断水",
-   "ja": "水道が断水しました。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1267180",
-   "word": "故障",
-   "ja": "クーラーが故障してしまった。",
-   "ko_tatoeba": "쿨러가 고장났다."
   },
   {
    "id": "j1276150",
@@ -5465,7 +4439,7 @@
   {
    "id": "j1401420",
    "word": "窓口",
-   "ja": "申請書類を窓口に提出してください。",
+   "ja": "小包は隣の窓口で取り扱っている。",
    "ko_tatoeba": null
   },
   {
@@ -5511,12 +4485,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1598350",
-   "word": "手続き",
-   "ja": "単位履修の手続きは終えましたか。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j2214950",
    "word": "必要書類",
    "ja": "必要書類を提出してください。",
@@ -5529,15 +4497,15 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1220560",
-   "word": "期限",
-   "ja": "期限までに仕事は仕上がりますか？",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1279370",
    "word": "更新",
    "ja": "久しぶりに更新しててほっとした。",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1657500",
+   "word": "国民健康保険",
+   "ja": "この条例は、38年度分の国民健康保険税から適用する。",
    "ko_tatoeba": null
   },
   {
@@ -5551,12 +4519,6 @@
    "word": "氏名",
    "ja": "警察官は彼らの住所氏名を詰問した。",
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1334080",
-   "word": "住所",
-   "ja": "この住所まで、行ってください。",
-   "ko_tatoeba": "이 주소로 가주세요."
   },
   {
    "id": "j1375520",
@@ -5589,15 +4551,9 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1528040",
-   "word": "未満",
-   "ja": "１８歳未満の方は入場できません。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1432220",
    "word": "津波",
-   "ja": "津波で流されてしまったのです。",
+   "ja": "トムの家は津波で壊れてしまった。",
    "ko_tatoeba": null
   },
   {
@@ -5622,12 +4578,6 @@
    "id": "j1193880",
    "word": "火災",
    "ja": "彼は新築の家に火災保険をかけた。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1272500",
-   "word": "交番",
-   "ja": "交番はどこにあるかわかりますか。",
    "ko_tatoeba": null
   },
   {
@@ -5685,12 +4635,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1513940",
-   "word": "保存",
-   "ja": "ほら、保存料たっぷりの弁当だよ。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1386060",
    "word": "設定",
    "ja": "設定料金に労務費用は含みません。",
@@ -5705,7 +4649,7 @@
   {
    "id": "j1451850",
    "word": "同意",
-   "ja": "その意見には同意いたしかねます。",
+   "ja": "首を縦に振るのは同意のサインだ。",
    "ko_tatoeba": null
   },
   {
@@ -5721,12 +4665,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1507720",
-   "word": "平日",
-   "ja": "私は平日は白いシャツを着ている。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1523110",
    "word": "本日",
    "ja": "恐れ入りますが、本日は満席です。",
@@ -5737,18 +4675,6 @@
    "word": "締め切り",
    "ja": "締め切りは今日の2時半です。",
    "ko_tatoeba": "마감은 오늘 2시 반입니다."
-  },
-  {
-   "id": "j1424410",
-   "word": "中止",
-   "ja": "クリスマス会は中止になったんだ。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1355270",
-   "word": "乗車",
-   "ja": "この列車乗車券は３カ月有効だ。",
-   "ko_tatoeba": null
   },
   {
    "id": "j1618150",
@@ -5787,12 +4713,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1332950",
-   "word": "終点",
-   "ja": "この路線の終点はどこでしょうか？",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1179760",
    "word": "往復",
    "ja": "彼は往復ともタクシーに乗った。",
@@ -5808,12 +4728,6 @@
    "id": "j1316230",
    "word": "時刻表",
    "ja": "バスの時刻表をいただけませんか。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1477500",
-   "word": "発車",
-   "ja": "駅に着く前に列車は発車していた。",
    "ko_tatoeba": null
   },
   {
@@ -5853,12 +4767,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1592970",
-   "word": "交差点",
-   "ja": "その事故はあの交差点で起こった。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1180910",
    "word": "横断歩道",
    "ja": "その横断歩道を渡った先が公園です。",
@@ -5895,16 +4803,10 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1606950",
-   "word": "割引",
-   "ja": "その店は夏の間特別割引をやった。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1600190",
    "word": "値引き",
-   "ja": "どのくらいなら値引きできますか。",
-   "ko_tatoeba": null
+   "ja": "価格を値引きする店もあります。",
+   "ko_tatoeba": "가격을 깎아주는 가게도 있습니다."
   },
   {
    "id": "j1479050",
@@ -5937,12 +4839,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1473870",
-   "word": "売り切れ",
-   "ja": "今日のカスタードまんは売り切れ。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1264670",
    "word": "限定",
    "ja": "開店と同時に限定品に客が殺到した。",
@@ -5951,13 +4847,13 @@
   {
    "id": "j1312510",
    "word": "試着室",
-   "ja": "試着室はどこかしら？",
+   "ja": "試着室にご案内いたします。",
    "ko_tatoeba": null
   },
   {
    "id": "j1440780",
    "word": "店内",
-   "ja": "いいか。店内では大人しくしてるんだぞ。",
+   "ja": "店内での飲食はご遠慮ください。",
    "ko_tatoeba": null
   },
   {
@@ -5970,18 +4866,6 @@
    "id": "j1348470",
    "word": "小銭",
    "ja": "これを小銭に換えてもらえますか。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1270550",
-   "word": "お釣り",
-   "ja": "ごめん、お釣りが無い。",
-   "ko_tatoeba": "미안, 잔돈이 없어."
-  },
-  {
-   "id": "j1402870",
-   "word": "送料",
-   "ja": "あと300円で送料無料になるんだけど何か買いたいものある？",
    "ko_tatoeba": null
   },
   {
@@ -5999,19 +4883,13 @@
   {
    "id": "j1342390",
    "word": "順番",
-   "ja": "君達全部のいう事を順番に聞こう。",
+   "ja": "順番抜かしする人、めっちゃ嫌い。",
    "ko_tatoeba": null
   },
   {
    "id": "j1526850",
    "word": "満席",
    "ja": "恐れ入りますが、本日は満席です。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1449210",
-   "word": "当日",
-   "ja": "当日雨天の場合は順延となります。",
    "ko_tatoeba": null
   },
   {
@@ -6051,12 +4929,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1432460",
-   "word": "追加",
-   "ja": "間違って追加されちゃったのかな？",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1609630",
    "word": "辛口",
    "ja": "点数高いけど辛口なアドバイスだった。",
@@ -6078,12 +4950,6 @@
    "id": "j1513060",
    "word": "弁当",
    "ja": "ほら、保存料たっぷりの弁当だよ。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1476410",
-   "word": "箸",
-   "ja": "パーカーさんは箸で食べてみました。",
    "ko_tatoeba": null
   },
   {
@@ -6111,39 +4977,9 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1457440",
-   "word": "豚肉",
-   "ja": "豚肉と牛肉の違いが分かりません。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1588720",
    "word": "海老",
    "ja": "私たちは海老やその他のシーフードで腹いっぱいになった。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1595020",
-   "word": "醤油",
-   "ja": "マヨネーズと醤油を買わなきゃ。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1291600",
-   "word": "砂糖",
-   "ja": "コーヒーに砂糖は入れないよ。",
-   "ko_tatoeba": "커피에 설탕 안 넣어."
-  },
-  {
-   "id": "j1378450",
-   "word": "生",
-   "ja": "生の鶏肉を食べると、毒効果が付く。",
-   "ko_tatoeba": "생 닭고기를 먹으면, 독 효과가 붙는다."
-  },
-  {
-   "id": "j1190470",
-   "word": "加熱",
-   "ja": "料理の加熱時間を管理するためにタイマーを使っている。",
    "ko_tatoeba": null
   },
   {
@@ -6156,12 +4992,6 @@
    "id": "j1159730",
    "word": "医院",
    "ja": "手術は医院内で三十分以内に完了します。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1203380",
-   "word": "外科",
-   "ja": "その外科医はその患者を手術した。",
    "ko_tatoeba": null
   },
   {
@@ -6231,12 +5061,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1409250",
-   "word": "体温",
-   "ja": "それでは、体温を測りますね。",
-   "ko_tatoeba": "그럼 체온을 측정하겠습니다."
-  },
-  {
    "id": "j1204300",
    "word": "咳",
    "ja": "咳が出ますか。",
@@ -6273,24 +5097,6 @@
    "ko_tatoeba": "오븐이 뜨거우니까 화상입지 않게 조심해."
   },
   {
-   "id": "j1426590",
-   "word": "注射",
-   "ja": "注射待ちの犬がブルブル震えてる。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1257890",
-   "word": "検査",
-   "ja": "検査は全くおざなりなものだった。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1536530",
-   "word": "夜間",
-   "ja": "全市に夜間外出禁止令が布かれた。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1465980",
    "word": "入居",
    "ja": "つい先日、入居なさったんですよ。",
@@ -6303,27 +5109,21 @@
    "ko_tatoeba": null
   },
   {
+   "id": "j1215490",
+   "word": "間取り",
+   "ja": "間取りも狭いし、周りもうるさいけど、住めば都なんだよ、この部屋。",
+   "ko_tatoeba": null
+  },
+  {
    "id": "j1547460",
    "word": "浴室",
    "ja": "この家には浴室が二つ付いている。",
    "ko_tatoeba": null
   },
   {
-   "id": "j1500100",
-   "word": "風呂",
-   "ja": "トムくんは今お風呂に入ってるところよ。",
-   "ko_tatoeba": "톰 군은 지금 목욕을 하고 있는 중이야."
-  },
-  {
-   "id": "j1263400",
-   "word": "玄関",
-   "ja": "私は表玄関に鍵をかけた。",
-   "ko_tatoeba": "나는 앞쪽 현관을 열쇠로 잠갔다."
-  },
-  {
    "id": "j1494220",
    "word": "不動産",
-   "ja": "不動産が高すぎるという意見に賛成だ。",
+   "ja": "その不動産屋はその夫婦に嘘をついた。",
    "ko_tatoeba": null
   },
   {
@@ -6339,39 +5139,15 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1242350",
-   "word": "近所",
-   "ja": "トムはメアリーのご近所さんです。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1601880",
    "word": "引っ越し",
    "ja": "彼は私の引っ越しを手伝ってくれた。",
    "ko_tatoeba": "그는 내 이사를 도와줬다."
   },
   {
-   "id": "j1332400",
-   "word": "修理",
-   "ja": "橋は修理中です。",
-   "ko_tatoeba": "다리는 수리중입니다."
-  },
-  {
    "id": "j1441540",
    "word": "点検",
    "ja": "彼は課長に書類を点検させられた。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1557290",
-   "word": "冷房",
-   "ja": "その部屋は冷房がついていますか。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1419860",
-   "word": "暖房",
-   "ja": "この暖房装置は石油を燃料とする。",
    "ko_tatoeba": null
   },
   {
@@ -6405,12 +5181,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1601650",
-   "word": "引き出し",
-   "ja": "机の引き出しは全部空っぽでした。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1402750",
    "word": "送金",
    "ja": "トムはメアリーに送金しました。",
@@ -6439,12 +5209,6 @@
    "word": "差出人",
    "ja": "彼らは差出人と受取人の名前を混同した。",
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1589960",
-   "word": "書留",
-   "ja": "この手紙を書留にしてもらいたいのですが。",
-   "ko_tatoeba": "이 편지를 등기로 보내고 싶은데요."
   },
   {
    "id": "j1415790",
@@ -6501,12 +5265,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1155180",
-   "word": "以内",
-   "ja": "3時間以内に飛行機に乗らなきゃ。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1545790",
    "word": "様",
    "ja": "ライオンはジャングルの王様です。",
@@ -6546,12 +5304,6 @@
    "id": "j1589250",
    "word": "落とし物",
    "ja": "落とし物カウンターはどこですか？",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1448500",
-   "word": "盗難",
-   "ja": "彼は盗難車を見たと知らせてきた。",
    "ko_tatoeba": null
   },
   {
@@ -6599,19 +5351,13 @@
   {
    "id": "j1294890",
    "word": "採用",
-   "ja": "君の考えが気に入って、採用した。",
+   "ja": "彼はその仕事に志願し採用された。",
    "ko_tatoeba": null
   },
   {
    "id": "j1611070",
    "word": "日給",
    "ja": "この仕事は日給１万円です。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1255560",
-   "word": "月給",
-   "ja": "彼はたくさん月給をもらっている。",
    "ko_tatoeba": null
   },
   {
@@ -6624,12 +5370,6 @@
    "id": "j1933470",
    "word": "勤務時間",
    "ja": "トムは勤務時間中に寝てました。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1338600",
-   "word": "出勤",
-   "ja": "金曜日は、ジーンズで出勤してるよ。",
    "ko_tatoeba": null
   },
   {
@@ -6663,21 +5403,15 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1258660",
-   "word": "研修",
-   "ja": "研修会は午後4時開始予定です。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1411420",
    "word": "退職",
-   "ja": "たいていの人は６０歳で退職する。",
+   "ja": "退職後は田舎でのんびり暮したい。",
    "ko_tatoeba": null
   },
   {
    "id": "j1329810",
    "word": "受信",
-   "ja": "この地区では三局受信できます。",
+   "ja": "受信異常があったのだと思います。",
    "ko_tatoeba": null
   },
   {
@@ -6708,12 +5442,6 @@
    "id": "j2838992",
    "word": "支払方法",
    "ja": "どのような支払方法がありますか。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1433470",
-   "word": "通知",
-   "ja": "「通知表は？」「もう渡したじゃん」",
    "ko_tatoeba": null
   },
   {
@@ -6753,12 +5481,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1438770",
-   "word": "天気予報",
-   "ja": "天気予報が当たったよ。",
-   "ko_tatoeba": "일기예보가 맞았어."
-  },
-  {
    "id": "j1582960",
    "word": "梅雨",
    "ja": "梅雨らしく空はどんよりしている。",
@@ -6775,12 +5497,6 @@
    "word": "前日",
    "ja": "彼は前日に買った時計をなくした。",
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1524690",
-   "word": "毎週",
-   "ja": "毎週日曜日午後は、店へ行きます。",
-   "ko_tatoeba": "매주 일요일 오후에는 가게로 갑니다."
   },
   {
    "id": "j1161470",
@@ -6804,12 +5520,6 @@
    "id": "j2840724",
    "word": "新商品",
    "ja": "まかない飯は新商品のテストをかねてます。",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1455250",
-   "word": "特売",
-   "ja": "よくこんな特売を見つけてくるなあ。",
    "ko_tatoeba": null
   },
   {
@@ -6887,7 +5597,7 @@
   {
    "id": "j1286590",
    "word": "国産",
-   "ja": "我々消費者は国産品をもっと買わなければならない。",
+   "ja": "さすが国産、なかなか壊れない。",
    "ko_tatoeba": null
   },
   {
@@ -6963,12 +5673,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1405030",
-   "word": "速達",
-   "ja": "手紙を速達で送ってください。",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1343370",
    "word": "所得税",
    "ja": "私達は収入に応じて所得税を払う。",
@@ -6984,6 +5688,12 @@
    "id": "j1200600",
    "word": "懐中電灯",
    "ja": "暗い部屋の中を懐中電灯で照らした。",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1541200",
+   "word": "有給",
+   "ja": "１週間の有給休暇を取りたいのですが。",
    "ko_tatoeba": null
   },
   {
@@ -7014,6 +5724,12 @@
    "id": "j1315220",
    "word": "字幕",
    "ja": "この映画にはフランス語の字幕があります。",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j2848153",
+   "word": "最高気温",
+   "ja": "今日の予想最高気温、３２度だって。暑くなりそうだね。",
    "ko_tatoeba": null
   },
   {

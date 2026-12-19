@@ -328,16 +328,6 @@
    ]
   },
   {
-   "id": "j1242160",
-   "word": "近く",
-   "reading": "ちかく",
-   "gloss_en": [
-    "near; neighbourhood; neighborhood; vicinity",
-    "nearly (e.g. \"it took nearly one year\"); close to",
-    "shortly; soon"
-   ]
-  },
-  {
    "id": "j1281020",
    "word": "考える",
    "reading": "かんがえる",
@@ -459,15 +449,6 @@
    ]
   },
   {
-   "id": "j1589590",
-   "word": "終わり",
-   "reading": "おわり",
-   "gloss_en": [
-    "end; ending; close; conclusion",
-    "end of (one's) life; death"
-   ]
-  },
-  {
    "id": "j1278410",
    "word": "広い",
    "reading": "ひろい",
@@ -551,16 +532,6 @@
     "sky; the air; the heavens",
     "weather",
     "far-off place; distant place"
-   ]
-  },
-  {
-   "id": "j1310670",
-   "word": "止める",
-   "reading": "とめる",
-   "gloss_en": [
-    "to stop; to turn off",
-    "to park",
-    "to prevent; to suppress (a cough); to hold back (tears); to hold (one's breath)"
    ]
   },
   {
@@ -741,15 +712,6 @@
    ]
   },
   {
-   "id": "j1449530",
-   "word": "答え",
-   "reading": "こたえ",
-   "gloss_en": [
-    "answer; reply; response",
-    "answer; solution; result"
-   ]
-  },
-  {
    "id": "j1536350",
    "word": "夜",
    "reading": "よる",
@@ -777,14 +739,6 @@
    ]
   },
   {
-   "id": "j1221250",
-   "word": "帰り",
-   "reading": "かえり",
-   "gloss_en": [
-    "return; coming back"
-   ]
-  },
-  {
    "id": "j1265070",
    "word": "古い",
    "reading": "ふるい",
@@ -792,16 +746,6 @@
     "old; aged; ancient; antiquated",
     "long; since long ago; time-honored",
     "of the distant past; long-ago"
-   ]
-  },
-  {
-   "id": "j1193180",
-   "word": "歌",
-   "reading": "うた",
-   "gloss_en": [
-    "song; singing",
-    "classical Japanese poem (esp. tanka)",
-    "modern poetry"
    ]
   },
   {
@@ -857,16 +801,6 @@
    ]
   },
   {
-   "id": "j1287410",
-   "word": "黒",
-   "reading": "くろ",
-   "gloss_en": [
-    "black",
-    "black stone",
-    "guilt; guilty person"
-   ]
-  },
-  {
    "id": "j1194500",
    "word": "花",
    "reading": "はな",
@@ -884,16 +818,6 @@
     "spring; springtime",
     "New Year",
     "prime (of life); height (of one's prosperity); heyday"
-   ]
-  },
-  {
-   "id": "j1381380",
-   "word": "青",
-   "reading": "あお",
-   "gloss_en": [
-    "blue; azure",
-    "green",
-    "green light (traffic)"
    ]
   },
   {
@@ -1183,16 +1107,6 @@
    ]
   },
   {
-   "id": "j1551530",
-   "word": "立てる",
-   "reading": "たてる",
-   "gloss_en": [
-    "to stand (something) up; to put upright; to set up; to erect",
-    "to thrust into; to bury into; to dig into",
-    "to make (a noise); to let out; to produce (a sound)"
-   ]
-  },
-  {
    "id": "j1586270",
    "word": "開く",
    "reading": "あく",
@@ -1228,16 +1142,6 @@
    "reading": "じどうしゃ",
    "gloss_en": [
     "car; automobile; motorcar; motor vehicle"
-   ]
-  },
-  {
-   "id": "j1432920",
-   "word": "通り",
-   "reading": "とおり",
-   "gloss_en": [
-    "street; road; avenue; thoroughfare",
-    "traffic; coming and going",
-    "flow (of water, air, etc.); passage; running"
    ]
   },
   {
@@ -1442,16 +1346,6 @@
    ]
   },
   {
-   "id": "j1281000",
-   "word": "考え",
-   "reading": "かんがえ",
-   "gloss_en": [
-    "thinking; thought; view; opinion",
-    "idea; notion; imagination",
-    "intention; plan; design"
-   ]
-  },
-  {
    "id": "j1201260",
    "word": "海外",
    "reading": "かいがい",
@@ -1469,15 +1363,6 @@
    ]
   },
   {
-   "id": "j1420400",
-   "word": "知らせ",
-   "reading": "しらせ",
-   "gloss_en": [
-    "news; word; tidings; notice",
-    "omen; foreboding; premonition"
-   ]
-  },
-  {
    "id": "j1371920",
    "word": "水道",
    "reading": "すいどう",
@@ -1485,14 +1370,6 @@
     "water supply; water service; waterworks; tap water",
     "channel; strait",
     "water course; waterway"
-   ]
-  },
-  {
-   "id": "j1333550",
-   "word": "集まる",
-   "reading": "あつまる",
-   "gloss_en": [
-    "to gather; to collect; to assemble"
    ]
   },
   {
@@ -1560,16 +1437,6 @@
    ]
   },
   {
-   "id": "j1342540",
-   "word": "始め",
-   "reading": "はじめ",
-   "gloss_en": [
-    "beginning; start; outset; opening",
-    "first (in line, etc.)",
-    "origin"
-   ]
-  },
-  {
    "id": "j1579100",
    "word": "今朝",
    "reading": "けさ",
@@ -1605,14 +1472,6 @@
     "stand; rest; base; pedestal",
     "setting (of a gem); mounting",
     "stock (in grafting)"
-   ]
-  },
-  {
-   "id": "j1602360",
-   "word": "広がる",
-   "reading": "ひろがる",
-   "gloss_en": [
-    "to spread (out); to extend; to stretch; to reach to"
    ]
   },
   {
@@ -1734,25 +1593,6 @@
     "foot; paw; arm (of an octopus, squid, etc.)",
     "leg",
     "gait"
-   ]
-  },
-  {
-   "id": "j1207250",
-   "word": "楽しみ",
-   "reading": "たのしみ",
-   "gloss_en": [
-    "enjoyment; pleasure; amusement; delight",
-    "anticipation; looking forward to; something to look forward to"
-   ]
-  },
-  {
-   "id": "j1223660",
-   "word": "起こす",
-   "reading": "おこす",
-   "gloss_en": [
-    "to raise; to raise up; to set up; to pick up",
-    "to wake; to wake up; to waken; to awaken",
-    "to cause; to bring about; to lead to; to trigger"
    ]
   },
   {
@@ -2162,16 +2002,6 @@
    "reading": "のみもの",
    "gloss_en": [
     "drink; beverage"
-   ]
-  },
-  {
-   "id": "j1411110",
-   "word": "貸し",
-   "reading": "かし",
-   "gloss_en": [
-    "loan; lending; hire; rental",
-    "favor; favour; debt; obligation",
-    "creditor; method of lending; credit side"
    ]
   },
   {
@@ -2839,14 +2669,6 @@
    ]
   },
   {
-   "id": "j1420410",
-   "word": "知らせる",
-   "reading": "しらせる",
-   "gloss_en": [
-    "to notify; to advise; to inform"
-   ]
-  },
-  {
    "id": "j1260000",
    "word": "見物",
    "reading": "けんぶつ",
@@ -2889,16 +2711,6 @@
    "reading": "うんてんしゅ",
    "gloss_en": [
     "driver; chauffeur"
-   ]
-  },
-  {
-   "id": "j1404740",
-   "word": "足りる",
-   "reading": "たりる",
-   "gloss_en": [
-    "to be sufficient; to be enough",
-    "to be worth doing; to be worthy of; to deserve",
-    "to do (the job); to serve; to answer"
    ]
   },
   {
@@ -2984,6 +2796,2189 @@
     "probably; likely; perhaps; maybe",
     "a lot of; much; many; considerable"
    ]
+  },
+  {
+   "id": "j1343460",
+   "word": "暑い",
+   "reading": "あつい",
+   "gloss_en": [
+    "hot; warm; sultry; heated",
+    "passionate; impassioned; burning (desire, etc.)",
+    "on everybody's mind; on the radar; du jour; interested (gaze, etc.)"
+   ]
+  },
+  {
+   "id": "j1551790",
+   "word": "立派",
+   "reading": "りっぱ",
+   "gloss_en": [
+    "splendid; fine; handsome; elegant",
+    "praiseworthy; creditable; worthy",
+    "legal; legitimate; lawful"
+   ]
+  },
+  {
+   "id": "j1500100",
+   "word": "風呂",
+   "reading": "ふろ",
+   "gloss_en": [
+    "bath; bathing; bathtub; bathroom",
+    "bathhouse; public bath",
+    "room for drying lacquerware"
+   ]
+  },
+  {
+   "id": "j1185200",
+   "word": "下手",
+   "reading": "へた",
+   "gloss_en": [
+    "unskillful; poor; awkward",
+    "imprudent; untactful"
+   ]
+  },
+  {
+   "id": "j2005860",
+   "word": "もう一度",
+   "reading": "もういちど",
+   "gloss_en": [
+    "once more; again"
+   ]
+  },
+  {
+   "id": "j1315720",
+   "word": "持つ",
+   "reading": "もつ",
+   "gloss_en": [
+    "to hold (in one's hand); to take; to carry",
+    "to possess; to have; to own",
+    "to maintain; to keep"
+   ]
+  },
+  {
+   "id": "j1358340",
+   "word": "食べ物",
+   "reading": "たべもの",
+   "gloss_en": [
+    "food"
+   ]
+  },
+  {
+   "id": "j1524700",
+   "word": "毎朝",
+   "reading": "まいあさ",
+   "gloss_en": [
+    "every morning"
+   ]
+  },
+  {
+   "id": "j1582820",
+   "word": "入り口",
+   "reading": "いりぐち",
+   "gloss_en": [
+    "entrance; entry; gate; approach"
+   ]
+  },
+  {
+   "id": "j1384830",
+   "word": "切る",
+   "reading": "きる",
+   "gloss_en": [
+    "to cut; to cut through; to perform (surgery)",
+    "to sever (connections, ties)",
+    "to turn off (e.g. the light)"
+   ]
+  },
+  {
+   "id": "j1289220",
+   "word": "今週",
+   "reading": "こんしゅう",
+   "gloss_en": [
+    "this week"
+   ]
+  },
+  {
+   "id": "j1524690",
+   "word": "毎週",
+   "reading": "まいしゅう",
+   "gloss_en": [
+    "every week"
+   ]
+  },
+  {
+   "id": "j1445590",
+   "word": "土曜日",
+   "reading": "どようび",
+   "gloss_en": [
+    "Saturday"
+   ]
+  },
+  {
+   "id": "j1243320",
+   "word": "金曜日",
+   "reading": "きんようび",
+   "gloss_en": [
+    "Friday"
+   ]
+  },
+  {
+   "id": "j1194290",
+   "word": "火曜日",
+   "reading": "かようび",
+   "gloss_en": [
+    "Tuesday"
+   ]
+  },
+  {
+   "id": "j1372190",
+   "word": "水曜日",
+   "reading": "すいようび",
+   "gloss_en": [
+    "Wednesday"
+   ]
+  },
+  {
+   "id": "j1534890",
+   "word": "木曜日",
+   "reading": "もくようび",
+   "gloss_en": [
+    "Thursday"
+   ]
+  },
+  {
+   "id": "j1457440",
+   "word": "豚肉",
+   "reading": "ぶたにく",
+   "gloss_en": [
+    "pork"
+   ]
+  },
+  {
+   "id": "j1253020",
+   "word": "鶏肉",
+   "reading": "とりにく",
+   "gloss_en": [
+    "chicken meat"
+   ]
+  },
+  {
+   "id": "j1597530",
+   "word": "茶碗",
+   "reading": "ちゃわん",
+   "gloss_en": [
+    "rice bowl; tea cup; teacup"
+   ]
+  },
+  {
+   "id": "j1442750",
+   "word": "田舎",
+   "reading": "いなか",
+   "gloss_en": [
+    "rural area; countryside; the sticks",
+    "hometown"
+   ]
+  },
+  {
+   "id": "j1593590",
+   "word": "ご馳走",
+   "reading": "ごちそう",
+   "gloss_en": [
+    "treat (esp. food and drink); entertainment; treating someone (to a meal); taking someone to dinner",
+    "gorgeous dinner; feast; excellent food; special dish"
+   ]
+  },
+  {
+   "id": "j1262530",
+   "word": "厳しい",
+   "reading": "きびしい",
+   "gloss_en": [
+    "severe; strict; rigid; unsparing",
+    "hard (to do); difficult; tricky",
+    "intense (e.g. cold); harsh (weather); inclement"
+   ]
+  },
+  {
+   "id": "j1379750",
+   "word": "盛ん",
+   "reading": "さかん",
+   "gloss_en": [
+    "prosperous; flourishing; thriving; successful",
+    "popular; widespread",
+    "active; lively; energetic; vigorous"
+   ]
+  },
+  {
+   "id": "j1450270",
+   "word": "踏む",
+   "reading": "ふむ",
+   "gloss_en": [
+    "to step on; to tread on; to trample on",
+    "to set foot on (e.g. foreign soil); to stand on; to visit",
+    "to experience; to undergo"
+   ]
+  },
+  {
+   "id": "j1199890",
+   "word": "壊す",
+   "reading": "こわす",
+   "gloss_en": [
+    "to break; to destroy; to demolish",
+    "to wreck; to ruin; to spoil; to damage",
+    "to break (a bill, etc.)"
+   ]
+  },
+  {
+   "id": "j1238410",
+   "word": "興味",
+   "reading": "きょうみ",
+   "gloss_en": [
+    "interest (in something); curiosity (about something); zest (for)"
+   ]
+  },
+  {
+   "id": "j1426590",
+   "word": "注射",
+   "reading": "ちゅうしゃ",
+   "gloss_en": [
+    "injection; jab; shot"
+   ]
+  },
+  {
+   "id": "j1323010",
+   "word": "謝る",
+   "reading": "あやまる",
+   "gloss_en": [
+    "to apologize (apologise)"
+   ]
+  },
+  {
+   "id": "j1538330",
+   "word": "訳",
+   "reading": "わけ",
+   "gloss_en": [
+    "reason; cause; grounds",
+    "meaning; sense",
+    "(good) sense; reason"
+   ]
+  },
+  {
+   "id": "j1403040",
+   "word": "騒ぐ",
+   "reading": "さわぐ",
+   "gloss_en": [
+    "to make noise; to make racket; to be noisy",
+    "to rustle; to swoosh",
+    "to make merry"
+   ]
+  },
+  {
+   "id": "j1545710",
+   "word": "揺れる",
+   "reading": "ゆれる",
+   "gloss_en": [
+    "to shake; to sway; to rock; to swing",
+    "to become unstable; to become unsettled; to be shaken; to waver"
+   ]
+  },
+  {
+   "id": "j1238680",
+   "word": "驚く",
+   "reading": "おどろく",
+   "gloss_en": [
+    "to be surprised; to be taken aback; to be amazed; to be astonished",
+    "to be frightened; to be startled; to be alarmed"
+   ]
+  },
+  {
+   "id": "j1329000",
+   "word": "趣味",
+   "reading": "しゅみ",
+   "gloss_en": [
+    "hobby; pastime",
+    "tastes; preference; liking"
+   ]
+  },
+  {
+   "id": "j1357210",
+   "word": "飾る",
+   "reading": "かざる",
+   "gloss_en": [
+    "to decorate; to ornament; to adorn",
+    "to display; to exhibit; to put on show; to arrange",
+    "to mark (e.g. the day with a victory); to adorn (e.g. the front page); to grace (e.g. the cover)"
+   ]
+  },
+  {
+   "id": "j1521400",
+   "word": "僕",
+   "reading": "ぼく",
+   "gloss_en": [
+    "I; me",
+    "you"
+   ]
+  },
+  {
+   "id": "j1208640",
+   "word": "滑る",
+   "reading": "すべる",
+   "gloss_en": [
+    "to slide; to glide; to skate; to ski",
+    "to slip; to skid",
+    "to be slippery"
+   ]
+  },
+  {
+   "id": "j1388410",
+   "word": "先輩",
+   "reading": "せんぱい",
+   "gloss_en": [
+    "senior (at school, work, etc.); superior; elder; older person"
+   ]
+  },
+  {
+   "id": "j1369940",
+   "word": "尋ねる",
+   "reading": "たずねる",
+   "gloss_en": [
+    "to ask; to enquire; to inquire",
+    "to search; to look for; to look into; to investigate"
+   ]
+  },
+  {
+   "id": "j1526920",
+   "word": "漫画",
+   "reading": "まんが",
+   "gloss_en": [
+    "cartoon; comic; comic strip; manga"
+   ]
+  },
+  {
+   "id": "j1523400",
+   "word": "翻訳",
+   "reading": "ほんやく",
+   "gloss_en": [
+    "translation",
+    "deciphering; decoding",
+    "translation"
+   ]
+  },
+  {
+   "id": "j1238550",
+   "word": "鏡",
+   "reading": "かがみ",
+   "gloss_en": [
+    "mirror; looking-glass",
+    "barrel head",
+    "page added at the beginning of a document mentioning its purpose, date, author, etc."
+   ]
+  },
+  {
+   "id": "j2217040",
+   "word": "ご覧になる",
+   "reading": "ごらんになる",
+   "gloss_en": [
+    "to see; to look; to watch",
+    "to try to ..."
+   ]
+  },
+  {
+   "id": "j1270550",
+   "word": "お釣り",
+   "reading": "おつり",
+   "gloss_en": [
+    "change (for a purchase)",
+    "toilet splashback"
+   ]
+  },
+  {
+   "id": "j1434120",
+   "word": "釣る",
+   "reading": "つる",
+   "gloss_en": [
+    "to fish; to angle; to catch",
+    "to lure in; to tempt; to attract; to entice"
+   ]
+  },
+  {
+   "id": "j1579720",
+   "word": "寂しい",
+   "reading": "さびしい",
+   "gloss_en": [
+    "lonely (e.g. person, feeling); lonesome; forlorn",
+    "desolate; deserted; lonely (e.g. place); isolated",
+    "sad"
+   ]
+  },
+  {
+   "id": "j1323500",
+   "word": "邪魔",
+   "reading": "じゃま",
+   "gloss_en": [
+    "hindrance; obstacle; nuisance; disturbance",
+    "to visit (someone's home)",
+    "demon who hinders Buddhist training; demon who obstructs sentient beings from maintaining moral behaviour"
+   ]
+  },
+  {
+   "id": "j1427360",
+   "word": "丁寧",
+   "reading": "ていねい",
+   "gloss_en": [
+    "polite; courteous; civil",
+    "careful; close; thorough; conscientious"
+   ]
+  },
+  {
+   "id": "j1433680",
+   "word": "漬ける",
+   "reading": "つける",
+   "gloss_en": [
+    "to soak (in); to steep; to dip; to dunk",
+    "to pickle; to preserve (in salt, vinegar, etc.)"
+   ]
+  },
+  {
+   "id": "j1258710",
+   "word": "絹",
+   "reading": "きぬ",
+   "gloss_en": [
+    "silk"
+   ]
+  },
+  {
+   "id": "j1004710",
+   "word": "この頃",
+   "reading": "このごろ",
+   "gloss_en": [
+    "these days; nowadays; now; at present"
+   ]
+  },
+  {
+   "id": "j1222700",
+   "word": "汽車",
+   "reading": "きしゃ",
+   "gloss_en": [
+    "steam locomotive; steam train",
+    "non-electric train; diesel train"
+   ]
+  },
+  {
+   "id": "j1002170",
+   "word": "お嬢さん",
+   "reading": "おじょうさん",
+   "gloss_en": [
+    "(another's) daughter",
+    "young lady"
+   ]
+  },
+  {
+   "id": "j1603550",
+   "word": "褒める",
+   "reading": "ほめる",
+   "gloss_en": [
+    "to praise; to commend; to compliment; to speak well of"
+   ]
+  },
+  {
+   "id": "j1599760",
+   "word": "匂い",
+   "reading": "におい",
+   "gloss_en": [
+    "smell; scent; odour; odor",
+    "aura; whiff; smack; flavour",
+    "faint, mist-like pattern along the temper line of a Japanese sword"
+   ]
+  },
+  {
+   "id": "j1172400",
+   "word": "嘘",
+   "reading": "うそ",
+   "gloss_en": [
+    "lie; fib; falsehood; untruth",
+    "mistake; error",
+    "unwise move; bad decision"
+   ]
+  },
+  {
+   "id": "j1467620",
+   "word": "濡れる",
+   "reading": "ぬれる",
+   "gloss_en": [
+    "to get wet"
+   ]
+  },
+  {
+   "id": "j1219510",
+   "word": "嬉しい",
+   "reading": "うれしい",
+   "gloss_en": [
+    "happy; glad; pleased; delighted",
+    "joyful; delightful; gratifying; pleasant"
+   ]
+  },
+  {
+   "id": "j1600280",
+   "word": "喉",
+   "reading": "のど",
+   "gloss_en": [
+    "throat",
+    "singing voice",
+    "gutter (inner margins of a book)"
+   ]
+  },
+  {
+   "id": "j1209240",
+   "word": "噛む",
+   "reading": "かむ",
+   "gloss_en": [
+    "to bite",
+    "to chew; to gnaw; to masticate",
+    "to fumble one's words (esp. during a play, broadcast, etc.); to falter with one's words; to stutter; to stammer"
+   ]
+  },
+  {
+   "id": "j1151120",
+   "word": "挨拶",
+   "reading": "あいさつ",
+   "gloss_en": [
+    "greeting; greetings; salutation; salute",
+    "speech (congratulatory or appreciative); address",
+    "reply; response"
+   ]
+  },
+  {
+   "id": "j1257040",
+   "word": "喧嘩",
+   "reading": "けんか",
+   "gloss_en": [
+    "quarrel; brawl; fight; squabble"
+   ]
+  },
+  {
+   "id": "j1527040",
+   "word": "味噌",
+   "reading": "みそ",
+   "gloss_en": [
+    "miso; fermented condiment usu. made from soybeans",
+    "innards (from crabs, shrimps, etc.) resembling miso",
+    "key point; main point; good part (of something)"
+   ]
+  },
+  {
+   "id": "j1605510",
+   "word": "痩せる",
+   "reading": "やせる",
+   "gloss_en": [
+    "to become thin; to lose weight; to slim",
+    "to become impoverished (of soil); to become sterile; to become infertile; to become barren"
+   ]
+  },
+  {
+   "id": "j1433090",
+   "word": "通学",
+   "reading": "つうがく",
+   "gloss_en": [
+    "commuting to school; school commute"
+   ]
+  },
+  {
+   "id": "j1424410",
+   "word": "中止",
+   "reading": "ちゅうし",
+   "gloss_en": [
+    "interruption; discontinuance; suspension; stoppage",
+    "cancellation (of a planned event); calling off"
+   ]
+  },
+  {
+   "id": "j1413180",
+   "word": "大会",
+   "reading": "たいかい",
+   "gloss_en": [
+    "mass meeting; convention; rally; conference",
+    "tournament; competition; contest; meet",
+    "grand event"
+   ]
+  },
+  {
+   "id": "j1286240",
+   "word": "国会",
+   "reading": "こっかい",
+   "gloss_en": [
+    "National Diet; legislative assembly of Japan (1947-)",
+    "Imperial Diet; legislative assembly of Japan (1889-1947)",
+    "legislative assembly; parliament; congress"
+   ]
+  },
+  {
+   "id": "j1338400",
+   "word": "出会い",
+   "reading": "であい",
+   "gloss_en": [
+    "meeting; rendezvous; encounter",
+    "meeting for the first time; coming across",
+    "confluence"
+   ]
+  },
+  {
+   "id": "j1451900",
+   "word": "同一",
+   "reading": "どういつ",
+   "gloss_en": [
+    "identical; same; one and the same; equal",
+    "fair; equal treatment; without discrimination"
+   ]
+  },
+  {
+   "id": "j1340570",
+   "word": "出来事",
+   "reading": "できごと",
+   "gloss_en": [
+    "occurrence; happening; incident; event"
+   ]
+  },
+  {
+   "id": "j1259620",
+   "word": "見事",
+   "reading": "みごと",
+   "gloss_en": [
+    "splendid; magnificent; excellent; fine",
+    "utter (esp. defeat); total; complete"
+   ]
+  },
+  {
+   "id": "j1477390",
+   "word": "発行",
+   "reading": "はっこう",
+   "gloss_en": [
+    "publication (of a newspaper, magazine, book, etc.); issue",
+    "issue (of banknotes, bonds, passport, etc.)",
+    "raising (an event)"
+   ]
+  },
+  {
+   "id": "j1477500",
+   "word": "発車",
+   "reading": "はっしゃ",
+   "gloss_en": [
+    "departure (of a train, car, etc.); starting; leaving"
+   ]
+  },
+  {
+   "id": "j1206800",
+   "word": "学者",
+   "reading": "がくしゃ",
+   "gloss_en": [
+    "scholar; academic; scientist",
+    "learned person; person of learning"
+   ]
+  },
+  {
+   "id": "j1269720",
+   "word": "後者",
+   "reading": "こうしゃ",
+   "gloss_en": [
+    "the latter; the second",
+    "successor; descendant"
+   ]
+  },
+  {
+   "id": "j1393090",
+   "word": "前者",
+   "reading": "ぜんしゃ",
+   "gloss_en": [
+    "the former; the first"
+   ]
+  },
+  {
+   "id": "j1445470",
+   "word": "土地",
+   "reading": "とち",
+   "gloss_en": [
+    "plot of land; lot; soil",
+    "locality; region; place"
+   ]
+  },
+  {
+   "id": "j1166510",
+   "word": "一方",
+   "reading": "いっぽう",
+   "gloss_en": [
+    "one (esp. of two); the other; one way; the other way",
+    "on the one hand; on the other hand",
+    "whereas; although; but at the same time; meanwhile"
+   ]
+  },
+  {
+   "id": "j1584100",
+   "word": "方々",
+   "reading": "かたがた",
+   "gloss_en": [
+    "people; (all) persons; everyone; ladies and gentlemen"
+   ]
+  },
+  {
+   "id": "j1466360",
+   "word": "入場",
+   "reading": "にゅうじょう",
+   "gloss_en": [
+    "entrance; entering; admission; admittance"
+   ]
+  },
+  {
+   "id": "j1551370",
+   "word": "立ち上がる",
+   "reading": "たちあがる",
+   "gloss_en": [
+    "to stand up; to get up; to rise (to one's feet)",
+    "to recover; to regain one's energy; to rise",
+    "to (stand up and) take action; to rise up (against); to start (doing)"
+   ]
+  },
+  {
+   "id": "j1207130",
+   "word": "学問",
+   "reading": "がくもん",
+   "gloss_en": [
+    "study; scholarship; learning; education",
+    "discipline; branch of learning; (a) science"
+   ]
+  },
+  {
+   "id": "j1468950",
+   "word": "年代",
+   "reading": "ねんだい",
+   "gloss_en": [
+    "age; era; period; date"
+   ]
+  },
+  {
+   "id": "j1411790",
+   "word": "代金",
+   "reading": "だいきん",
+   "gloss_en": [
+    "price; cost; charge; payment"
+   ]
+  },
+  {
+   "id": "j1477910",
+   "word": "発明",
+   "reading": "はつめい",
+   "gloss_en": [
+    "invention"
+   ]
+  },
+  {
+   "id": "j1532310",
+   "word": "明らか",
+   "reading": "あきらか",
+   "gloss_en": [
+    "clear; obvious; evident; plain",
+    "bright; light"
+   ]
+  },
+  {
+   "id": "j1586210",
+   "word": "明かり",
+   "reading": "あかり",
+   "gloss_en": [
+    "light; glow; gleam",
+    "(a) light; lights; lamp"
+   ]
+  },
+  {
+   "id": "j1282100",
+   "word": "行動",
+   "reading": "こうどう",
+   "gloss_en": [
+    "action; conduct; behaviour; behavior"
+   ]
+  },
+  {
+   "id": "j1433180",
+   "word": "通行",
+   "reading": "つうこう",
+   "gloss_en": [
+    "passage (of people or vehicles); passing (through); traffic",
+    "common usage; widespread use"
+   ]
+  },
+  {
+   "id": "j1432880",
+   "word": "通じる",
+   "reading": "つうじる",
+   "gloss_en": [
+    "to be open (to traffic); to lead (to); to connect (to); to run (from, between; e.g. bus service)",
+    "to flow (of a liquid, current, etc.); to pass (through); to get through (e.g. of a signal); to connect (e.g. of a call)",
+    "to be conveyed (of an intention, meaning, etc.); to be understood (by); to be comprehended; to get across (e.g. of an idea)"
+   ]
+  },
+  {
+   "id": "j1412400",
+   "word": "代理",
+   "reading": "だいり",
+   "gloss_en": [
+    "representation; agency; proxy",
+    "proxy; agent; representative; deputy"
+   ]
+  },
+  {
+   "id": "j1562400",
+   "word": "話題",
+   "reading": "わだい",
+   "gloss_en": [
+    "topic; subject",
+    "much talked about; topical; in the news; hot"
+   ]
+  },
+  {
+   "id": "j1156410",
+   "word": "意外",
+   "reading": "いがい",
+   "gloss_en": [
+    "unexpected; surprising; unanticipated; strange"
+   ]
+  },
+  {
+   "id": "j1315610",
+   "word": "持ち上げる",
+   "reading": "もちあげる",
+   "gloss_en": [
+    "to elevate; to raise; to lift up",
+    "to flatter; to extol; to praise to the sky"
+   ]
+  },
+  {
+   "id": "j1155150",
+   "word": "以前",
+   "reading": "いぜん",
+   "gloss_en": [
+    "before; prior to; ago",
+    "the past; before; previously; former times"
+   ]
+  },
+  {
+   "id": "j1155210",
+   "word": "以来",
+   "reading": "いらい",
+   "gloss_en": [
+    "since; henceforth",
+    "ever since"
+   ]
+  },
+  {
+   "id": "j1589340",
+   "word": "思い出",
+   "reading": "おもいで",
+   "gloss_en": [
+    "memories; recollections; reminiscence"
+   ]
+  },
+  {
+   "id": "j1297510",
+   "word": "作家",
+   "reading": "さっか",
+   "gloss_en": [
+    "author; writer; novelist; artist"
+   ]
+  },
+  {
+   "id": "j1286170",
+   "word": "国家",
+   "reading": "こっか",
+   "gloss_en": [
+    "state; country; nation"
+   ]
+  },
+  {
+   "id": "j1575940",
+   "word": "一家",
+   "reading": "いっか",
+   "gloss_en": [
+    "a family; a household; a home; one's family",
+    "(one's own) style; school",
+    "gang; (yakuza) family"
+   ]
+  },
+  {
+   "id": "j1191980",
+   "word": "家事",
+   "reading": "かじ",
+   "gloss_en": [
+    "housework; domestic chores",
+    "family affairs; household matters"
+   ]
+  },
+  {
+   "id": "j1373970",
+   "word": "世間",
+   "reading": "せけん",
+   "gloss_en": [
+    "world; society; people; the public"
+   ]
+  },
+  {
+   "id": "j1424550",
+   "word": "中心",
+   "reading": "ちゅうしん",
+   "gloss_en": [
+    "center; centre; middle; heart",
+    "-centered; -centred; -focused; -oriented"
+   ]
+  },
+  {
+   "id": "j1361000",
+   "word": "心理",
+   "reading": "しんり",
+   "gloss_en": [
+    "state of mind; mentality; psychology"
+   ]
+  },
+  {
+   "id": "j1505650",
+   "word": "文明",
+   "reading": "ぶんめい",
+   "gloss_en": [
+    "civilization; civilisation; culture",
+    "Bunmei era (1469.4.28-1487.7.20)"
+   ]
+  },
+  {
+   "id": "j1197120",
+   "word": "画家",
+   "reading": "がか",
+   "gloss_en": [
+    "painter; artist"
+   ]
+  },
+  {
+   "id": "j1369070",
+   "word": "人物",
+   "reading": "じんぶつ",
+   "gloss_en": [
+    "person; character; figure; personage",
+    "one's character; one's personality",
+    "able person; talented person"
+   ]
+  },
+  {
+   "id": "j1379430",
+   "word": "生物",
+   "reading": "せいぶつ",
+   "gloss_en": [
+    "living thing; organism; creature; life",
+    "biology"
+   ]
+  },
+  {
+   "id": "j1502790",
+   "word": "物理",
+   "reading": "ぶつり",
+   "gloss_en": [
+    "laws of nature; physical laws",
+    "physics"
+   ]
+  },
+  {
+   "id": "j1297950",
+   "word": "作物",
+   "reading": "さくもつ",
+   "gloss_en": [
+    "crop; crops; (agricultural) produce; farm products"
+   ]
+  },
+  {
+   "id": "j1344150",
+   "word": "書物",
+   "reading": "しょもつ",
+   "gloss_en": [
+    "book; volume"
+   ]
+  },
+  {
+   "id": "j1378590",
+   "word": "生き物",
+   "reading": "いきもの",
+   "gloss_en": [
+    "living thing; living creature; animal; life"
+   ]
+  },
+  {
+   "id": "j1306200",
+   "word": "使用",
+   "reading": "しよう",
+   "gloss_en": [
+    "use; application; employment; utilization"
+   ]
+  },
+  {
+   "id": "j1297910",
+   "word": "作品",
+   "reading": "さくひん",
+   "gloss_en": [
+    "work (e.g. book, film, painting, composition); piece; production; opus"
+   ]
+  },
+  {
+   "id": "j1358600",
+   "word": "食品",
+   "reading": "しょくひん",
+   "gloss_en": [
+    "food; food products; foodstuffs"
+   ]
+  },
+  {
+   "id": "j1349170",
+   "word": "少年",
+   "reading": "しょうねん",
+   "gloss_en": [
+    "boy",
+    "juvenile; child"
+   ]
+  },
+  {
+   "id": "j1580290",
+   "word": "少女",
+   "reading": "しょうじょ",
+   "gloss_en": [
+    "girl (usu. between 7 and 17); young lady"
+   ]
+  },
+  {
+   "id": "j1594930",
+   "word": "少々",
+   "reading": "しょうしょう",
+   "gloss_en": [
+    "a little; a bit; a small amount; a few",
+    "a little while; a short time; a moment; a minute"
+   ]
+  },
+  {
+   "id": "j1554280",
+   "word": "料金",
+   "reading": "りょうきん",
+   "gloss_en": [
+    "fee; charge; fare"
+   ]
+  },
+  {
+   "id": "j1367380",
+   "word": "人工",
+   "reading": "じんこう",
+   "gloss_en": [
+    "artificial; man-made; human work; human skill"
+   ]
+  },
+  {
+   "id": "j1609010",
+   "word": "空き",
+   "reading": "あき",
+   "gloss_en": [
+    "space; room; gap; emptiness",
+    "vacancy; opening; empty seat",
+    "free time; time to spare"
+   ]
+  },
+  {
+   "id": "j1502560",
+   "word": "物質",
+   "reading": "ぶっしつ",
+   "gloss_en": [
+    "material; substance",
+    "matter"
+   ]
+  },
+  {
+   "id": "j1515120",
+   "word": "母親",
+   "reading": "ははおや",
+   "gloss_en": [
+    "mother"
+   ]
+  },
+  {
+   "id": "j1497680",
+   "word": "父親",
+   "reading": "ちちおや",
+   "gloss_en": [
+    "father"
+   ]
+  },
+  {
+   "id": "j1365410",
+   "word": "親友",
+   "reading": "しんゆう",
+   "gloss_en": [
+    "close friend; bosom friend; buddy; crony"
+   ]
+  },
+  {
+   "id": "j1505390",
+   "word": "文字",
+   "reading": "もじ",
+   "gloss_en": [
+    "letter (of an alphabet); character",
+    "writing"
+   ]
+  },
+  {
+   "id": "j1537150",
+   "word": "夜明け",
+   "reading": "よあけ",
+   "gloss_en": [
+    "dawn; daybreak"
+   ]
+  },
+  {
+   "id": "j1581730",
+   "word": "注ぐ",
+   "reading": "そそぐ",
+   "gloss_en": [
+    "to pour (into)",
+    "to sprinkle on (from above); to water (e.g. plants); to pour onto; to spray",
+    "to shed (tears)"
+   ]
+  },
+  {
+   "id": "j1370320",
+   "word": "図",
+   "reading": "ず",
+   "gloss_en": [
+    "drawing; picture; diagram; figure",
+    "sight; scene"
+   ]
+  },
+  {
+   "id": "j1333450",
+   "word": "週",
+   "reading": "しゅう",
+   "gloss_en": [
+    "week"
+   ]
+  },
+  {
+   "id": "j2863051",
+   "word": "夕べ",
+   "reading": "ゆうべ",
+   "gloss_en": [
+    "evening",
+    "evening (of a special event)",
+    "last night; yesterday evening"
+   ]
+  },
+  {
+   "id": "j1545770",
+   "word": "曜日",
+   "reading": "ようび",
+   "gloss_en": [
+    "day of the week"
+   ]
+  },
+  {
+   "id": "j1206610",
+   "word": "学会",
+   "reading": "がっかい",
+   "gloss_en": [
+    "learned society; scientific society; academy; academic meeting"
+   ]
+  },
+  {
+   "id": "j1281930",
+   "word": "行事",
+   "reading": "ぎょうじ",
+   "gloss_en": [
+    "event; function"
+   ]
+  },
+  {
+   "id": "j1002390",
+   "word": "お大事に",
+   "reading": "おだいじに",
+   "gloss_en": [
+    "take care of yourself; get well soon"
+   ]
+  },
+  {
+   "id": "j1466260",
+   "word": "入社",
+   "reading": "にゅうしゃ",
+   "gloss_en": [
+    "joining a company; getting a job with a company; starting work at a company"
+   ]
+  },
+  {
+   "id": "j1477750",
+   "word": "発電",
+   "reading": "はつでん",
+   "gloss_en": [
+    "generation of electricity; power generation",
+    "sending a telegram (now usu. for congratulations, condolences, etc.); telegraphing"
+   ]
+  },
+  {
+   "id": "j2857436",
+   "word": "発つ",
+   "reading": "たつ",
+   "gloss_en": [
+    "to depart (on a journey, trip, etc.); to leave; to set off; to start"
+   ]
+  },
+  {
+   "id": "j1622630",
+   "word": "地下水",
+   "reading": "ちかすい",
+   "gloss_en": [
+    "groundwater; underground water"
+   ]
+  },
+  {
+   "id": "j1227700",
+   "word": "休業",
+   "reading": "きゅうぎょう",
+   "gloss_en": [
+    "suspension of business; temporary closure (of a store, school, etc.); shutdown; holiday"
+   ]
+  },
+  {
+   "id": "j1287180",
+   "word": "国立",
+   "reading": "こくりつ",
+   "gloss_en": [
+    "national; founded and run by the central government"
+   ]
+  },
+  {
+   "id": "j1202560",
+   "word": "開会",
+   "reading": "かいかい",
+   "gloss_en": [
+    "opening of a meeting"
+   ]
+  },
+  {
+   "id": "j1328250",
+   "word": "手入れ",
+   "reading": "ていれ",
+   "gloss_en": [
+    "care; looking after; repair; maintenance",
+    "(police) raid; crackdown"
+   ]
+  },
+  {
+   "id": "j1443810",
+   "word": "電力",
+   "reading": "でんりょく",
+   "gloss_en": [
+    "electric power"
+   ]
+  },
+  {
+   "id": "j1207180",
+   "word": "学力",
+   "reading": "がくりょく",
+   "gloss_en": [
+    "scholarly ability; scholarship; knowledge; literary ability"
+   ]
+  },
+  {
+   "id": "j1532300",
+   "word": "明け方",
+   "reading": "あけがた",
+   "gloss_en": [
+    "dawn; daybreak"
+   ]
+  },
+  {
+   "id": "j1594050",
+   "word": "明々後日",
+   "reading": "しあさって",
+   "gloss_en": [
+    "in three days' time; two days after tomorrow"
+   ]
+  },
+  {
+   "id": "j1535700",
+   "word": "目立つ",
+   "reading": "めだつ",
+   "gloss_en": [
+    "to be conspicuous; to stand out"
+   ]
+  },
+  {
+   "id": "j1414570",
+   "word": "大通り",
+   "reading": "おおどおり",
+   "gloss_en": [
+    "main street; avenue; boulevard"
+   ]
+  },
+  {
+   "id": "j1164910",
+   "word": "一通り",
+   "reading": "ひととおり",
+   "gloss_en": [
+    "generally; in the main; briefly (look over, explain, etc.); roughly",
+    "(more or less) everything; all parts; bit of everything; whole process",
+    "ordinary; usual; average; common"
+   ]
+  },
+  {
+   "id": "j1202850",
+   "word": "開通",
+   "reading": "かいつう",
+   "gloss_en": [
+    "opening (of a new road, railway, etc.); going into operation (e.g. telephone communication); beginning services",
+    "reopening (e.g. of a road to traffic); resumption of services"
+   ]
+  },
+  {
+   "id": "j1368820",
+   "word": "人通り",
+   "reading": "ひとどおり",
+   "gloss_en": [
+    "pedestrian traffic"
+   ]
+  },
+  {
+   "id": "j1264080",
+   "word": "言い出す",
+   "reading": "いいだす",
+   "gloss_en": [
+    "to begin to say; to start talking; to broach (a matter); to bring up",
+    "to be the first to say; to suggest (doing); to propose"
+   ]
+  },
+  {
+   "id": "j1325420",
+   "word": "主語",
+   "reading": "しゅご",
+   "gloss_en": [
+    "subject"
+   ]
+  },
+  {
+   "id": "j1378790",
+   "word": "生意気",
+   "reading": "なまいき",
+   "gloss_en": [
+    "impertinent; saucy; cheeky; impudent"
+   ]
+  },
+  {
+   "id": "j1451350",
+   "word": "動作",
+   "reading": "どうさ",
+   "gloss_en": [
+    "movement (of the body); action; motion; gesture",
+    "bearing; carriage; behaviour; behavior",
+    "operation (of a machine, software, etc.); running; working; functioning"
+   ]
+  },
+  {
+   "id": "j1297710",
+   "word": "作者",
+   "reading": "さくしゃ",
+   "gloss_en": [
+    "creator (of a work); author; writer; artist"
+   ]
+  },
+  {
+   "id": "j1531500",
+   "word": "名作",
+   "reading": "めいさく",
+   "gloss_en": [
+    "masterpiece; masterwork"
+   ]
+  },
+  {
+   "id": "j1433570",
+   "word": "通用",
+   "reading": "つうよう",
+   "gloss_en": [
+    "(common) use (of a language, currency, etc.); current use; circulation; currency",
+    "to be accepted (e.g. of a way of thinking); to work (of an excuse, trick, etc.); to hold true (e.g. of a theory); to apply",
+    "going in and out; entrance and exit"
+   ]
+  },
+  {
+   "id": "j1283830",
+   "word": "高度",
+   "reading": "こうど",
+   "gloss_en": [
+    "altitude; height; elevation",
+    "high-degree; high-grade; advanced; sophisticated"
+   ]
+  },
+  {
+   "id": "j1469050",
+   "word": "年度",
+   "reading": "ねんど",
+   "gloss_en": [
+    "fiscal year (usu. April 1 to March 31 in Japan); financial year",
+    "academic year; school year",
+    "product year"
+   ]
+  },
+  {
+   "id": "j1524710",
+   "word": "毎度",
+   "reading": "まいど",
+   "gloss_en": [
+    "each time; every time; always; often",
+    "thank you for your continued patronage; thank you for your support; greetings!; welcome!",
+    "hello; I'm coming in"
+   ]
+  },
+  {
+   "id": "j1236230",
+   "word": "強気",
+   "reading": "つよき",
+   "gloss_en": [
+    "confident; assured; self-assured; firm",
+    "bullish"
+   ]
+  },
+  {
+   "id": "j1554940",
+   "word": "力強い",
+   "reading": "ちからづよい",
+   "gloss_en": [
+    "powerful; strong; forceful; vigorous",
+    "reassuring; encouraging"
+   ]
+  },
+  {
+   "id": "j1155100",
+   "word": "以後",
+   "reading": "いご",
+   "gloss_en": [
+    "after this; from now on; hereafter",
+    "thereafter; since (then); after"
+   ]
+  },
+  {
+   "id": "j1191990",
+   "word": "家主",
+   "reading": "やぬし",
+   "gloss_en": [
+    "landlord; landlady",
+    "house owner; home owner; head of the household"
+   ]
+  },
+  {
+   "id": "j1424690",
+   "word": "中世",
+   "reading": "ちゅうせい",
+   "gloss_en": [
+    "Middle Ages (in Japan esp. the Kamakura and Muromachi periods); medieval times; mediaeval times"
+   ]
+  },
+  {
+   "id": "j1274120",
+   "word": "公正",
+   "reading": "こうせい",
+   "gloss_en": [
+    "justice; fairness; impartiality"
+   ]
+  },
+  {
+   "id": "j1236940",
+   "word": "教わる",
+   "reading": "おそわる",
+   "gloss_en": [
+    "to be taught; to learn; to take lessons in"
+   ]
+  },
+  {
+   "id": "j1505510",
+   "word": "文体",
+   "reading": "ぶんたい",
+   "gloss_en": [
+    "literary style",
+    "form of (written) language (e.g. classical, modern)"
+   ]
+  },
+  {
+   "id": "j2847540",
+   "word": "元気でね",
+   "reading": "げんきでね",
+   "gloss_en": [
+    "take care; take good care of yourself"
+   ]
+  },
+  {
+   "id": "j1335830",
+   "word": "重ねる",
+   "reading": "かさねる",
+   "gloss_en": [
+    "to pile up; to heap up; to stack up; to put on top of another",
+    "to repeat many times over; to go through repeatedly; to accumulate"
+   ]
+  },
+  {
+   "id": "j1336980",
+   "word": "重力",
+   "reading": "じゅうりょく",
+   "gloss_en": [
+    "gravity; gravitation; gravitational pull"
+   ]
+  },
+  {
+   "id": "j1595360",
+   "word": "重体",
+   "reading": "じゅうたい",
+   "gloss_en": [
+    "serious condition; critical condition"
+   ]
+  },
+  {
+   "id": "j1578110",
+   "word": "近々",
+   "reading": "ちかぢか",
+   "gloss_en": [
+    "soon; before long; shortly; in the near future",
+    "close (by); near; nearby"
+   ]
+  },
+  {
+   "id": "j1477810",
+   "word": "発売",
+   "reading": "はつばい",
+   "gloss_en": [
+    "sale; offering for sale; putting on sale; putting on the market"
+   ]
+  },
+  {
+   "id": "j1588500",
+   "word": "売り上げ",
+   "reading": "うりあげ",
+   "gloss_en": [
+    "amount sold; sales; proceeds; takings"
+   ]
+  },
+  {
+   "id": "j1588590",
+   "word": "売れ行き",
+   "reading": "うれゆき",
+   "gloss_en": [
+    "sales; demand"
+   ]
+  },
+  {
+   "id": "j1433470",
+   "word": "通知",
+   "reading": "つうち",
+   "gloss_en": [
+    "notice; notification; report; posting",
+    "notification (on a smartphone, PC, etc.)"
+   ]
+  },
+  {
+   "id": "j1420620",
+   "word": "知人",
+   "reading": "ちじん",
+   "gloss_en": [
+    "friend; acquaintance"
+   ]
+  },
+  {
+   "id": "j1344130",
+   "word": "書道",
+   "reading": "しょどう",
+   "gloss_en": [
+    "calligraphy (esp. Asian calligraphy based on Chinese characters)"
+   ]
+  },
+  {
+   "id": "j1333600",
+   "word": "集会",
+   "reading": "しゅうかい",
+   "gloss_en": [
+    "meeting; assembly; gathering; congregation"
+   ]
+  },
+  {
+   "id": "j1333620",
+   "word": "集金",
+   "reading": "しゅうきん",
+   "gloss_en": [
+    "money collection"
+   ]
+  },
+  {
+   "id": "j1603290",
+   "word": "別々",
+   "reading": "べつべつ",
+   "gloss_en": [
+    "separate; respective; different"
+   ]
+  },
+  {
+   "id": "j1531810",
+   "word": "名物",
+   "reading": "めいぶつ",
+   "gloss_en": [
+    "famous product; special product; speciality; specialty"
+   ]
+  },
+  {
+   "id": "j1502490",
+   "word": "物語る",
+   "reading": "ものがたる",
+   "gloss_en": [
+    "to tell (a story); to give an account of (an event, experience, etc.); to relate; to recount",
+    "to tell of; to show; to indicate; to prove"
+   ]
+  },
+  {
+   "id": "j1587840",
+   "word": "入れ物",
+   "reading": "いれもの",
+   "gloss_en": [
+    "container; case; receptacle",
+    "coffin; casket"
+   ]
+  },
+  {
+   "id": "j1186230",
+   "word": "下品",
+   "reading": "げひん",
+   "gloss_en": [
+    "vulgar; indecent; coarse; crude"
+   ]
+  },
+  {
+   "id": "j1464910",
+   "word": "日用品",
+   "reading": "にちようひん",
+   "gloss_en": [
+    "daily necessities; everyday item"
+   ]
+  },
+  {
+   "id": "j1310920",
+   "word": "死体",
+   "reading": "したい",
+   "gloss_en": [
+    "dead body; corpse; cadaver; carcass"
+   ]
+  },
+  {
+   "id": "j1455250",
+   "word": "特売",
+   "reading": "とくばい",
+   "gloss_en": [
+    "special sale; bargain sale"
+   ]
+  },
+  {
+   "id": "j1455200",
+   "word": "特長",
+   "reading": "とくちょう",
+   "gloss_en": [
+    "strong point; forte; merit; strength"
+   ]
+  },
+  {
+   "id": "j1311420",
+   "word": "私立",
+   "reading": "しりつ",
+   "gloss_en": [
+    "private (establishment)"
+   ]
+  },
+  {
+   "id": "j1307570",
+   "word": "始終",
+   "reading": "しじゅう",
+   "gloss_en": [
+    "continuously; from beginning to end; from first to last"
+   ]
+  },
+  {
+   "id": "j1278590",
+   "word": "広場",
+   "reading": "ひろば",
+   "gloss_en": [
+    "public square; square; plaza; piazza",
+    "open space; clearing"
+   ]
+  },
+  {
+   "id": "j1602380",
+   "word": "広々",
+   "reading": "ひろびろ",
+   "gloss_en": [
+    "extensive; spacious"
+   ]
+  },
+  {
+   "id": "j1580620",
+   "word": "真っ白",
+   "reading": "まっしろ",
+   "gloss_en": [
+    "pure white",
+    "blank (e.g. mind, paper)"
+   ]
+  },
+  {
+   "id": "j1363260",
+   "word": "真っ先",
+   "reading": "まっさき",
+   "gloss_en": [
+    "the head; the foremost; beginning; the very front"
+   ]
+  },
+  {
+   "id": "j1193860",
+   "word": "火口",
+   "reading": "かこう",
+   "gloss_en": [
+    "(volcanic) crater; caldera",
+    "burner (of a boiler)"
+   ]
+  },
+  {
+   "id": "j1541690",
+   "word": "有料",
+   "reading": "ゆうりょう",
+   "gloss_en": [
+    "fee-charging; paid; not free",
+    "toll road"
+   ]
+  },
+  {
+   "id": "j1278130",
+   "word": "工事",
+   "reading": "こうじ",
+   "gloss_en": [
+    "construction work"
+   ]
+  },
+  {
+   "id": "j1413690",
+   "word": "大工",
+   "reading": "だいく",
+   "gloss_en": [
+    "carpenter"
+   ]
+  },
+  {
+   "id": "j1277980",
+   "word": "工員",
+   "reading": "こういん",
+   "gloss_en": [
+    "factory worker"
+   ]
+  },
+  {
+   "id": "j1245790",
+   "word": "空中",
+   "reading": "くうちゅう",
+   "gloss_en": [
+    "(in) the air; midair; sky"
+   ]
+  },
+  {
+   "id": "j1363600",
+   "word": "真空",
+   "reading": "しんくう",
+   "gloss_en": [
+    "vacuum",
+    "absolute void; complete vacuity"
+   ]
+  },
+  {
+   "id": "j1551350",
+   "word": "立ち止まる",
+   "reading": "たちどまる",
+   "gloss_en": [
+    "to stop (in one's tracks); to come to a stop; to halt; to pause"
+   ]
+  },
+  {
+   "id": "j1402850",
+   "word": "送別",
+   "reading": "そうべつ",
+   "gloss_en": [
+    "farewell; send-off"
+   ]
+  },
+  {
+   "id": "j1402870",
+   "word": "送料",
+   "reading": "そうりょう",
+   "gloss_en": [
+    "postage; carriage; shipping charge"
+   ]
+  },
+  {
+   "id": "j1473870",
+   "word": "売り切れ",
+   "reading": "うりきれ",
+   "gloss_en": [
+    "sold-out"
+   ]
+  },
+  {
+   "id": "j1704220",
+   "word": "転々",
+   "reading": "てんてん",
+   "gloss_en": [
+    "moving from place to place; being passed around repeatedly",
+    "rolling about"
+   ]
+  },
+  {
+   "id": "j1597480",
+   "word": "着々",
+   "reading": "ちゃくちゃく",
+   "gloss_en": [
+    "steadily"
+   ]
+  },
+  {
+   "id": "j1344120",
+   "word": "書店",
+   "reading": "しょてん",
+   "gloss_en": [
+    "bookshop; bookstore"
+   ]
+  },
+  {
+   "id": "j1474040",
+   "word": "売店",
+   "reading": "ばいてん",
+   "gloss_en": [
+    "stand; stall; booth; kiosk"
+   ]
+  },
+  {
+   "id": "j1400240",
+   "word": "早口",
+   "reading": "はやくち",
+   "gloss_en": [
+    "fast-talking; rapid talking"
+   ]
+  },
+  {
+   "id": "j1173710",
+   "word": "映る",
+   "reading": "うつる",
+   "gloss_en": [
+    "to be reflected; to harmonize with (harmonise); to come out (photo); to be projected"
+   ]
+  },
+  {
+   "id": "j1174620",
+   "word": "英文",
+   "reading": "えいぶん",
+   "gloss_en": [
+    "English writing; English sentence; English text",
+    "English literature; English lit"
+   ]
+  },
+  {
+   "id": "j1305130",
+   "word": "仕上がる",
+   "reading": "しあがる",
+   "gloss_en": [
+    "to be finished; to be completed; to be done"
+   ]
+  },
+  {
+   "id": "j1421490",
+   "word": "地味",
+   "reading": "じみ",
+   "gloss_en": [
+    "plain; simple; subdued; sober",
+    "reserved (behaviour, attitude, etc.); modest; quiet; unobtrusive",
+    "quite; a (little) bit"
+   ]
+  },
+  {
+   "id": "j1377980",
+   "word": "正味",
+   "reading": "しょうみ",
+   "gloss_en": [
+    "net (amount); clear; full (e.g. working hours)",
+    "net weight",
+    "net price; cost price"
+   ]
+  },
+  {
+   "id": "j1322120",
+   "word": "写生",
+   "reading": "しゃせい",
+   "gloss_en": [
+    "sketching; drawing from nature; portrayal; description"
+   ]
+  },
+  {
+   "id": "j1536060",
+   "word": "問答",
+   "reading": "もんどう",
+   "gloss_en": [
+    "questions and answers; dialogue"
+   ]
+  },
+  {
+   "id": "j1536530",
+   "word": "夜間",
+   "reading": "やかん",
+   "gloss_en": [
+    "night; nighttime"
+   ]
+  },
+  {
+   "id": "j1584820",
+   "word": "夜行",
+   "reading": "やこう",
+   "gloss_en": [
+    "night travel; walking around at night",
+    "night train",
+    "nightly procession of monsters, spirits, etc."
+   ]
+  },
+  {
+   "id": "j1268300",
+   "word": "五十音",
+   "reading": "ごじゅうおん",
+   "gloss_en": [
+    "the Japanese syllabary"
+   ]
+  },
+  {
+   "id": "j1463920",
+   "word": "日帰り",
+   "reading": "ひがえり",
+   "gloss_en": [
+    "day trip"
+   ]
+  },
+  {
+   "id": "j1474050",
+   "word": "売買",
+   "reading": "ばいばい",
+   "gloss_en": [
+    "trade; buying and selling; trafficking (e.g. of humans, arms, drugs); dealing"
+   ]
+  },
+  {
+   "id": "j1156740",
+   "word": "意地悪",
+   "reading": "いじわる",
+   "gloss_en": [
+    "malicious; ill-tempered; unkind; mean"
+   ]
+  },
+  {
+   "id": "j1595940",
+   "word": "図々しい",
+   "reading": "ずうずうしい",
+   "gloss_en": [
+    "impudent; shameless; brazen; forward"
+   ]
+  },
+  {
+   "id": "j1888910",
+   "word": "先々週",
+   "reading": "せんせんしゅう",
+   "gloss_en": [
+    "week before last"
+   ]
+  },
+  {
+   "id": "j1612710",
+   "word": "ちり紙",
+   "reading": "ちりがみ",
+   "gloss_en": [
+    "tissue paper; toilet paper"
+   ]
+  },
+  {
+   "id": "j1604050",
+   "word": "真っ黒",
+   "reading": "まっくろ",
+   "gloss_en": [
+    "pitch-black; jet-black; black",
+    "strongly tanned; deeply sunburnt",
+    "sooty; black with dirt"
+   ]
+  },
+  {
+   "id": "j1587180",
+   "word": "生け花",
+   "reading": "いけばな",
+   "gloss_en": [
+    "ikebana; Japanese art of flower arrangement",
+    "fresh flower; natural flower"
+   ]
+  },
+  {
+   "id": "j1383560",
+   "word": "赤道",
+   "reading": "せきどう",
+   "gloss_en": [
+    "equator",
+    "(celestial) equator"
+   ]
+  },
+  {
+   "id": "j1604080",
+   "word": "真っ青",
+   "reading": "まっさお",
+   "gloss_en": [
+    "deep blue; bright blue",
+    "ghastly pale; pallid; white as a sheet"
+   ]
+  },
+  {
+   "id": "j1381760",
+   "word": "青白い",
+   "reading": "あおじろい",
+   "gloss_en": [
+    "pale; pallid",
+    "bluish-white"
+   ]
+  },
+  {
+   "id": "j1381570",
+   "word": "青少年",
+   "reading": "せいしょうねん",
+   "gloss_en": [
+    "young people (ages 12 to 25); youth; the younger generation",
+    "persons under the age of 18"
+   ]
+  },
+  {
+   "id": "j1589660",
+   "word": "会館",
+   "reading": "かいかん",
+   "gloss_en": [
+    "meeting hall; assembly hall"
+   ]
+  },
+  {
+   "id": "j1191780",
+   "word": "家屋",
+   "reading": "かおく",
+   "gloss_en": [
+    "house; building"
+   ]
+  },
+  {
+   "id": "j1182680",
+   "word": "屋外",
+   "reading": "おくがい",
+   "gloss_en": [
+    "outdoors; outside"
+   ]
+  },
+  {
+   "id": "j1455080",
+   "word": "特色",
+   "reading": "とくしょく",
+   "gloss_en": [
+    "characteristic; (distinctive) feature; peculiarity; distinguishing quality",
+    "spot color; spot colour"
+   ]
+  },
+  {
+   "id": "j1317900",
+   "word": "自習",
+   "reading": "じしゅう",
+   "gloss_en": [
+    "self-study; teaching oneself",
+    "studying by oneself (at school) while the teacher is absent"
+   ]
+  },
+  {
+   "id": "j1333110",
+   "word": "習字",
+   "reading": "しゅうじ",
+   "gloss_en": [
+    "penmanship; calligraphy"
+   ]
+  },
+  {
+   "id": "j1448230",
+   "word": "東洋",
+   "reading": "とうよう",
+   "gloss_en": [
+    "the East; the Orient; (East) Asia"
+   ]
+  },
+  {
+   "id": "j1201790",
+   "word": "海洋",
+   "reading": "かいよう",
+   "gloss_en": [
+    "ocean; sea"
+   ]
+  },
+  {
+   "id": "j1794470",
+   "word": "洋品店",
+   "reading": "ようひんてん",
+   "gloss_en": [
+    "shop that handles Western-style apparel and accessories"
+   ]
+  },
+  {
+   "id": "j1542750",
+   "word": "夕日",
+   "reading": "ゆうひ",
+   "gloss_en": [
+    "evening sun; setting sun"
+   ]
+  },
+  {
+   "id": "j1542820",
+   "word": "夕立",
+   "reading": "ゆうだち",
+   "gloss_en": [
+    "(sudden, heavy) shower (on a summer afternoon or evening); evening shower"
+   ]
+  },
+  {
+   "id": "j1590240",
+   "word": "貸出",
+   "reading": "かしだし",
+   "gloss_en": [
+    "lending; loaning"
+   ]
+  },
+  {
+   "id": "j1411170",
+   "word": "貸家",
+   "reading": "かしや",
+   "gloss_en": [
+    "house for rent"
+   ]
+  },
+  {
+   "id": "j1609530",
+   "word": "貸間",
+   "reading": "かしま",
+   "gloss_en": [
+    "room to let; room for rent"
+   ]
+  },
+  {
+   "id": "j1983730",
+   "word": "茶色い",
+   "reading": "ちゃいろい",
+   "gloss_en": [
+    "light brown; tawny"
+   ]
+  },
+  {
+   "id": "j1242750",
+   "word": "金魚",
+   "reading": "きんぎょ",
+   "gloss_en": [
+    "goldfish (Carassius auratus)"
+   ]
   }
  ],
  "kanji": [
@@ -2995,6 +4990,18 @@
    "meaning_en": [
     "one",
     "one radical (no.1)"
+   ]
+  },
+  {
+   "k": "丁",
+   "eum": [
+    "정"
+   ],
+   "meaning_en": [
+    "street",
+    "ward",
+    "town",
+    "counter for guns, tools, leaves or cakes of something"
    ]
   },
   {
@@ -3078,6 +5085,15 @@
     "thing",
     "fact",
     "business"
+   ]
+  },
+  {
+   "k": "五",
+   "eum": [
+    "오"
+   ],
+   "meaning_en": [
+    "five"
    ]
   },
   {
@@ -3227,6 +5243,18 @@
    ]
   },
   {
+   "k": "僕",
+   "eum": [
+    "복"
+   ],
+   "meaning_en": [
+    "me",
+    "I (male)",
+    "servant",
+    "manservant"
+   ]
+  },
+  {
    "k": "元",
    "eum": [
     "원"
@@ -3360,6 +5388,16 @@
    ]
   },
   {
+   "k": "前",
+   "eum": [
+    "전"
+   ],
+   "meaning_en": [
+    "in front",
+    "before"
+   ]
+  },
+  {
    "k": "力",
    "eum": [
     "력",
@@ -3397,6 +5435,18 @@
    ]
   },
   {
+   "k": "匂",
+   "eum": [
+    "내"
+   ],
+   "meaning_en": [
+    "fragrant",
+    "stink",
+    "glow",
+    "insinuate"
+   ]
+  },
+  {
    "k": "医",
    "eum": [
     "예",
@@ -3405,6 +5455,15 @@
    "meaning_en": [
     "doctor",
     "medicine"
+   ]
+  },
+  {
+   "k": "十",
+   "eum": [
+    "십"
+   ],
+   "meaning_en": [
+    "ten"
    ]
   },
   {
@@ -3420,6 +5479,18 @@
    ]
   },
   {
+   "k": "厳",
+   "eum": [
+    "엄"
+   ],
+   "meaning_en": [
+    "stern",
+    "strictness",
+    "severity",
+    "rigidity"
+   ]
+  },
+  {
    "k": "去",
    "eum": [
     "거"
@@ -3429,6 +5500,15 @@
     "past",
     "quit",
     "leave"
+   ]
+  },
+  {
+   "k": "友",
+   "eum": [
+    "우"
+   ],
+   "meaning_en": [
+    "friend"
    ]
   },
   {
@@ -3484,6 +5564,17 @@
    ]
   },
   {
+   "k": "呂",
+   "eum": [
+    "려",
+    "여"
+   ],
+   "meaning_en": [
+    "spine",
+    "backbone"
+   ]
+  },
+  {
    "k": "味",
    "eum": [
     "미"
@@ -3530,6 +5621,66 @@
    ]
   },
   {
+   "k": "喉",
+   "eum": [
+    "후"
+   ],
+   "meaning_en": [
+    "throat",
+    "voice"
+   ]
+  },
+  {
+   "k": "喧",
+   "eum": [
+    "훤"
+   ],
+   "meaning_en": [
+    "noisy",
+    "boisterous"
+   ]
+  },
+  {
+   "k": "嘘",
+   "eum": [
+    "허"
+   ],
+   "meaning_en": [
+    "lie",
+    "falsehood"
+   ]
+  },
+  {
+   "k": "嘩",
+   "eum": [
+    "화"
+   ],
+   "meaning_en": [
+    "noisy"
+   ]
+  },
+  {
+   "k": "噌",
+   "eum": [
+    "쟁",
+    "증"
+   ],
+   "meaning_en": [
+    "boisterous"
+   ]
+  },
+  {
+   "k": "噛",
+   "eum": [
+    "교"
+   ],
+   "meaning_en": [
+    "chew",
+    "bite",
+    "gnaw"
+   ]
+  },
+  {
    "k": "図",
    "eum": [
     "도"
@@ -3539,6 +5690,27 @@
     "drawing",
     "plan",
     "extraordinary"
+   ]
+  },
+  {
+   "k": "国",
+   "eum": [
+    "국"
+   ],
+   "meaning_en": [
+    "country"
+   ]
+  },
+  {
+   "k": "土",
+   "eum": [
+    "토"
+   ],
+   "meaning_en": [
+    "soil",
+    "earth",
+    "ground",
+    "Turkey"
    ]
   },
   {
@@ -3569,6 +5741,17 @@
    "meaning_en": [
     "location",
     "place"
+   ]
+  },
+  {
+   "k": "壊",
+   "eum": [
+    "쾨"
+   ],
+   "meaning_en": [
+    "demolition",
+    "break",
+    "destroy"
    ]
   },
   {
@@ -3639,6 +5822,17 @@
    ]
   },
   {
+   "k": "女",
+   "eum": [
+    "녀",
+    "여"
+   ],
+   "meaning_en": [
+    "woman",
+    "female"
+   ]
+  },
+  {
    "k": "妹",
    "eum": [
     "매"
@@ -3664,6 +5858,29 @@
    "meaning_en": [
     "commence",
     "begin"
+   ]
+  },
+  {
+   "k": "嬉",
+   "eum": [
+    "희"
+   ],
+   "meaning_en": [
+    "glad",
+    "pleased",
+    "rejoice"
+   ]
+  },
+  {
+   "k": "嬢",
+   "eum": [
+    "양"
+   ],
+   "meaning_en": [
+    "lass",
+    "girl",
+    "Miss",
+    "daughter"
    ]
   },
   {
@@ -3723,6 +5940,55 @@
     "home",
     "family",
     "professional"
+   ]
+  },
+  {
+   "k": "寂",
+   "eum": [
+    "적"
+   ],
+   "meaning_en": [
+    "loneliness",
+    "quietly",
+    "mellow",
+    "mature"
+   ]
+  },
+  {
+   "k": "寧",
+   "eum": [
+    "녕",
+    "령",
+    "영"
+   ],
+   "meaning_en": [
+    "rather",
+    "preferably",
+    "peaceful",
+    "quiet"
+   ]
+  },
+  {
+   "k": "射",
+   "eum": [
+    "사"
+   ],
+   "meaning_en": [
+    "shoot",
+    "shine into",
+    "onto",
+    "archery"
+   ]
+  },
+  {
+   "k": "尋",
+   "eum": [
+    "심"
+   ],
+   "meaning_en": [
+    "inquire",
+    "fathom",
+    "look for"
    ]
   },
   {
@@ -3943,6 +6209,16 @@
    ]
   },
   {
+   "k": "拶",
+   "eum": [
+    "찰"
+   ],
+   "meaning_en": [
+    "be imminent",
+    "draw close"
+   ]
+  },
+  {
    "k": "持",
    "eum": [
     "지"
@@ -3950,6 +6226,29 @@
    "meaning_en": [
     "hold",
     "have"
+   ]
+  },
+  {
+   "k": "挨",
+   "eum": [
+    "애"
+   ],
+   "meaning_en": [
+    "approach",
+    "draw near",
+    "push open"
+   ]
+  },
+  {
+   "k": "揺",
+   "eum": [
+    "요"
+   ],
+   "meaning_en": [
+    "swing",
+    "shake",
+    "sway",
+    "rock"
    ]
   },
   {
@@ -4101,6 +6400,17 @@
    ]
   },
   {
+   "k": "暑",
+   "eum": [
+    "서"
+   ],
+   "meaning_en": [
+    "sultry",
+    "hot",
+    "summer heat"
+   ]
+  },
+  {
    "k": "曜",
    "eum": [
     "요"
@@ -4165,6 +6475,16 @@
    ]
   },
   {
+   "k": "木",
+   "eum": [
+    "목"
+   ],
+   "meaning_en": [
+    "tree",
+    "wood"
+   ]
+  },
+  {
    "k": "来",
    "eum": [
     "래"
@@ -4174,6 +6494,15 @@
     "due",
     "next",
     "cause"
+   ]
+  },
+  {
+   "k": "東",
+   "eum": [
+    "동"
+   ],
+   "meaning_en": [
+    "east"
    ]
   },
   {
@@ -4252,6 +6581,24 @@
    ]
   },
   {
+   "k": "母",
+   "eum": [
+    "모"
+   ],
+   "meaning_en": [
+    "mother"
+   ]
+  },
+  {
+   "k": "毎",
+   "eum": [
+    "매"
+   ],
+   "meaning_en": [
+    "every"
+   ]
+  },
+  {
    "k": "気",
    "eum": [
     "기"
@@ -4270,6 +6617,16 @@
    ],
    "meaning_en": [
     "water"
+   ]
+  },
+  {
+   "k": "汽",
+   "eum": [
+    "기"
+   ],
+   "meaning_en": [
+    "vapor",
+    "steam"
    ]
   },
   {
@@ -4297,6 +6654,18 @@
    ]
   },
   {
+   "k": "派",
+   "eum": [
+    "파"
+   ],
+   "meaning_en": [
+    "faction",
+    "group",
+    "party",
+    "clique"
+   ]
+  },
+  {
    "k": "海",
    "eum": [
     "해"
@@ -4304,6 +6673,19 @@
    "meaning_en": [
     "sea",
     "ocean"
+   ]
+  },
+  {
+   "k": "滑",
+   "eum": [
+    "골",
+    "활"
+   ],
+   "meaning_en": [
+    "slippery",
+    "slide",
+    "slip",
+    "fail exam"
    ]
   },
   {
@@ -4317,12 +6699,56 @@
    ]
   },
   {
+   "k": "漫",
+   "eum": [
+    "만"
+   ],
+   "meaning_en": [
+    "cartoon",
+    "involuntarily",
+    "unrestrained",
+    "in spite of oneself"
+   ]
+  },
+  {
+   "k": "漬",
+   "eum": [
+    "지"
+   ],
+   "meaning_en": [
+    "pickling",
+    "soak",
+    "moisten",
+    "steep"
+   ]
+  },
+  {
+   "k": "濡",
+   "eum": [
+    "유"
+   ],
+   "meaning_en": [
+    "get wet",
+    "damp",
+    "make love"
+   ]
+  },
+  {
    "k": "火",
    "eum": [
     "화"
    ],
    "meaning_en": [
     "fire"
+   ]
+  },
+  {
+   "k": "父",
+   "eum": [
+    "부"
+   ],
+   "meaning_en": [
+    "father"
    ]
   },
   {
@@ -4452,6 +6878,15 @@
    ]
   },
   {
+   "k": "痩",
+   "eum": [
+    "수"
+   ],
+   "meaning_en": [
+    "get thin"
+   ]
+  },
+  {
    "k": "発",
    "eum": [
     "발"
@@ -4464,12 +6899,32 @@
    ]
   },
   {
+   "k": "白",
+   "eum": [
+    "백"
+   ],
+   "meaning_en": [
+    "white"
+   ]
+  },
+  {
    "k": "百",
    "eum": [
     "백"
    ],
    "meaning_en": [
     "hundred"
+   ]
+  },
+  {
+   "k": "盛",
+   "eum": [
+    "성"
+   ],
+   "meaning_en": [
+    "boom",
+    "prosper",
+    "copulate"
    ]
   },
   {
@@ -4526,6 +6981,16 @@
     "polish",
     "study of",
     "sharpen"
+   ]
+  },
+  {
+   "k": "碗",
+   "eum": [
+    "완"
+   ],
+   "meaning_en": [
+    "porcelain bowl",
+    "tea cup"
    ]
   },
   {
@@ -4625,12 +7090,33 @@
    ]
   },
   {
+   "k": "絹",
+   "eum": [
+    "견"
+   ],
+   "meaning_en": [
+    "silk"
+   ]
+  },
+  {
    "k": "習",
    "eum": [
     "습"
    ],
    "meaning_en": [
     "learn"
+   ]
+  },
+  {
+   "k": "翻",
+   "eum": [
+    "번"
+   ],
+   "meaning_en": [
+    "flip",
+    "turn over",
+    "wave",
+    "flutter"
    ]
   },
   {
@@ -4680,6 +7166,30 @@
    ],
    "meaning_en": [
     "oneself"
+   ]
+  },
+  {
+   "k": "興",
+   "eum": [
+    "흥"
+   ],
+   "meaning_en": [
+    "entertain",
+    "revive",
+    "retrieve",
+    "interest"
+   ]
+  },
+  {
+   "k": "舎",
+   "eum": [
+    "사"
+   ],
+   "meaning_en": [
+    "cottage",
+    "inn",
+    "hut",
+    "house"
    ]
   },
   {
@@ -4736,6 +7246,16 @@
    ]
   },
   {
+   "k": "褒",
+   "eum": [
+    "포"
+   ],
+   "meaning_en": [
+    "praise",
+    "extol"
+   ]
+  },
+  {
    "k": "西",
    "eum": [
     "서"
@@ -4756,6 +7276,16 @@
     "hopes",
     "chances",
     "idea"
+   ]
+  },
+  {
+   "k": "覧",
+   "eum": [
+    "람"
+   ],
+   "meaning_en": [
+    "perusal",
+    "see"
    ]
   },
   {
@@ -4793,6 +7323,18 @@
    ]
   },
   {
+   "k": "訳",
+   "eum": [
+    "역"
+   ],
+   "meaning_en": [
+    "translate",
+    "reason",
+    "circumstance",
+    "case"
+   ]
+  },
+  {
    "k": "試",
    "eum": [
     "시"
@@ -4823,6 +7365,27 @@
     "word",
     "speech",
     "language"
+   ]
+  },
+  {
+   "k": "謝",
+   "eum": [
+    "사"
+   ],
+   "meaning_en": [
+    "apologize",
+    "thank",
+    "refuse"
+   ]
+  },
+  {
+   "k": "豚",
+   "eum": [
+    "돈"
+   ],
+   "meaning_en": [
+    "pork",
+    "pig"
    ]
   },
   {
@@ -4885,6 +7448,18 @@
    ]
   },
   {
+   "k": "趣",
+   "eum": [
+    "취"
+   ],
+   "meaning_en": [
+    "purport",
+    "gist",
+    "elegance",
+    "interest"
+   ]
+  },
+  {
    "k": "足",
    "eum": [
     "족"
@@ -4894,6 +7469,18 @@
     "foot",
     "be sufficient",
     "counter for pairs of footwear"
+   ]
+  },
+  {
+   "k": "踏",
+   "eum": [
+    "답"
+   ],
+   "meaning_en": [
+    "step",
+    "trample",
+    "carry through",
+    "appraise"
    ]
   },
   {
@@ -4915,6 +7502,18 @@
     "revolve",
     "turn around",
     "change"
+   ]
+  },
+  {
+   "k": "輩",
+   "eum": [
+    "배"
+   ],
+   "meaning_en": [
+    "comrade",
+    "fellow",
+    "people",
+    "companions"
    ]
   },
   {
@@ -4985,6 +7584,17 @@
    ]
   },
   {
+   "k": "邪",
+   "eum": [
+    "사"
+   ],
+   "meaning_en": [
+    "wicked",
+    "injustice",
+    "wrong"
+   ]
+  },
+  {
    "k": "重",
    "eum": [
     "중"
@@ -5019,12 +7629,36 @@
    ]
   },
   {
+   "k": "釣",
+   "eum": [
+    "조"
+   ],
+   "meaning_en": [
+    "angling",
+    "fish",
+    "catch",
+    "allure"
+   ]
+  },
+  {
    "k": "銀",
    "eum": [
     "은"
    ],
    "meaning_en": [
     "silver"
+   ]
+  },
+  {
+   "k": "鏡",
+   "eum": [
+    "경"
+   ],
+   "meaning_en": [
+    "mirror",
+    "speculum",
+    "barrel-head",
+    "round rice-cake offering"
    ]
   },
   {
@@ -5085,6 +7719,15 @@
    ]
   },
   {
+   "k": "電",
+   "eum": [
+    "전"
+   ],
+   "meaning_en": [
+    "electricity"
+   ]
+  },
+  {
    "k": "青",
    "eum": [
     "청"
@@ -5102,6 +7745,17 @@
    "meaning_en": [
     "sound",
     "noise"
+   ]
+  },
+  {
+   "k": "頃",
+   "eum": [
+    "경"
+   ],
+   "meaning_en": [
+    "time",
+    "about",
+    "toward"
    ]
   },
   {
@@ -5158,6 +7812,18 @@
    ]
   },
   {
+   "k": "飾",
+   "eum": [
+    "식"
+   ],
+   "meaning_en": [
+    "decorate",
+    "ornament",
+    "adorn",
+    "embellish"
+   ]
+  },
+  {
    "k": "館",
    "eum": [
     "관"
@@ -5170,12 +7836,36 @@
    ]
   },
   {
+   "k": "馳",
+   "eum": [
+    "치"
+   ],
+   "meaning_en": [
+    "run",
+    "gallop",
+    "sail",
+    "drive (a wagon)"
+   ]
+  },
+  {
    "k": "駅",
    "eum": [
     "역"
    ],
    "meaning_en": [
     "station"
+   ]
+  },
+  {
+   "k": "騒",
+   "eum": [
+    "소"
+   ],
+   "meaning_en": [
+    "boisterous",
+    "make noise",
+    "clamor",
+    "disturb"
    ]
   },
   {
@@ -5187,6 +7877,40 @@
     "verification",
     "effect",
     "testing"
+   ]
+  },
+  {
+   "k": "驚",
+   "eum": [
+    "경"
+   ],
+   "meaning_en": [
+    "wonder",
+    "be surprised",
+    "frightened",
+    "amazed"
+   ]
+  },
+  {
+   "k": "高",
+   "eum": [
+    "고"
+   ],
+   "meaning_en": [
+    "tall",
+    "high",
+    "expensive"
+   ]
+  },
+  {
+   "k": "魔",
+   "eum": [
+    "마"
+   ],
+   "meaning_en": [
+    "witch",
+    "demon",
+    "evil spirit"
    ]
   },
   {
@@ -5205,6 +7929,15 @@
    ],
    "meaning_en": [
     "bird",
+    "chicken"
+   ]
+  },
+  {
+   "k": "鶏",
+   "eum": [
+    "계"
+   ],
+   "meaning_en": [
     "chicken"
    ]
   },
@@ -5418,12 +8151,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1242160",
-   "ja": "７時近くだ。学校へ行かなくては。",
-   "en": "It is close to seven o'clock. We have to go to school.",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1281020",
    "ja": "あなたは家族の事を考えるべきです。",
    "en": "You must think of your family.",
@@ -5496,12 +8223,6 @@
    "ko_tatoeba": "아침부터 아무 것도 먹지 않았어."
   },
   {
-   "id": "j1589590",
-   "ja": "これで終わりです。",
-   "en": null,
-   "ko_tatoeba": "이것으로 끝입니다."
-  },
-  {
    "id": "j1278410",
    "ja": "広い意味では、人間も動物だ。",
    "en": null,
@@ -5558,12 +8279,6 @@
   {
    "id": "j1245290",
    "ja": "うっすらと空が明るんできた。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1310670",
-   "ja": "どこで車を止めるかが問題だ。",
    "en": null,
    "ko_tatoeba": null
   },
@@ -5688,12 +8403,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1449530",
-   "ja": "トムは答えた。",
-   "en": null,
-   "ko_tatoeba": "톰은 대답했다."
-  },
-  {
    "id": "j1536350",
    "ja": "夜はまだまだ長いぜ、だろ？",
    "en": null,
@@ -5712,21 +8421,9 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1221250",
-   "ja": "出来れば明日までに帰ります。",
-   "en": null,
-   "ko_tatoeba": "가능하면 내일까지 돌아갑니다."
-  },
-  {
    "id": "j1265070",
    "ja": "私は古い自転車を持っている。",
    "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1193180",
-   "ja": "この歌を聞くと私はいつも、学生時代を思い出す。",
-   "en": "Whenever I hear this song, I am reminded of my school days.",
    "ko_tatoeba": null
   },
   {
@@ -5766,12 +8463,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1287410",
-   "ja": "このシャツの黒はありますか？",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1194500",
    "ja": "わたしは父に花をあげました。",
    "en": null,
@@ -5780,12 +8471,6 @@
   {
    "id": "j1341000",
    "ja": "冬が終わって、春が来ました。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1381380",
-   "ja": "トムは青のジーンズをはいていた。",
    "en": null,
    "ko_tatoeba": null
   },
@@ -5976,12 +8661,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1551530",
-   "ja": "スープを飲む時は音を立てるな。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1590770",
    "ja": "トムはパンのお代わりをした。",
    "en": null,
@@ -5998,12 +8677,6 @@
    "ja": "自動車を借りてもいいですか。",
    "en": null,
    "ko_tatoeba": null
-  },
-  {
-   "id": "j1432920",
-   "ja": "電車は時間通りに来ますか？",
-   "en": null,
-   "ko_tatoeba": "전차는 시간 대로 옵니까?"
   },
   {
    "id": "j1264420",
@@ -6132,12 +8805,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1281000",
-   "ja": "あなたの考えを言ってください。",
-   "en": "Please tell me what you think.",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1201260",
    "ja": "いつか海外に行ってみたいな。",
    "en": null,
@@ -6150,20 +8817,8 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1420400",
-   "ja": "私にもそれを知らせて下さい。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1371920",
    "ja": "水道水は飲まないほうがいいよ。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1333550",
-   "ja": "私たちは６時に集まることになっています。",
    "en": null,
    "ko_tatoeba": null
   },
@@ -6210,12 +8865,6 @@
    "ko_tatoeba": "제가 멋지다고 생각하나요?"
   },
   {
-   "id": "j1342540",
-   "ja": "会うは別れの始め。",
-   "en": "To meet is to part.",
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1579100",
    "ja": "ここには今朝８時に着いたよ。",
    "en": null,
@@ -6236,12 +8885,6 @@
   {
    "id": "j1412560",
    "ja": "１台の車が入り口に止まった。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1602360",
-   "ja": "この病気はどのようにして広がるのだろうか。",
    "en": null,
    "ko_tatoeba": null
   },
@@ -6321,18 +8964,6 @@
    "id": "j1404630",
    "ja": "また足がしびれた。",
    "en": "My foot's asleep again!",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1207250",
-   "ja": "新作のRPGが今週発売されるので楽しみにしている。",
-   "en": null,
-   "ko_tatoeba": "신작 RPG가 이번 주에 발매되어 기대하고 있다."
-  },
-  {
-   "id": "j1223660",
-   "ja": "どう考えても今は新事業を起こすべきではない。",
-   "en": "This is hardly the time to start a new enterprise.",
    "ko_tatoeba": null
   },
   {
@@ -6603,12 +9234,6 @@
    "id": "j1600430",
    "ja": "何か飲み物をいただけますか。",
    "en": "May I have something to drink?",
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1411110",
-   "ja": "でも、これで１つ貸しだね。",
-   "en": "But you're going to owe me one.",
    "ko_tatoeba": null
   },
   {
@@ -7002,12 +9627,6 @@
    "ko_tatoeba": null
   },
   {
-   "id": "j1420410",
-   "ja": "私は前もってあなたに知らせる。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
    "id": "j1260000",
    "ja": "今日、町を見物するつもりだ。",
    "en": null,
@@ -7028,12 +9647,6 @@
   {
    "id": "j1172870",
    "ja": "運転手は車のスピードを上げた。",
-   "en": null,
-   "ko_tatoeba": null
-  },
-  {
-   "id": "j1404740",
-   "ja": "朝食用のパンはぎりぎり足りる。",
    "en": null,
    "ko_tatoeba": null
   },
@@ -7096,6 +9709,1134 @@
    "ja": "多分そうだよ。",
    "en": null,
    "ko_tatoeba": "아마도 그럴 것이야."
+  },
+  {
+   "id": "j1343460",
+   "ja": "今日は、めちゃくちゃ暑いね。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1551790",
+   "ja": "私たちの学校には立派な図書館があります。",
+   "en": "We have a nice school library.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1500100",
+   "ja": "インカ人はヨーロッパ人よりも多く風呂へ入った。",
+   "en": "The Inca took baths more often than Europeans.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1185200",
+   "ja": "下手なフランス語でごめんね。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j2005860",
+   "ja": "もう一度チャンスをくれ。",
+   "en": null,
+   "ko_tatoeba": "한 번 더 기회를 줘."
+  },
+  {
+   "id": "j1315720",
+   "ja": "１０月まで食料は持つだろう。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1358340",
+   "ja": "カレーはインドの食べ物です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1524700",
+   "ja": "私は毎朝六時に起きます。",
+   "en": "I get up at six every morning.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1582820",
+   "ja": "１台の車が入り口に止まった。",
+   "en": "A car stopped at the entrance.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1384830",
+   "ja": "ロープを切るナイフがほしい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1289220",
+   "ja": "今週はどちらにいらしゃいましたか。",
+   "en": "Where have you been this week?",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1524690",
+   "ja": "毎週月曜日はテニスをします。",
+   "en": null,
+   "ko_tatoeba": "매주 월요일은 테니스를 합니다."
+  },
+  {
+   "id": "j1457440",
+   "ja": "この豚肉は少しいたんでいる。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1597530",
+   "ja": "誰がその茶碗をわったのか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1442750",
+   "ja": "１週間田舎にいてすっかり元気になったような気がする。",
+   "en": "I feel completely restored after a week in the country.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1593590",
+   "ja": "夕飯をご馳走しますよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1262530",
+   "ja": "みんな、チェックが厳しいな。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1379750",
+   "ja": "トムはこのごろ意気盛んだ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1450270",
+   "ja": "足を踏むつもりはなかったのです。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1199890",
+   "ja": "そんなに飲んでたら、体壊すよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1238410",
+   "ja": "あなたは花に興味がありますか。",
+   "en": "Are you interested in flowers?",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1426590",
+   "ja": "注射をしときますね。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1323010",
+   "ja": "トムが謝ることはなかった。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1538330",
+   "ja": "この訳、読みにくいなぁ。",
+   "en": null,
+   "ko_tatoeba": "이 번역 읽기 힘드네."
+  },
+  {
+   "id": "j1403040",
+   "ja": "小さいことを大げさに騒ぐ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1238680",
+   "ja": "それって、そんなに驚くこと？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1329000",
+   "ja": "趣味については話しましたか？",
+   "en": "Did you talk about your hobby?",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1521400",
+   "ja": "僕って、かわいい子でしょ？",
+   "en": null,
+   "ko_tatoeba": "난 귀여운 아이죠?"
+  },
+  {
+   "id": "j1208640",
+   "ja": "あの子、上手に滑るねぇ！",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1388410",
+   "ja": "トムは高校の2つ上の先輩です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1369940",
+   "ja": "その先生は僕らが尋ねるとどんな質問にも答えてくれる。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1526920",
+   "ja": "僕の趣味は漫画を読む事です。",
+   "en": "My hobby is reading comics.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1523400",
+   "ja": "このテキストを日本語からフランス語に翻訳してください。",
+   "en": null,
+   "ko_tatoeba": "이 텍스트를 일본어에서 불어로 번역하시오."
+  },
+  {
+   "id": "j1238550",
+   "ja": "海は鏡のようになめらかだった。",
+   "en": "The sea was as smooth as glass.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1270550",
+   "ja": "１ドルお釣りをくださいな。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1579720",
+   "ja": "二人って、ちょっと寂しいよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1323500",
+   "ja": "お邪魔じゃないでしょうか。",
+   "en": "I hope I'm not disturbing you.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1427360",
+   "ja": "丁寧におじぎをしました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1433680",
+   "ja": "私のおばあちゃん、漬物を漬けるのが上手なんだよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1258710",
+   "ja": "私は父に絹のネクタイをあげた。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1004710",
+   "ja": "この頃の旅行は金がかかる。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1222700",
+   "ja": "汽車は２時間おきに出発する。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1002170",
+   "ja": "お嬢さんに会わせていただきたい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1599760",
+   "ja": "これ何の匂い？",
+   "en": null,
+   "ko_tatoeba": "이거 무슨 냄새지?"
+  },
+  {
+   "id": "j1172400",
+   "ja": "えっ嘘でしょ。",
+   "en": "Oh my God, I can't believe this.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1467620",
+   "ja": "運よく誰も濡れることはなかったんだ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1219510",
+   "ja": "そのようにできたら嬉しいです。",
+   "en": null,
+   "ko_tatoeba": "그렇게 된다면 좋겠군요."
+  },
+  {
+   "id": "j1600280",
+   "ja": "今日起きたら喉がいがらっぽかったです。",
+   "en": "When I got up today, my throat felt a little sore.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1209240",
+   "ja": "つめを噛むんじゃない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1151120",
+   "ja": "挨拶さえしなかった。",
+   "en": null,
+   "ko_tatoeba": "인사조차 안 했다."
+  },
+  {
+   "id": "j1257040",
+   "ja": "トムと喧嘩したって、ほんと？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1605510",
+   "ja": "痩せるためには、何かスポーツをしたほうがよい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1433090",
+   "ja": "いつもバス通学です。",
+   "en": "I usually go to school by bus.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1424410",
+   "ja": "雨で集会は中止になりました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1413180",
+   "ja": "私たちは花火大会に行きました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1286240",
+   "ja": "火曜日に国会が開かれる。",
+   "en": "The Diet will meet on Tuesday.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1338400",
+   "ja": "先日先生と通りで出会いました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1340570",
+   "ja": "このようのしてその出来事は起こった。",
+   "en": "This is how the incident happened.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1259620",
+   "ja": "まぁ、見事な花だこと！",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1477390",
+   "ja": "新しい切手が来週発行される。",
+   "en": "New stamps will be issued next month.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1477500",
+   "ja": "バスは五分後に発車します。",
+   "en": "The bus leaves in five minutes.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1206800",
+   "ja": "先生というよりむしろ学者だ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1269720",
+   "ja": "後者の方が前者よりもいいよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1393090",
+   "ja": "後者の方が前者よりもいいよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1445470",
+   "ja": "私は土地をたくさん持っている。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1166510",
+   "ja": "一方は赤で、また一方は白である。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1584100",
+   "ja": "わからなかったら方々の人に聞いた方がいいよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1466360",
+   "ja": "入場料はおいくらでしょうか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1207130",
+   "ja": "少しは学問ができる。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1468950",
+   "ja": "私は年代物の切手を持っている。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1477910",
+   "ja": "電話を発明したのはだれですか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1532310",
+   "ja": "見るからに明らかだよ。",
+   "en": null,
+   "ko_tatoeba": "보기에도 뻔해."
+  },
+  {
+   "id": "j1586210",
+   "ja": "この明かりで字を読もうとすれば目が悪くなるよ。",
+   "en": "You'll strain your eyes trying to read in this light.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1282100",
+   "ja": "私たちは公明正大に行動する。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1433180",
+   "ja": "ここは一方通行ですか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1432880",
+   "ja": "これは駅へ通じる道ですか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1412400",
+   "ja": "私が父の代理をするつもりだ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1562400",
+   "ja": "その話題については話しません。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1156410",
+   "ja": "問題は意外にやさしかったよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1315610",
+   "ja": "私が持ち上げるには重すぎるよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1155150",
+   "ja": "これ以前も答えた気がするぞ？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1155210",
+   "ja": "１９８８年以来トムに会っていません。",
+   "en": "I haven't seen Tom since 1988.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1589340",
+   "ja": "思い出のために写真を撮ろう。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1297510",
+   "ja": "その作家は私たちによく知られています。",
+   "en": "The writer is well known to us.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1286170",
+   "ja": "ロシアはテロ国家。",
+   "en": null,
+   "ko_tatoeba": "러시아는 테러 국가."
+  },
+  {
+   "id": "j1575940",
+   "ja": "あいつは一家のつらよごし。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1191980",
+   "ja": "家事も大切な仕事です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1373970",
+   "ja": "私はあまり世間を知りません。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1424550",
+   "ja": "私たちの学校は町の中心にある。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1361000",
+   "ja": "私の母は心理学の先生です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1505650",
+   "ja": "われわれは文明社会に生きている。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1197120",
+   "ja": "トムが画家だって知ってるよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1369070",
+   "ja": "あの人はどんな人物か教えて下さい？",
+   "en": "Tell me what that man is like.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1379430",
+   "ja": "生物のテストどうだった？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1502790",
+   "ja": "私は物理に少しも興味がない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1297950",
+   "ja": "この天気は作物によくない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1344150",
+   "ja": "もし書物がなければどうなると思いますか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1378590",
+   "ja": "空気がなかったら、すべての生き物は死ぬであろう。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1306200",
+   "ja": "私たちは多くの水を使用する。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1297910",
+   "ja": "これは母の作品の一つです。",
+   "en": "It is something my mother made.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1358600",
+   "ja": "食品アレルギーがありますか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1349170",
+   "ja": "あの少年はトイレに行きたい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1580290",
+   "ja": "あのかわいい少女は私の妹です。",
+   "en": "That pretty girl is my sister.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1594930",
+   "ja": "電話を切って少々お待ち下さい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1554280",
+   "ja": "料金はいくらですか？",
+   "en": null,
+   "ko_tatoeba": "요금이 얼마입니까?"
+  },
+  {
+   "id": "j1367380",
+   "ja": "人工言語なんか勉強して何になるの？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1609010",
+   "ja": "字と字の間の空きをもっと広くしなさい。",
+   "en": "Leave more space between characters.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1515120",
+   "ja": "あの子には母親がいないんだ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1497680",
+   "ja": "もう私を父親と思わんでくれ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1365410",
+   "ja": "トムとフランクは親友だ。",
+   "en": "Tom and Frank are good friends.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1505390",
+   "ja": "ΔやΣはギリシャ文字です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1537150",
+   "ja": "トムは夜明けとともに起きます。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1581730",
+   "ja": "日本では自分でビールを注がずに誰かが注ぐ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1333450",
+   "ja": "それはその前の週に買ったものでした。",
+   "en": "I had bought it the week before.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j2863051",
+   "ja": "夕べお父さんが病院で死んだ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1281930",
+   "ja": "それはわくわくする夜の行事です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1002390",
+   "ja": "くれぐれもお体をお大事に。",
+   "en": "Please take good care of yourself.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1466260",
+   "ja": "入社五年目なんてまだまだ新人だよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j2857436",
+   "ja": "私たちはここを発つところです。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1227700",
+   "ja": "その店は月曜日には休業です。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1202560",
+   "ja": "国会は午後二時に開会されました。",
+   "en": "The Diet session convened at 2pm.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1328250",
+   "ja": "家の手入れしないと。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1535700",
+   "ja": "赤は白をバックにするとよく目立つ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1414570",
+   "ja": "私は大通りをずっと一人で歩いた。",
+   "en": "I walked along the main street.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1164910",
+   "ja": "私は生け花を一通りは習いました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1264080",
+   "ja": "そんな事言い出すとは思わなかったよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1378790",
+   "ja": "大人をからかうなんて生意気だ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1451350",
+   "ja": "それはWindowsでしか動作しない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1297710",
+   "ja": "お気に入りのカナダの作者は誰ですか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1433570",
+   "ja": "そんな言いわけ通用するか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1469050",
+   "ja": "来年度は、英語を教えます。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1524710",
+   "ja": "毎度ごひいきにありがとうございます。",
+   "en": "Thank you for your patronage.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1236230",
+   "ja": "あまり強気になるなよ。",
+   "en": "Don't press your luck, kid.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1554940",
+   "ja": "なるほどこの車は小さいが力強い。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1155100",
+   "ja": "以後こんなことはいたしません。",
+   "en": "I'll never do this again.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j2847540",
+   "ja": "いつまでも元気でね！",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1335830",
+   "ja": "運転するときは、用心に用心を重ねるんだよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1578110",
+   "ja": "ではまた近々。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1477810",
+   "ja": "新作のRPGが今週発売されるので楽しみにしている。",
+   "en": null,
+   "ko_tatoeba": "신작 RPG가 이번 주에 발매되어 기대하고 있다."
+  },
+  {
+   "id": "j1588500",
+   "ja": "今月の売り上げはよくない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1588590",
+   "ja": "料理本は売れ行きがいいよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1433470",
+   "ja": "おって通知があるまで待て。",
+   "en": "Wait until further notice.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1420620",
+   "ja": "知人の家で、ホームパーティーが開かれた。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1344130",
+   "ja": "書道を習うのは楽しい。",
+   "en": "Learning calligraphy is fun.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1333600",
+   "ja": "雨で集会は中止になりました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1603290",
+   "ja": "別々にラッピングしてもらってもいいですか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1531810",
+   "ja": "この地方の名物料理がありますか。",
+   "en": "Do you have any regional dishes?",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1186230",
+   "ja": "そんな悪趣味で下品なネタを話すな。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1310920",
+   "ja": "犬たちは何体もの死体を発見した。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1455250",
+   "ja": "今日はりんごが特売だった。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1307570",
+   "ja": "私は始終あなたのことを考えています。",
+   "en": "You are in my thoughts at all times.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1278590",
+   "ja": "広場には誰もいない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1602380",
+   "ja": "ほんと広々としてるし、この家が気に入ってます。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1580620",
+   "ja": "このタオル、真っ白だよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1363260",
+   "ja": "トムが真っ先に着いた。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1278130",
+   "ja": "工事は10月に始まった。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1413690",
+   "ja": "私のおじいちゃんは大工です。",
+   "en": "My grandfather is a carpenter.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1551350",
+   "ja": "立ち止まるな。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1402850",
+   "ja": "送別会は来週行われるでしょう。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1473870",
+   "ja": "今日のカスタードまんは売り切れ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1344120",
+   "ja": "書店で手に入ります。",
+   "en": "You can get it at a bookstore.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1474040",
+   "ja": "病院売店はどこにありますか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1400240",
+   "ja": "アナウンサーは早口が出来る。",
+   "en": "The announcer can talk rapidly.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1174620",
+   "ja": "この文を英文にしなさい。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1305130",
+   "ja": "それは１日か２日で仕上がる。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1421490",
+   "ja": "メアリー、地味な服着てるね。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1536530",
+   "ja": "トムは夜間学校に通っている。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1463920",
+   "ja": "日帰りのツアーはありますか？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1156740",
+   "ja": "トムは意地悪な人じゃないよ。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1595940",
+   "ja": "図々しいな！",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1612710",
+   "ja": "私はいつもポケットに十分なちり紙を持っています。",
+   "en": "I always have a good supply of tissues in my pockets.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1587180",
+   "ja": "生け花を習いたいんです。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1383560",
+   "ja": "エクアドルのキトは赤道のすぐ南にある。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1604080",
+   "ja": "ショウイチは真っ青になった。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1381570",
+   "ja": "私には青少年の心理がわからない。",
+   "en": "I can not understand the psychology of adolescents.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1589660",
+   "ja": "学生会館は学生のためにある。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1182680",
+   "ja": "屋外の音が気になって勉強に集中できない。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1455080",
+   "ja": "日本には多くのはっきりとした特色がある。",
+   "en": "Japan has many distinctive traits.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1317900",
+   "ja": "自習室はM2Fにあります。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1333110",
+   "ja": "手本を見ながら習字をしました。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1448230",
+   "ja": "西洋が東洋から見習うべきことって何があると思う？",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1201790",
+   "ja": "世界には四つの海洋がある。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1542750",
+   "ja": "私たちはきれいな夕日に見とれていた。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1542820",
+   "ja": "私たちは夕立にあって、びしょ濡れになった。",
+   "en": "We were drenched in the shower.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1411170",
+   "ja": "これは貸家だ、売家ではない。",
+   "en": "This is a house to let, not to be sold.",
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1609530",
+   "ja": "この家に貸間はありますか。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1983730",
+   "ja": "あの茶色いのも私のです。",
+   "en": null,
+   "ko_tatoeba": null
+  },
+  {
+   "id": "j1242750",
+   "ja": "金魚がみんな死んじゃってるよ。",
+   "en": null,
+   "ko_tatoeba": "금붕어가 전부 죽어버렸어."
   }
  ]
 }

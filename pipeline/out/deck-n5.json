@@ -80,7 +80,28 @@
   "左",
   "休",
   "父",
-  "雨"
+  "脱",
+  "締",
+  "弾",
+  "雨",
+  "撮",
+  "誕",
+  "隣",
+  "嫌",
+  "縦",
+  "暇",
+  "棚",
+  "廊",
+  "履",
+  "傘",
+  "麗",
+  "誰",
+  "鍵",
+  "箸",
+  "椅",
+  "綺",
+  "飴",
+  "賑"
  ],
  "kanji": {
   "一": {
@@ -417,6 +438,27 @@
     "口",
     "亅",
     "一"
+   ]
+  },
+  "傘": {
+   "level": 5,
+   "on": [
+    "さん"
+   ],
+   "kun": [
+    "かさ"
+   ],
+   "meaning_en": [
+    "umbrella"
+   ],
+   "eum": [
+    "산"
+   ],
+   "strokes": 12,
+   "parts": [
+    "十",
+    "人",
+    "个"
    ]
   },
   "先": {
@@ -989,6 +1031,34 @@
    "strokes": 3,
    "parts": []
   },
+  "嫌": {
+   "level": 5,
+   "on": [
+    "けん",
+    "げん"
+   ],
+   "kun": [
+    "きら.う",
+    "きら.い",
+    "いや"
+   ],
+   "meaning_en": [
+    "dislike",
+    "detest",
+    "hate"
+   ],
+   "eum": [
+    "혐"
+   ],
+   "strokes": 13,
+   "parts": [
+    "｜",
+    "ヨ",
+    "女",
+    "ハ",
+    "并"
+   ]
+  },
   "子": {
    "level": 5,
    "on": [
@@ -1056,6 +1126,33 @@
    ],
    "strokes": 3,
    "parts": []
+  },
+  "履": {
+   "level": 5,
+   "on": [
+    "り"
+   ],
+   "kun": [
+    "は.く"
+   ],
+   "meaning_en": [
+    "perform",
+    "complete",
+    "footgear",
+    "shoes"
+   ],
+   "eum": [
+    "리",
+    "이"
+   ],
+   "strokes": 15,
+   "parts": [
+    "日",
+    "夂",
+    "尸",
+    "彳",
+    "乞"
+   ]
   },
   "山": {
    "level": 5,
@@ -1140,6 +1237,61 @@
     "乞"
    ]
   },
+  "廊": {
+   "level": 5,
+   "on": [
+    "ろう"
+   ],
+   "kun": [],
+   "meaning_en": [
+    "corridor",
+    "hall",
+    "tower"
+   ],
+   "eum": [
+    "낭",
+    "랑"
+   ],
+   "strokes": 12,
+   "parts": [
+    "艮",
+    "邦",
+    "广"
+   ]
+  },
+  "弾": {
+   "level": 5,
+   "on": [
+    "だん",
+    "たん"
+   ],
+   "kun": [
+    "ひ.く",
+    "-ひ.き",
+    "はず.む",
+    "たま",
+    "はじ.く",
+    "はじ.ける",
+    "ただ.す",
+    "はじ.きゆみ"
+   ],
+   "meaning_en": [
+    "bullet",
+    "twang",
+    "flip",
+    "snap"
+   ],
+   "eum": [
+    "탄"
+   ],
+   "strokes": 12,
+   "parts": [
+    "弓",
+    "十",
+    "尚",
+    "田"
+   ]
+  },
   "後": {
    "level": 5,
    "on": [
@@ -1166,6 +1318,31 @@
     "夂",
     "幺",
     "彳"
+   ]
+  },
+  "撮": {
+   "level": 5,
+   "on": [
+    "さつ"
+   ],
+   "kun": [
+    "と.る",
+    "つま.む",
+    "-ど.り"
+   ],
+   "meaning_en": [
+    "snapshot",
+    "take pictures"
+   ],
+   "eum": [
+    "촬"
+   ],
+   "strokes": 15,
+   "parts": [
+    "耳",
+    "日",
+    "又",
+    "扎"
    ]
   },
   "日": {
@@ -1212,6 +1389,30 @@
     "寸",
     "土",
     "日"
+   ]
+  },
+  "暇": {
+   "level": 5,
+   "on": [
+    "か"
+   ],
+   "kun": [
+    "ひま",
+    "いとま"
+   ],
+   "meaning_en": [
+    "spare time",
+    "rest",
+    "leisure",
+    "time"
+   ],
+   "eum": [
+    "가"
+   ],
+   "strokes": 13,
+   "parts": [
+    "日",
+    "又"
    ]
   },
   "書": {
@@ -1375,6 +1576,51 @@
     "父",
     "木",
     "亠"
+   ]
+  },
+  "棚": {
+   "level": 5,
+   "on": [
+    "ほう"
+   ],
+   "kun": [
+    "たな",
+    "-だな"
+   ],
+   "meaning_en": [
+    "shelf",
+    "ledge",
+    "rack",
+    "mount"
+   ],
+   "eum": [
+    "붕"
+   ],
+   "strokes": 12,
+   "parts": [
+    "月",
+    "木"
+   ]
+  },
+  "椅": {
+   "level": 5,
+   "on": [
+    "い"
+   ],
+   "kun": [],
+   "meaning_en": [
+    "chair"
+   ],
+   "eum": [
+    "의"
+   ],
+   "strokes": 12,
+   "parts": [
+    "口",
+    "大",
+    "木",
+    "一",
+    "亅"
    ]
   },
   "母": {
@@ -1600,6 +1846,116 @@
     "白"
    ]
   },
+  "箸": {
+   "level": 5,
+   "on": [
+    "ちょ",
+    "ちゃく"
+   ],
+   "kun": [
+    "はし"
+   ],
+   "meaning_en": [
+    "chopsticks"
+   ],
+   "eum": [
+    "저"
+   ],
+   "strokes": 15,
+   "parts": [
+    "竹",
+    "日",
+    "老",
+    "乞"
+   ]
+  },
+  "綺": {
+   "level": 5,
+   "on": [
+    "き"
+   ],
+   "kun": [
+    "あや"
+   ],
+   "meaning_en": [
+    "figured cloth",
+    "beautiful"
+   ],
+   "eum": [
+    "기"
+   ],
+   "strokes": 14,
+   "parts": [
+    "口",
+    "糸",
+    "幺",
+    "小",
+    "大",
+    "亅",
+    "一"
+   ]
+  },
+  "締": {
+   "level": 5,
+   "on": [
+    "てい"
+   ],
+   "kun": [
+    "し.まる",
+    "し.まり",
+    "し.める",
+    "-し.め",
+    "-じ.め"
+   ],
+   "meaning_en": [
+    "tighten",
+    "tie",
+    "shut",
+    "lock"
+   ],
+   "eum": [
+    "체"
+   ],
+   "strokes": 15,
+   "parts": [
+    "巾",
+    "糸",
+    "幺",
+    "小",
+    "并",
+    "立",
+    "亠",
+    "冖"
+   ]
+  },
+  "縦": {
+   "level": 5,
+   "on": [
+    "じゅう"
+   ],
+   "kun": [
+    "たて"
+   ],
+   "meaning_en": [
+    "vertical",
+    "length",
+    "height",
+    "self-indulgent"
+   ],
+   "eum": [
+    "종",
+    "총"
+   ],
+   "strokes": 16,
+   "parts": [
+    "糸",
+    "幺",
+    "小",
+    "并",
+    "疋",
+    "彳"
+   ]
+  },
   "聞": {
    "level": 5,
    "on": [
@@ -1622,6 +1978,33 @@
    "parts": [
     "耳",
     "門"
+   ]
+  },
+  "脱": {
+   "level": 5,
+   "on": [
+    "だつ"
+   ],
+   "kun": [
+    "ぬ.ぐ",
+    "ぬ.げる"
+   ],
+   "meaning_en": [
+    "undress",
+    "removing",
+    "escape from",
+    "get rid of"
+   ],
+   "eum": [
+    "탈",
+    "태"
+   ],
+   "strokes": 11,
+   "parts": [
+    "月",
+    "口",
+    "并",
+    "儿"
    ]
   },
   "行": {
@@ -1725,6 +2108,29 @@
     "舌"
    ]
   },
+  "誕": {
+   "level": 5,
+   "on": [
+    "たん"
+   ],
+   "kun": [],
+   "meaning_en": [
+    "nativity",
+    "be born",
+    "declension",
+    "lie"
+   ],
+   "eum": [
+    "탄"
+   ],
+   "strokes": 15,
+   "parts": [
+    "ノ",
+    "言",
+    "止",
+    "廴"
+   ]
+  },
   "語": {
    "level": 5,
    "on": [
@@ -1775,6 +2181,58 @@
     "冖"
    ]
   },
+  "誰": {
+   "level": 5,
+   "on": [
+    "すい"
+   ],
+   "kun": [
+    "だれ",
+    "たれ",
+    "た"
+   ],
+   "meaning_en": [
+    "who",
+    "someone",
+    "somebody"
+   ],
+   "eum": [
+    "수"
+   ],
+   "strokes": 15,
+   "parts": [
+    "言",
+    "隹"
+   ]
+  },
+  "賑": {
+   "level": 5,
+   "on": [
+    "しん"
+   ],
+   "kun": [
+    "にぎ.わい",
+    "にぎ.やか",
+    "にぎ.わす",
+    "にぎ.わう"
+   ],
+   "meaning_en": [
+    "flourish",
+    "be bustling",
+    "prosperity"
+   ],
+   "eum": [
+    "진"
+   ],
+   "strokes": 14,
+   "parts": [
+    "貝",
+    "目",
+    "ハ",
+    "辰",
+    "衣"
+   ]
+  },
   "車": {
    "level": 5,
    "on": [
@@ -1820,6 +2278,27 @@
     "并"
    ]
   },
+  "鍵": {
+   "level": 5,
+   "on": [
+    "けん"
+   ],
+   "kun": [
+    "かぎ"
+   ],
+   "meaning_en": [
+    "key"
+   ],
+   "eum": [
+    "건"
+   ],
+   "strokes": 17,
+   "parts": [
+    "金",
+    "廴",
+    "聿"
+   ]
+  },
   "長": {
    "level": 5,
    "on": [
@@ -1863,6 +2342,30 @@
    "parts": [
     "日",
     "門"
+   ]
+  },
+  "隣": {
+   "level": 5,
+   "on": [
+    "りん"
+   ],
+   "kun": [
+    "とな.る",
+    "となり"
+   ],
+   "meaning_en": [
+    "neighboring"
+   ],
+   "eum": [
+    "린",
+    "인"
+   ],
+   "strokes": 16,
+   "parts": [
+    "舛",
+    "米",
+    "夕",
+    "阡"
    ]
   },
   "雨": {
@@ -1925,6 +2428,30 @@
    "strokes": 9,
    "parts": []
   },
+  "飴": {
+   "level": 5,
+   "on": [
+    "い",
+    "し"
+   ],
+   "kun": [
+    "あめ",
+    "やしな.う"
+   ],
+   "meaning_en": [
+    "rice jelly",
+    "candy"
+   ],
+   "eum": [
+    "이"
+   ],
+   "strokes": 13,
+   "parts": [
+    "口",
+    "食",
+    "厶"
+   ]
+  },
   "高": {
    "level": 5,
    "on": [
@@ -1950,6 +2477,34 @@
     "口",
     "亠",
     "冂"
+   ]
+  },
+  "麗": {
+   "level": 5,
+   "on": [
+    "れい"
+   ],
+   "kun": [
+    "うるわ.しい",
+    "うら.らか"
+   ],
+   "meaning_en": [
+    "lovely",
+    "beautiful",
+    "graceful",
+    "resplendent"
+   ],
+   "eum": [
+    "려",
+    "여"
+   ],
+   "strokes": 19,
+   "parts": [
+    "一",
+    "鹿",
+    "比",
+    "冂",
+    "广"
    ]
   }
  },
@@ -3914,119 +4469,6 @@
    }
   },
   {
-   "id": "j2136180",
-   "word": "小さな",
-   "reading": "ちいさな",
-   "furigana": [
-    [
-     "小",
-     "ちい"
-    ],
-    [
-     "さな",
-     null
-    ]
-   ],
-   "kanji": [
-    "小"
-   ],
-   "pos": [
-    "adj-pn"
-   ],
-   "gloss_en": [
-    "small; little; tiny"
-   ],
-   "waller": 5,
-   "example": {
-    "tid": "4916",
-    "ja": "「どうかしたの？」と小さな白いウサギが聞きました。",
-    "ruby": [
-     [
-      "「",
-      null
-     ],
-     [
-      "どう",
-      null
-     ],
-     [
-      "か",
-      null
-     ],
-     [
-      "し",
-      null
-     ],
-     [
-      "た",
-      null
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "？",
-      null
-     ],
-     [
-      "」",
-      null
-     ],
-     [
-      "と",
-      null
-     ],
-     [
-      "小",
-      "ちい"
-     ],
-     [
-      "さな",
-      null
-     ],
-     [
-      "白",
-      "しろ"
-     ],
-     [
-      "い",
-      null
-     ],
-     [
-      "ウサギ",
-      null
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "聞",
-      "き"
-     ],
-     [
-      "き",
-      null
-     ],
-     [
-      "まし",
-      null
-     ],
-     [
-      "た",
-      null
-     ],
-     [
-      "。",
-      null
-     ]
-    ],
-    "en": null,
-    "ko_tatoeba": "작고 흰 토끼는 \"무슨 일 있니?\" 라고 물어봤습니다."
-   }
-  },
-  {
    "id": "j1319210",
    "word": "七",
    "reading": "しち",
@@ -5519,31 +5961,6 @@
    }
   },
   {
-   "id": "j1474900",
-   "word": "白",
-   "reading": "しろ",
-   "furigana": [
-    [
-     "白",
-     "しろ"
-    ]
-   ],
-   "kanji": [
-    "白"
-   ],
-   "pos": [
-    "n",
-    "adj-no"
-   ],
-   "gloss_en": [
-    "white",
-    "innocence; innocent person",
-    "blank space"
-   ],
-   "waller": 5,
-   "example": null
-  },
-  {
    "id": "j1438690",
    "word": "天気",
    "reading": "てんき",
@@ -5990,81 +6407,6 @@
    }
   },
   {
-   "id": "j1227500",
-   "word": "休み",
-   "reading": "やすみ",
-   "furigana": [
-    [
-     "休",
-     "やす"
-    ],
-    [
-     "み",
-     null
-    ]
-   ],
-   "kanji": [
-    "休"
-   ],
-   "pos": [
-    "n"
-   ],
-   "gloss_en": [
-    "rest; recess; respite",
-    "vacation; holiday; absence; suspension",
-    "dormancy (of a silkworm prior to moulting)"
-   ],
-   "waller": 5,
-   "example": {
-    "tid": "7911956",
-    "ja": "もし半年休みがあったら何する？",
-    "ruby": [
-     [
-      "もし",
-      null
-     ],
-     [
-      "半年",
-      "はんとし"
-     ],
-     [
-      "休",
-      "やす"
-     ],
-     [
-      "み",
-      null
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "あっ",
-      null
-     ],
-     [
-      "たら",
-      null
-     ],
-     [
-      "何",
-      "なん"
-     ],
-     [
-      "する",
-      null
-     ],
-     [
-      "？",
-      null
-     ]
-    ],
-    "en": null,
-    "ko_tatoeba": "만약 반년동안 휴일이 있다면 뭐할래?"
-   }
-  },
-  {
    "id": "j1002590",
    "word": "お父さん",
    "reading": "おとうさん",
@@ -6332,71 +6674,6 @@
     ],
     "en": null,
     "ko_tatoeba": "저 사람들은 러시아 사람입니다."
-   }
-  },
-  {
-   "id": "j1412890",
-   "word": "大きな",
-   "reading": "おおきな",
-   "furigana": [
-    [
-     "大",
-     "おお"
-    ],
-    [
-     "きな",
-     null
-    ]
-   ],
-   "kanji": [
-    "大"
-   ],
-   "pos": [
-    "adj-pn"
-   ],
-   "gloss_en": [
-    "big; large; great"
-   ],
-   "waller": 5,
-   "example": {
-    "tid": "198872",
-    "ja": "なんて大きなかぼちゃなんだ！",
-    "ruby": [
-     [
-      "なんて",
-      null
-     ],
-     [
-      "大",
-      "おお"
-     ],
-     [
-      "きな",
-      null
-     ],
-     [
-      "かぼちゃ",
-      null
-     ],
-     [
-      "な",
-      null
-     ],
-     [
-      "ん",
-      null
-     ],
-     [
-      "だ",
-      null
-     ],
-     [
-      "！",
-      null
-     ]
-    ],
-    "en": null,
-    "ko_tatoeba": null
    }
   },
   {
@@ -6730,35 +7007,6 @@
     "to perform; to do; to conduct oneself; to carry out"
    ],
    "waller": 4,
-   "example": null
-  },
-  {
-   "id": "j1259210",
-   "word": "見せる",
-   "reading": "みせる",
-   "furigana": [
-    [
-     "見",
-     "み"
-    ],
-    [
-     "せる",
-     null
-    ]
-   ],
-   "kanji": [
-    "見"
-   ],
-   "pos": [
-    "v1",
-    "vt"
-   ],
-   "gloss_en": [
-    "to show; to display",
-    "to make (something or someone) look ...; to present an appearance of ...",
-    "to make (something) worth watching; to be entertaining"
-   ],
-   "waller": 5,
    "example": null
   },
   {
@@ -8257,86 +8505,6 @@
      ],
      [
       "？",
-      null
-     ]
-    ],
-    "en": null,
-    "ko_tatoeba": null
-   }
-  },
-  {
-   "id": "j1591150",
-   "word": "聞こえる",
-   "reading": "きこえる",
-   "furigana": [
-    [
-     "聞",
-     "き"
-    ],
-    [
-     "こえる",
-     null
-    ]
-   ],
-   "kanji": [
-    "聞"
-   ],
-   "pos": [
-    "v1",
-    "vi"
-   ],
-   "gloss_en": [
-    "to be heard; to be audible; to reach one's ears",
-    "to sound (like); to come across (as)",
-    "to be well known; to be famous"
-   ],
-   "waller": 4,
-   "example": {
-    "tid": "11731737",
-    "ja": "「聞こえる？」「うん。聞こえる」",
-    "ruby": [
-     [
-      "「",
-      null
-     ],
-     [
-      "聞",
-      "き"
-     ],
-     [
-      "こえる",
-      null
-     ],
-     [
-      "？",
-      null
-     ],
-     [
-      "」",
-      null
-     ],
-     [
-      "「",
-      null
-     ],
-     [
-      "うん",
-      null
-     ],
-     [
-      "。",
-      null
-     ],
-     [
-      "聞",
-      "き"
-     ],
-     [
-      "こえる",
-      null
-     ],
-     [
-      "」",
       null
      ]
     ],
@@ -10705,69 +10873,6 @@
    "example": null
   },
   {
-   "id": "j1598550",
-   "word": "出かける",
-   "reading": "でかける",
-   "furigana": [
-    [
-     "出",
-     "で"
-    ],
-    [
-     "かける",
-     null
-    ]
-   ],
-   "kanji": [
-    "出"
-   ],
-   "pos": [
-    "v1",
-    "vi"
-   ],
-   "gloss_en": [
-    "to go out (e.g. on an excursion or outing); to leave; to depart; to start",
-    "to be about to leave; to be just going out"
-   ],
-   "waller": 5,
-   "example": {
-    "tid": "10962448",
-    "ja": "いつパーティーに出かけるの？",
-    "ruby": [
-     [
-      "いつ",
-      null
-     ],
-     [
-      "パーティー",
-      null
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "出",
-      "で"
-     ],
-     [
-      "かける",
-      null
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "？",
-      null
-     ]
-    ],
-    "en": null,
-    "ko_tatoeba": null
-   }
-  },
-  {
    "id": "j1299740",
    "word": "三つ",
    "reading": "みっつ",
@@ -11697,6 +11802,5494 @@
     "en": "I feel like a brand new person.",
     "ko_tatoeba": null
    }
+  },
+  {
+   "id": "j1560670",
+   "word": "廊下",
+   "reading": "ろうか",
+   "furigana": [
+    [
+     "廊",
+     "ろう"
+    ],
+    [
+     "下",
+     "か"
+    ]
+   ],
+   "kanji": [
+    "廊",
+    "下"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "corridor; hallway; passageway"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "13179752",
+    "ja": "学校の廊下はいつもにぎやかだ。",
+    "ruby": [
+     [
+      "学校",
+      "がっこう"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "廊",
+      "ろう"
+     ],
+     [
+      "下",
+      "か"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "いつ",
+      null
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "にぎやか",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1416400",
+   "word": "脱ぐ",
+   "reading": "ぬぐ",
+   "furigana": [
+    [
+     "脱",
+     "ぬ"
+    ],
+    [
+     "ぐ",
+     null
+    ]
+   ],
+   "kanji": [
+    "脱"
+   ],
+   "pos": [
+    "v5g",
+    "vt"
+   ],
+   "gloss_en": [
+    "to take off (clothes, shoes, etc.); to undress"
+   ],
+   "waller": 5,
+   "example": null
+  },
+  {
+   "id": "j1436570",
+   "word": "締める",
+   "reading": "しめる",
+   "furigana": [
+    [
+     "締",
+     "し"
+    ],
+    [
+     "める",
+     null
+    ]
+   ],
+   "kanji": [
+    "締"
+   ],
+   "pos": [
+    "v1",
+    "vt"
+   ],
+   "gloss_en": [
+    "to tie; to fasten; to tighten",
+    "to wear (necktie, belt); to put on",
+    "to total; to sum"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "198630",
+    "ja": "ネクタイを締める間、ちょっとじっとしてね。",
+    "ruby": [
+     [
+      "ネクタイ",
+      null
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "締",
+      "し"
+     ],
+     [
+      "める",
+      null
+     ],
+     [
+      "間",
+      "あいだ"
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "ちょっと",
+      null
+     ],
+     [
+      "じっと",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "ね",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1419370",
+   "word": "弾く",
+   "reading": "ひく",
+   "furigana": [
+    [
+     "弾",
+     "ひ"
+    ],
+    [
+     "く",
+     null
+    ]
+   ],
+   "kanji": [
+    "弾"
+   ],
+   "pos": [
+    "v5k",
+    "vt"
+   ],
+   "gloss_en": [
+    "to play (a stringed or keyboard instrument)"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "10169653",
+    "ja": "トムはよくギターを弾くんだ。",
+    "ruby": [
+     [
+      "トム",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "よく",
+      null
+     ],
+     [
+      "ギター",
+      null
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "弾",
+      "ひ"
+     ],
+     [
+      "く",
+      null
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1298790",
+   "word": "撮る",
+   "reading": "とる",
+   "furigana": [
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "る",
+     null
+    ]
+   ],
+   "kanji": [
+    "撮"
+   ],
+   "pos": [
+    "v5r",
+    "vt"
+   ],
+   "gloss_en": [
+    "to take (a photograph)",
+    "to record (audio or video); to film; to shoot"
+   ],
+   "waller": 5,
+   "example": null
+  },
+  {
+   "id": "j1419110",
+   "word": "誕生日",
+   "reading": "たんじょうび",
+   "furigana": [
+    [
+     "誕",
+     "たん"
+    ],
+    [
+     "生",
+     "じょう"
+    ],
+    [
+     "日",
+     "び"
+    ]
+   ],
+   "kanji": [
+    "誕",
+    "生",
+    "日"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "birthday"
+   ],
+   "waller": 5,
+   "example": null
+  },
+  {
+   "id": "j1555830",
+   "word": "隣",
+   "reading": "となり",
+   "furigana": [
+    [
+     "隣",
+     "となり"
+    ]
+   ],
+   "kanji": [
+    "隣"
+   ],
+   "pos": [
+    "adj-no",
+    "n"
+   ],
+   "gloss_en": [
+    "next (to); adjoining; adjacent",
+    "house next door; neighbouring house; next-door neighbour; next-door neighbor"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "230180",
+    "ja": "アメリカはカナダの隣です。",
+    "ruby": [
+     [
+      "アメリカ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "カナダ",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "隣",
+      "となり"
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1587610",
+   "word": "嫌",
+   "reading": "いや",
+   "furigana": [
+    [
+     "嫌",
+     "いや"
+    ]
+   ],
+   "kanji": [
+    "嫌"
+   ],
+   "pos": [
+    "adj-na"
+   ],
+   "gloss_en": [
+    "disliking; not wanting; unwilling (to do); reluctant",
+    "unpleasant; disagreeable; nasty; horrible",
+    "no!; quit it!; stop!"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "10136057",
+    "ja": "嫌がらせってされたことある？",
+    "ruby": [
+     [
+      "嫌",
+      "いや"
+     ],
+     [
+      "がら",
+      null
+     ],
+     [
+      "せ",
+      null
+     ],
+     [
+      "って",
+      null
+     ],
+     [
+      "さ",
+      null
+     ],
+     [
+      "れ",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "こと",
+      null
+     ],
+     [
+      "ある",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1257240",
+   "word": "嫌い",
+   "reading": "きらい",
+   "furigana": [
+    [
+     "嫌",
+     "きら"
+    ],
+    [
+     "い",
+     null
+    ]
+   ],
+   "kanji": [
+    "嫌"
+   ],
+   "pos": [
+    "adj-na",
+    "n"
+   ],
+   "gloss_en": [
+    "disliking; hating; detesting",
+    "tendency; smack (of); touch (of)",
+    "distinction; discrimination"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "8419098",
+    "ja": "どうして、女が嫌いなの？",
+    "ruby": [
+     [
+      "どう",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "女",
+      "おんな"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "嫌",
+      "きら"
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": "왜 여자가 싫은 거야?"
+   }
+  },
+  {
+   "id": "j1335640",
+   "word": "縦",
+   "reading": "たて",
+   "furigana": [
+    [
+     "縦",
+     "たて"
+    ]
+   ],
+   "kanji": [
+    "縦"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "the vertical; height",
+    "front-to-back; length",
+    "north-to-south"
+   ],
+   "waller": 5,
+   "example": null
+  },
+  {
+   "id": "j1577280",
+   "word": "暇",
+   "reading": "ひま",
+   "furigana": [
+    [
+     "暇",
+     "ひま"
+    ]
+   ],
+   "kanji": [
+    "暇"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "spare time; free time; leisure",
+    "time (it takes to do something); time required",
+    "time off; leave; vacation; holiday"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "11256194",
+    "ja": "暇なら読書でもしたらいいよ。",
+    "ruby": [
+     [
+      "暇",
+      "ひま"
+     ],
+     [
+      "なら",
+      null
+     ],
+     [
+      "読書",
+      "どくしょ"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "たら",
+      null
+     ],
+     [
+      "いい",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1607260",
+   "word": "履く",
+   "reading": "はく",
+   "furigana": [
+    [
+     "履",
+     "は"
+    ],
+    [
+     "く",
+     null
+    ]
+   ],
+   "kanji": [
+    "履"
+   ],
+   "pos": [
+    "v5k",
+    "vt"
+   ],
+   "gloss_en": [
+    "to put on (lower-body clothing, e.g. pants, skirt, footwear); to wear",
+    "to affix (a sword to one's hip)"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "11492638",
+    "ja": "トムはハイヒールを履く女の子が嫌いなんだ。",
+    "ruby": [
+     [
+      "トム",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "ハイ",
+      null
+     ],
+     [
+      "ヒール",
+      null
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "履",
+      "は"
+     ],
+     [
+      "く",
+      null
+     ],
+     [
+      "女の子",
+      "おんなのこ"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "嫌",
+      "きら"
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1301940",
+   "word": "傘",
+   "reading": "かさ",
+   "furigana": [
+    [
+     "傘",
+     "かさ"
+    ]
+   ],
+   "kanji": [
+    "傘"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "umbrella; parasol",
+    "something shaped like an umbrella or a conical hat; shade (of a lamp); mushroom cap; pileus"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "10171224",
+    "ja": "ところで、あの時なくした傘って見つかったの？",
+    "ruby": [
+     [
+      "ところ",
+      null
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "あの",
+      null
+     ],
+     [
+      "時",
+      "とき"
+     ],
+     [
+      "なくし",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "傘",
+      "かさ"
+     ],
+     [
+      "って",
+      null
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "つかっ",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": "그런데, 그때 잃어버린 우산은 찾았어?"
+   }
+  },
+  {
+   "id": "j1416830",
+   "word": "誰",
+   "reading": "だれ",
+   "furigana": [
+    [
+     "誰",
+     "だれ"
+    ]
+   ],
+   "kanji": [
+    "誰"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "gloss_en": [
+    "who"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "10736127",
+    "ja": "毎日、誰かの誕生日だよ。",
+    "ruby": [
+     [
+      "毎日",
+      "まいにち"
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "誰",
+      "だれ"
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "誕生",
+      "たんじょう"
+     ],
+     [
+      "日",
+      "ひ"
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": "매일 누군가의 생일이야."
+   }
+  },
+  {
+   "id": "j1260490",
+   "word": "鍵",
+   "reading": "かぎ",
+   "furigana": [
+    [
+     "鍵",
+     "かぎ"
+    ]
+   ],
+   "kanji": [
+    "鍵"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "key",
+    "lock",
+    "key (to a problem, success, etc.); clue"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "11574163",
+    "ja": "鍵はソファーの下にあったよ。",
+    "ruby": [
+     [
+      "鍵",
+      "かぎ"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "ソファー",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "下",
+      "した"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "あっ",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1476410",
+   "word": "箸",
+   "reading": "はし",
+   "furigana": [
+    [
+     "箸",
+     "はし"
+    ]
+   ],
+   "kanji": [
+    "箸"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "chopsticks"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "9696339",
+    "ja": "トムは箸で食べれないんだ。",
+    "ruby": [
+     [
+      "トム",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "箸",
+      "はし"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "食",
+      "た"
+     ],
+     [
+      "べれ",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1157070",
+   "word": "椅子",
+   "reading": "いす",
+   "furigana": [
+    [
+     "椅",
+     "い"
+    ],
+    [
+     "子",
+     "す"
+    ]
+   ],
+   "kanji": [
+    "椅",
+    "子"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "chair; seat; stool; bench",
+    "post; position; seat; office"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "202860",
+    "ja": "ちょっと椅子をずらしてくれない？",
+    "ruby": [
+     [
+      "ちょっと",
+      null
+     ],
+     [
+      "椅",
+      "い"
+     ],
+     [
+      "子",
+      "す"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "ずらし",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "くれ",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": "Could you move the chair a bit?",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1591900",
+   "word": "綺麗",
+   "reading": "きれい",
+   "furigana": [
+    [
+     "綺",
+     "き"
+    ],
+    [
+     "麗",
+     "れい"
+    ]
+   ],
+   "kanji": [
+    "綺",
+    "麗"
+   ],
+   "pos": [
+    "adj-na"
+   ],
+   "gloss_en": [
+    "pretty; lovely; beautiful; fair",
+    "clean; clear; pure; tidy",
+    "completely; entirely"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "9943146",
+    "ja": "カビリはすごく綺麗なんだよ。",
+    "ruby": [
+     [
+      "カ",
+      null
+     ],
+     [
+      "ビリ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "すごく",
+      null
+     ],
+     [
+      "綺",
+      "き"
+     ],
+     [
+      "麗",
+      "れい"
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1153520",
+   "word": "飴",
+   "reading": "あめ",
+   "furigana": [
+    [
+     "飴",
+     "あめ"
+    ]
+   ],
+   "kanji": [
+    "飴"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "(hard) candy; toffee",
+    "rice-sugar; sugar made from the starch of rice, potatoes, etc.",
+    "amber; yellowish-brown"
+   ],
+   "waller": 5,
+   "example": {
+    "tid": "11287496",
+    "ja": "ハッカ飴、一つどう？",
+    "ruby": [
+     [
+      "ハッカ",
+      null
+     ],
+     [
+      "飴",
+      "あめ"
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "一",
+      "ひと"
+     ],
+     [
+      "つ",
+      null
+     ],
+     [
+      "どう",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1463480",
+   "word": "賑やか",
+   "reading": "にぎやか",
+   "furigana": [
+    [
+     "賑",
+     "にぎ"
+    ],
+    [
+     "やか",
+     null
+    ]
+   ],
+   "kanji": [
+    "賑"
+   ],
+   "pos": [
+    "adj-na"
+   ],
+   "gloss_en": [
+    "bustling; busy; crowded; lively",
+    "lively (party, voices, etc.); loud; noisy; merry"
+   ],
+   "waller": 5,
+   "example": null
+  },
+  {
+   "id": "j1378520",
+   "word": "生きる",
+   "reading": "いきる",
+   "furigana": [
+    [
+     "生",
+     "い"
+    ],
+    [
+     "きる",
+     null
+    ]
+   ],
+   "kanji": [
+    "生"
+   ],
+   "pos": [
+    "v1",
+    "vi"
+   ],
+   "gloss_en": [
+    "to live; to exist",
+    "to make a living; to subsist",
+    "to be in effect; to be in use; to function"
+   ],
+   "waller": 4,
+   "example": {
+    "tid": "10206551",
+    "ja": "生きるためにはお金がいります。",
+    "ruby": [
+     [
+      "生",
+      "い"
+     ],
+     [
+      "きる",
+      null
+     ],
+     [
+      "ため",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "お",
+      null
+     ],
+     [
+      "金",
+      "かね"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "いり",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1004690",
+   "word": "この間",
+   "reading": "このあいだ",
+   "furigana": [
+    [
+     "この",
+     null
+    ],
+    [
+     "間",
+     "あいだ"
+    ]
+   ],
+   "kanji": [
+    "間"
+   ],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "the other day; lately; recently; during this period",
+    "meanwhile; in the meantime"
+   ],
+   "waller": 4,
+   "example": {
+    "tid": "10198644",
+    "ja": "あいつなら、この間みたよ。",
+    "ruby": [
+     [
+      "あいつ",
+      null
+     ],
+     [
+      "なら",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "この",
+      null
+     ],
+     [
+      "間",
+      "あいだ"
+     ],
+     [
+      "み",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1423650",
+   "word": "中学校",
+   "reading": "ちゅうがっこう",
+   "furigana": [
+    [
+     "中",
+     "ちゅう"
+    ],
+    [
+     "学",
+     "がっ"
+    ],
+    [
+     "校",
+     "こう"
+    ]
+   ],
+   "kanji": [
+    "中",
+    "学",
+    "校"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "junior high school; middle school; lower secondary school"
+   ],
+   "waller": 4,
+   "example": null
+  },
+  {
+   "id": "j1416700",
+   "word": "棚",
+   "reading": "たな",
+   "furigana": [
+    [
+     "棚",
+     "たな"
+    ]
+   ],
+   "kanji": [
+    "棚"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "shelf; ledge; rack",
+    "trellis"
+   ],
+   "waller": 4,
+   "example": {
+    "tid": "206635",
+    "ja": "その本を棚から下ろしなさい。",
+    "ruby": [
+     [
+      "その",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "棚",
+      "たな"
+     ],
+     [
+      "から",
+      null
+     ],
+     [
+      "下",
+      "お"
+     ],
+     [
+      "ろし",
+      null
+     ],
+     [
+      "なさい",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1612530",
+   "word": "一人一人",
+   "reading": "ひとりひとり",
+   "furigana": [
+    [
+     "一人",
+     "ひとり"
+    ],
+    [
+     "一人",
+     "ひとり"
+    ]
+   ],
+   "kanji": [
+    "一",
+    "人",
+    "一",
+    "人"
+   ],
+   "pos": [
+    "adv",
+    "n"
+   ],
+   "gloss_en": [
+    "each (person); individually; one by one; one at a time"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1412960",
+   "word": "大した",
+   "reading": "たいした",
+   "furigana": [
+    [
+     "大",
+     "たい"
+    ],
+    [
+     "した",
+     null
+    ]
+   ],
+   "kanji": [
+    "大"
+   ],
+   "pos": [
+    "adj-pn"
+   ],
+   "gloss_en": [
+    "considerable; great; important; significant"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "11064159",
+    "ja": "まあまあ。大したことないよ。",
+    "ruby": [
+     [
+      "まあまあ",
+      null
+     ],
+     [
+      "。",
+      null
+     ],
+     [
+      "大",
+      "たい"
+     ],
+     [
+      "した",
+      null
+     ],
+     [
+      "こと",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1469000",
+   "word": "年中",
+   "reading": "ねんじゅう",
+   "furigana": [
+    [
+     "年",
+     "ねん"
+    ],
+    [
+     "中",
+     "じゅう"
+    ]
+   ],
+   "kanji": [
+    "年",
+    "中"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "whole year; all year round; throughout the year",
+    "always; all the time; perpetually",
+    "during an era"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10100144",
+    "ja": "テニスは年中やってるよ。",
+    "ruby": [
+     [
+      "テニス",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "年",
+      "ねん"
+     ],
+     [
+      "中",
+      "じゅう"
+     ],
+     [
+      "やっ",
+      null
+     ],
+     [
+      "てる",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1315840",
+   "word": "時",
+   "reading": "とき",
+   "furigana": [
+    [
+     "時",
+     "とき"
+    ]
+   ],
+   "kanji": [
+    "時"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "time; hour; moment",
+    "occasion; case",
+    "chance; opportunity; season"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "2972243",
+    "ja": "時をつかまえろ！",
+    "ruby": [
+     [
+      "時",
+      "とき"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "つかまえろ",
+      null
+     ],
+     [
+      "！",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": "시간을 잡아라!"
+   }
+  },
+  {
+   "id": "j1378450",
+   "word": "生",
+   "reading": "なま",
+   "furigana": [
+    [
+     "生",
+     "なま"
+    ]
+   ],
+   "kanji": [
+    "生"
+   ],
+   "pos": [
+    "adj-no",
+    "n"
+   ],
+   "gloss_en": [
+    "raw; uncooked; fresh",
+    "natural; as it is; unedited; unprocessed",
+    "unprotected (sex); raw; bareback"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "225838",
+    "ja": "キャベツは生でも食べられる。",
+    "ruby": [
+     [
+      "キャベツ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "生",
+      "なま"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "食",
+      "た"
+     ],
+     [
+      "べ",
+      null
+     ],
+     [
+      "られる",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1368370",
+   "word": "人生",
+   "reading": "じんせい",
+   "furigana": [
+    [
+     "人",
+     "じん"
+    ],
+    [
+     "生",
+     "せい"
+    ]
+   ],
+   "kanji": [
+    "人",
+    "生"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "(one's) life"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10979928",
+    "ja": "それは人生のためになります！",
+    "ruby": [
+     [
+      "それ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "人",
+      "じん"
+     ],
+     [
+      "生",
+      "せい"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "ため",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "なり",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "！",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1378650",
+   "word": "生じる",
+   "reading": "しょうじる",
+   "furigana": [
+    [
+     "生",
+     "しょう"
+    ],
+    [
+     "じる",
+     null
+    ]
+   ],
+   "kanji": [
+    "生"
+   ],
+   "pos": [
+    "v1",
+    "vt"
+   ],
+   "gloss_en": [
+    "to produce; to yield; to cause",
+    "to result from; to arise; to be generated"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1468380",
+   "word": "年間",
+   "reading": "ねんかん",
+   "furigana": [
+    [
+     "年",
+     "ねん"
+    ],
+    [
+     "間",
+     "かん"
+    ]
+   ],
+   "kanji": [
+    "年",
+    "間"
+   ],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "(period of) a year",
+    "during the era (of)"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10313939",
+    "ja": "１５年間、先生をしてました。",
+    "ruby": [
+     [
+      "１５",
+      null
+     ],
+     [
+      "年",
+      "ねん"
+     ],
+     [
+      "間",
+      "かん"
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "先生",
+      "せんせい"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "まし",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1289140",
+   "word": "今後",
+   "reading": "こんご",
+   "furigana": [
+    [
+     "今",
+     "こん"
+    ],
+    [
+     "後",
+     "ご"
+    ]
+   ],
+   "kanji": [
+    "今",
+    "後"
+   ],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "from now on; hereafter"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "172420",
+    "ja": "今後気をつけなくてはなりません。",
+    "ruby": [
+     [
+      "今",
+      "こん"
+     ],
+     [
+      "後",
+      "ご"
+     ],
+     [
+      "気",
+      "き"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "つけ",
+      null
+     ],
+     [
+      "なく",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "なり",
+      null
+     ],
+     [
+      "ませ",
+      null
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "You must be careful from now on.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1206530",
+   "word": "学ぶ",
+   "reading": "まなぶ",
+   "furigana": [
+    [
+     "学",
+     "まな"
+    ],
+    [
+     "ぶ",
+     null
+    ]
+   ],
+   "kanji": [
+    "学"
+   ],
+   "pos": [
+    "v5b",
+    "vt"
+   ],
+   "gloss_en": [
+    "to learn; to study; to take lessons in"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "229183",
+    "ja": "いくつになっても学ぶことはある。",
+    "ruby": [
+     [
+      "いく",
+      null
+     ],
+     [
+      "つ",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "なっ",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "学",
+      "まな"
+     ],
+     [
+      "ぶ",
+      null
+     ],
+     [
+      "こと",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "ある",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "One is never too old to learn.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1423640",
+   "word": "中学",
+   "reading": "ちゅうがく",
+   "furigana": [
+    [
+     "中",
+     "ちゅう"
+    ],
+    [
+     "学",
+     "がく"
+    ]
+   ],
+   "kanji": [
+    "中",
+    "学"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "junior high school; middle school; lower secondary school"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1203800",
+   "word": "外出",
+   "reading": "がいしゅつ",
+   "furigana": [
+    [
+     "外",
+     "がい"
+    ],
+    [
+     "出",
+     "しゅつ"
+    ]
+   ],
+   "kanji": [
+    "外",
+    "出"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "going out; outing; leaving (one's home, office, etc.)"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "197683",
+    "ja": "ヒーターをつけたまま外出した。",
+    "ruby": [
+     [
+      "ヒーター",
+      null
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "つけ",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "まま",
+      null
+     ],
+     [
+      "外",
+      "がい"
+     ],
+     [
+      "出",
+      "しゅつ"
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "I went out with the heater on.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1203270",
+   "word": "外す",
+   "reading": "はずす",
+   "furigana": [
+    [
+     "外",
+     "はず"
+    ],
+    [
+     "す",
+     null
+    ]
+   ],
+   "kanji": [
+    "外"
+   ],
+   "pos": [
+    "v5s",
+    "vt"
+   ],
+   "gloss_en": [
+    "to remove; to take off; to detach; to unfasten",
+    "to drop (e.g. from a team); to remove (from a position); to exclude; to expel",
+    "to leave (e.g. one's seat); to go away from; to step out; to slip away"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1184370",
+   "word": "下り",
+   "reading": "くだり",
+   "furigana": [
+    [
+     "下",
+     "くだ"
+    ],
+    [
+     "り",
+     null
+    ]
+   ],
+   "kanji": [
+    "下"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "down-train; train heading toward the ending point of its route",
+    "down-slope; downward going",
+    "downbound (esp. away from Tokyo)"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1589580",
+   "word": "下ろす",
+   "reading": "おろす",
+   "furigana": [
+    [
+     "下",
+     "お"
+    ],
+    [
+     "ろす",
+     null
+    ]
+   ],
+   "kanji": [
+    "下"
+   ],
+   "pos": [
+    "v5s",
+    "vt"
+   ],
+   "gloss_en": [
+    "to take down; to bring down; to lower (a hand, flag, shutter, etc.); to drop (an anchor, curtain, etc.)",
+    "to drop off (a passenger); to let off; to unload (goods, a truck, etc.); to offload",
+    "to withdraw (money)"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "215733",
+    "ja": "じゃ下ろす。",
+    "ruby": [
+     [
+      "じゃ",
+      null
+     ],
+     [
+      "下",
+      "お"
+     ],
+     [
+      "ろす",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1367010",
+   "word": "人気",
+   "reading": "にんき",
+   "furigana": [
+    [
+     "人",
+     "にん"
+    ],
+    [
+     "気",
+     "き"
+    ]
+   ],
+   "kanji": [
+    "人",
+    "気"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "popularity; public favor",
+    "condition (e.g. market); tone; character; nature"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10491594",
+    "ja": "トムはとても人気があります。",
+    "ruby": [
+     [
+      "トム",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "とても",
+      null
+     ],
+     [
+      "人",
+      "にん"
+     ],
+     [
+      "気",
+      "き"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "あり",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1413330",
+   "word": "大気",
+   "reading": "たいき",
+   "furigana": [
+    [
+     "大",
+     "たい"
+    ],
+    [
+     "気",
+     "き"
+    ]
+   ],
+   "kanji": [
+    "大",
+    "気"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "atmosphere; air"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "3468845",
+    "ja": "月に大気はない。",
+    "ruby": [
+     [
+      "月",
+      "つき"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "大",
+      "たい"
+     ],
+     [
+      "気",
+      "き"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1221740",
+   "word": "気に入る",
+   "reading": "きにいる",
+   "furigana": [
+    [
+     "気",
+     "き"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "入",
+     "い"
+    ],
+    [
+     "る",
+     null
+    ]
+   ],
+   "kanji": [
+    "気",
+    "入"
+   ],
+   "pos": [
+    "exp",
+    "v5r"
+   ],
+   "gloss_en": [
+    "to like; to be pleased with; to be delighted with; to take a liking to"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j2083540",
+   "word": "小",
+   "reading": "しょう",
+   "furigana": [
+    [
+     "小",
+     "しょう"
+    ]
+   ],
+   "kanji": [
+    "小"
+   ],
+   "pos": [
+    "n",
+    "n-pref"
+   ],
+   "gloss_en": [
+    "smallness; small item",
+    "short month (i.e. having fewer than 31 days)",
+    "urine; piss; pee; urination"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "137762",
+    "ja": "大か、小か。",
+    "ruby": [
+     [
+      "大",
+      "だい"
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "小",
+      "しょう"
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "Large or small?",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1345140",
+   "word": "女子",
+   "reading": "じょし",
+   "furigana": [
+    [
+     "女",
+     "じょ"
+    ],
+    [
+     "子",
+     "し"
+    ]
+   ],
+   "kanji": [
+    "女",
+    "子"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "woman; girl"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "223858",
+    "ja": "このクラスには１５人の男子と２８人の女子がいる。",
+    "ruby": [
+     [
+      "この",
+      null
+     ],
+     [
+      "クラス",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "１５",
+      null
+     ],
+     [
+      "人",
+      "にん"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "男子",
+      "だんし"
+     ],
+     [
+      "と",
+      null
+     ],
+     [
+      "２８",
+      null
+     ],
+     [
+      "人",
+      "にん"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "女",
+      "じょ"
+     ],
+     [
+      "子",
+      "し"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "いる",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "This class consists of 15 boys and 28 girls.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1388300",
+   "word": "先日",
+   "reading": "せんじつ",
+   "furigana": [
+    [
+     "先",
+     "せん"
+    ],
+    [
+     "日",
+     "じつ"
+    ]
+   ],
+   "kanji": [
+    "先",
+    "日"
+   ],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "the other day; a few days ago"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10729055",
+    "ja": "これが先日お話しした車ですよ。",
+    "ruby": [
+     [
+      "これ",
+      null
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "先",
+      "せん"
+     ],
+     [
+      "日",
+      "じつ"
+     ],
+     [
+      "お",
+      null
+     ],
+     [
+      "話",
+      "はな"
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "車",
+      "くるま"
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1531680",
+   "word": "名人",
+   "reading": "めいじん",
+   "furigana": [
+    [
+     "名",
+     "めい"
+    ],
+    [
+     "人",
+     "じん"
+    ]
+   ],
+   "kanji": [
+    "名",
+    "人"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "master; expert",
+    "Meijin (professional title)",
+    "Meijin (highest title for male players in competitive karuta)"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1414790",
+   "word": "大半",
+   "reading": "たいはん",
+   "furigana": [
+    [
+     "大",
+     "たい"
+    ],
+    [
+     "半",
+     "はん"
+    ]
+   ],
+   "kanji": [
+    "大",
+    "半"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "majority; more than half; most (of)",
+    "mostly; largely; mainly; predominately"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1478780",
+   "word": "半ば",
+   "reading": "なかば",
+   "furigana": [
+    [
+     "半",
+     "なか"
+    ],
+    [
+     "ば",
+     null
+    ]
+   ],
+   "kanji": [
+    "半"
+   ],
+   "pos": [
+    "n",
+    "n-suf"
+   ],
+   "gloss_en": [
+    "middle; halfway; midway",
+    "half (of); one half",
+    "half (e.g. done, jokingly); partly; in part; partially"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1420070",
+   "word": "男子",
+   "reading": "だんし",
+   "furigana": [
+    [
+     "男",
+     "だん"
+    ],
+    [
+     "子",
+     "し"
+    ]
+   ],
+   "kanji": [
+    "男",
+    "子"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "boy",
+    "man; male"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "3596314",
+    "ja": "男子ってよく分かんないや。",
+    "ruby": [
+     [
+      "男",
+      "だん"
+     ],
+     [
+      "子",
+      "し"
+     ],
+     [
+      "って",
+      null
+     ],
+     [
+      "よく",
+      null
+     ],
+     [
+      "分",
+      "わ"
+     ],
+     [
+      "かん",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "や",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1420020",
+   "word": "男の人",
+   "reading": "おとこのひと",
+   "furigana": [
+    [
+     "男",
+     "おとこ"
+    ],
+    [
+     "の",
+     null
+    ],
+    [
+     "人",
+     "ひと"
+    ]
+   ],
+   "kanji": [
+    "男",
+    "人"
+   ],
+   "pos": [
+    "exp",
+    "n"
+   ],
+   "gloss_en": [
+    "man"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "1193956",
+    "ja": "男の人は何をしていますか。",
+    "ruby": [
+     [
+      "男",
+      "おとこ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "人",
+      "ひと"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "何",
+      "なん"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1443320",
+   "word": "電子",
+   "reading": "でんし",
+   "furigana": [
+    [
+     "電",
+     "でん"
+    ],
+    [
+     "子",
+     "し"
+    ]
+   ],
+   "kanji": [
+    "電",
+    "子"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "electron",
+    "electronic"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "124831",
+    "ja": "電子タイプライターはありますか。",
+    "ruby": [
+     [
+      "電",
+      "でん"
+     ],
+     [
+      "子",
+      "し"
+     ],
+     [
+      "タイプライター",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "あり",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "Do you have an electronic typewriter?",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1286370",
+   "word": "国語",
+   "reading": "こくご",
+   "furigana": [
+    [
+     "国",
+     "こく"
+    ],
+    [
+     "語",
+     "ご"
+    ]
+   ],
+   "kanji": [
+    "国",
+    "語"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "national language",
+    "Japanese language (esp. as a school subject in Japan)",
+    "one's native language; mother tongue"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "11795652",
+    "ja": "何か国語ができるの？",
+    "ruby": [
+     [
+      "何",
+      "なん"
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "国",
+      "こく"
+     ],
+     [
+      "語",
+      "ご"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "できる",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1270990",
+   "word": "語る",
+   "reading": "かたる",
+   "furigana": [
+    [
+     "語",
+     "かた"
+    ],
+    [
+     "る",
+     null
+    ]
+   ],
+   "kanji": [
+    "語"
+   ],
+   "pos": [
+    "v5r",
+    "vt"
+   ],
+   "gloss_en": [
+    "to talk about; to speak of; to tell; to narrate",
+    "to recite; to chant",
+    "to indicate; to show"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1592100",
+   "word": "食う",
+   "reading": "くう",
+   "furigana": [
+    [
+     "食",
+     "く"
+    ],
+    [
+     "う",
+     null
+    ]
+   ],
+   "kanji": [
+    "食"
+   ],
+   "pos": [
+    "v5u",
+    "vt"
+   ],
+   "gloss_en": [
+    "to eat",
+    "to live; to make a living; to survive",
+    "to bite; to sting (as insects do)"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "10314820",
+    "ja": "このエアコンは電気を食うな。",
+    "ruby": [
+     [
+      "この",
+      null
+     ],
+     [
+      "エアコン",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "電気",
+      "でんき"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "食",
+      "く"
+     ],
+     [
+      "う",
+      null
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1456420",
+   "word": "読書",
+   "reading": "どくしょ",
+   "furigana": [
+    [
+     "読",
+     "どく"
+    ],
+    [
+     "書",
+     "しょ"
+    ]
+   ],
+   "kanji": [
+    "読",
+    "書"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "reading (books)"
+   ],
+   "waller": 3,
+   "example": {
+    "tid": "154789",
+    "ja": "読書の暇がない。",
+    "ruby": [
+     [
+      "読",
+      "どく"
+     ],
+     [
+      "書",
+      "しょ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "暇",
+      "ひま"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "I have no leisure for reading.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1290810",
+   "word": "左右",
+   "reading": "さゆう",
+   "furigana": [
+    [
+     "左",
+     "さ"
+    ],
+    [
+     "右",
+     "ゆう"
+    ]
+   ],
+   "kanji": [
+    "左",
+    "右"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "left and right; right and left",
+    "(asserting) control; influence; domination",
+    "one's attendants; people accompanying one"
+   ],
+   "waller": 3,
+   "example": null
+  },
+  {
+   "id": "j1425240",
+   "word": "中年",
+   "reading": "ちゅうねん",
+   "furigana": [
+    [
+     "中",
+     "ちゅう"
+    ],
+    [
+     "年",
+     "ねん"
+    ]
+   ],
+   "kanji": [
+    "中",
+    "年"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "middle-age; middle age; midlife; one's middle years"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1463790",
+   "word": "日の出",
+   "reading": "ひので",
+   "furigana": [
+    [
+     "日",
+     "ひ"
+    ],
+    [
+     "の",
+     null
+    ],
+    [
+     "出",
+     "で"
+    ]
+   ],
+   "kanji": [
+    "日",
+    "出"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "sunrise"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "138119",
+    "ja": "日の出はまだです。",
+    "ruby": [
+     [
+      "日",
+      "ひ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "まだ",
+      null
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1338475",
+   "word": "お出かけ",
+   "reading": "おでかけ",
+   "furigana": [
+    [
+     "お",
+     null
+    ],
+    [
+     "出",
+     "で"
+    ],
+    [
+     "かけ",
+     null
+    ]
+   ],
+   "kanji": [
+    "出"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "about to start out; just about to leave or go out",
+    "outing; trip"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "229032",
+    "ja": "いつお出かけになりますか。",
+    "ruby": [
+     [
+      "いつ",
+      null
+     ],
+     [
+      "お",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "かけ",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "なり",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "When will you go out?",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1464110",
+   "word": "日時",
+   "reading": "にちじ",
+   "furigana": [
+    [
+     "日",
+     "にち"
+    ],
+    [
+     "時",
+     "じ"
+    ]
+   ],
+   "kanji": [
+    "日",
+    "時"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "date and time (of a meeting, departure, etc.)",
+    "days and hours"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1260100",
+   "word": "見本",
+   "reading": "みほん",
+   "furigana": [
+    [
+     "見",
+     "み"
+    ],
+    [
+     "本",
+     "ほん"
+    ]
+   ],
+   "kanji": [
+    "見",
+    "本"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "sample; specimen; pattern",
+    "model; example"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1259710",
+   "word": "見出し",
+   "reading": "みだし",
+   "furigana": [
+    [
+     "見",
+     "み"
+    ],
+    [
+     "出",
+     "だ"
+    ],
+    [
+     "し",
+     null
+    ]
+   ],
+   "kanji": [
+    "見",
+    "出"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "heading; headline; title; caption",
+    "index",
+    "headword"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1301340",
+   "word": "三日月",
+   "reading": "みかづき",
+   "furigana": [
+    [
+     "三",
+     "み"
+    ],
+    [
+     "日",
+     "か"
+    ],
+    [
+     "月",
+     "づき"
+    ]
+   ],
+   "kanji": [
+    "三",
+    "日",
+    "月"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "crescent moon; young moon"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1392910",
+   "word": "前後",
+   "reading": "ぜんご",
+   "furigana": [
+    [
+     "前",
+     "ぜん"
+    ],
+    [
+     "後",
+     "ご"
+    ]
+   ],
+   "kanji": [
+    "前",
+    "後"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "front and rear; front and back; before and behind; back and forth",
+    "before and after",
+    "around; about; approximately"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "192550",
+    "ja": "ランプが前後にゆれていた。",
+    "ruby": [
+     [
+      "ランプ",
+      null
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "前",
+      "ぜん"
+     ],
+     [
+      "後",
+      "ご"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "ゆれ",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1609130",
+   "word": "生き生き",
+   "reading": "いきいき",
+   "furigana": [
+    [
+     "生",
+     "い"
+    ],
+    [
+     "き",
+     null
+    ],
+    [
+     "生",
+     "い"
+    ],
+    [
+     "き",
+     null
+    ]
+   ],
+   "kanji": [
+    "生",
+    "生"
+   ],
+   "pos": [
+    "adv",
+    "adv-to",
+    "vs"
+   ],
+   "gloss_en": [
+    "in a lively way; vividly; freshly; animatedly"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1379370",
+   "word": "生長",
+   "reading": "せいちょう",
+   "furigana": [
+    [
+     "生",
+     "せい"
+    ],
+    [
+     "長",
+     "ちょう"
+    ]
+   ],
+   "kanji": [
+    "生",
+    "長"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "growth (of a plant)"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1379410",
+   "word": "生年月日",
+   "reading": "せいねんがっぴ",
+   "furigana": [
+    [
+     "生",
+     "せい"
+    ],
+    [
+     "年",
+     "ねん"
+    ],
+    [
+     "月",
+     "がっ"
+    ],
+    [
+     "日",
+     "ぴ"
+    ]
+   ],
+   "kanji": [
+    "生",
+    "年",
+    "月",
+    "日"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "birth date; date of birth; DOB"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1378490",
+   "word": "生える",
+   "reading": "はえる",
+   "furigana": [
+    [
+     "生",
+     "は"
+    ],
+    [
+     "える",
+     null
+    ]
+   ],
+   "kanji": [
+    "生"
+   ],
+   "pos": [
+    "v1",
+    "vi"
+   ],
+   "gloss_en": [
+    "to grow; to spring up; to sprout",
+    "to cut (teeth)"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1423680",
+   "word": "中間",
+   "reading": "ちゅうかん",
+   "furigana": [
+    [
+     "中",
+     "ちゅう"
+    ],
+    [
+     "間",
+     "かん"
+    ]
+   ],
+   "kanji": [
+    "中",
+    "間"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "middle; midway; halfway; centre",
+    "middle position; moderate position; neutral position; middle-of-the-road position",
+    "interim; intermediary; intermediate; midterm"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "10302010",
+    "ja": "中間テストはいつなの？",
+    "ruby": [
+     [
+      "中",
+      "ちゅう"
+     ],
+     [
+      "間",
+      "かん"
+     ],
+     [
+      "テスト",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "いつ",
+      null
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1006880",
+   "word": "その上",
+   "reading": "そのうえ",
+   "furigana": [
+    [
+     "その",
+     null
+    ],
+    [
+     "上",
+     "うえ"
+    ]
+   ],
+   "kanji": [
+    "上"
+   ],
+   "pos": [
+    "conj",
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "in addition; furthermore",
+    "above (which); on top of (which)"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1339910",
+   "word": "出入り",
+   "reading": "でいり",
+   "furigana": [
+    [
+     "出",
+     "で"
+    ],
+    [
+     "入",
+     "い"
+    ],
+    [
+     "り",
+     null
+    ]
+   ],
+   "kanji": [
+    "出",
+    "入"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "going in and out; entering and exiting",
+    "visiting regularly; frequenting; having regular dealings with",
+    "income and expenditure; incomings and outgoings"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1463800",
+   "word": "日の入り",
+   "reading": "ひのいり",
+   "furigana": [
+    [
+     "日",
+     "ひ"
+    ],
+    [
+     "の",
+     null
+    ],
+    [
+     "入",
+     "い"
+    ],
+    [
+     "り",
+     null
+    ]
+   ],
+   "kanji": [
+    "日",
+    "入"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "sunset"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "11903884",
+    "ja": "今日の日の入りって、いつ？",
+    "ruby": [
+     [
+      "今日",
+      "きょう"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "日",
+      "ひ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "入",
+      "い"
+     ],
+     [
+      "り",
+      null
+     ],
+     [
+      "って",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "いつ",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1207030",
+   "word": "学年",
+   "reading": "がくねん",
+   "furigana": [
+    [
+     "学",
+     "がく"
+    ],
+    [
+     "年",
+     "ねん"
+    ]
+   ],
+   "kanji": [
+    "学",
+    "年"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "academic year; school year",
+    "year in school; grade in school"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1259440",
+   "word": "見学",
+   "reading": "けんがく",
+   "furigana": [
+    [
+     "見",
+     "けん"
+    ],
+    [
+     "学",
+     "がく"
+    ]
+   ],
+   "kanji": [
+    "見",
+    "学"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vt",
+    "vi"
+   ],
+   "gloss_en": [
+    "inspection; study by observation; field trip; tour",
+    "sitting out (e.g. PE class)"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "234819",
+    "ja": "ＮＨＫはいつでも見学できます。",
+    "ruby": [
+     [
+      "ＮＨＫ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "いつ",
+      null
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "見",
+      "けん"
+     ],
+     [
+      "学",
+      "がく"
+     ],
+     [
+      "でき",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1352710",
+   "word": "上下",
+   "reading": "じょうげ",
+   "furigana": [
+    [
+     "上",
+     "じょう"
+    ],
+    [
+     "下",
+     "げ"
+    ]
+   ],
+   "kanji": [
+    "上",
+    "下"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "top and bottom; high and low; above and below; upper and lower ends",
+    "going up and down; rising and falling; fluctuating",
+    "going and coming back"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1259370",
+   "word": "見下ろす",
+   "reading": "みおろす",
+   "furigana": [
+    [
+     "見",
+     "み"
+    ],
+    [
+     "下",
+     "お"
+    ],
+    [
+     "ろす",
+     null
+    ]
+   ],
+   "kanji": [
+    "見",
+    "下"
+   ],
+   "pos": [
+    "v5s",
+    "vt"
+   ],
+   "gloss_en": [
+    "to overlook; to command a view of; to look down on",
+    "to despise; to look down on"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "175195",
+    "ja": "見下ろすと、たくさんのビルが見えた。",
+    "ruby": [
+     [
+      "見",
+      "み"
+     ],
+     [
+      "下",
+      "お"
+     ],
+     [
+      "ろす",
+      null
+     ],
+     [
+      "と",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "たくさん",
+      null
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "ビル",
+      null
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "え",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1548200",
+   "word": "来日",
+   "reading": "らいにち",
+   "furigana": [
+    [
+     "来",
+     "らい"
+    ],
+    [
+     "日",
+     "にち"
+    ]
+   ],
+   "kanji": [
+    "来",
+    "日"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "coming to Japan; visit to Japan; arrival in Japan"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "196088",
+    "ja": "ボブがいつ来日したか分からない。",
+    "ruby": [
+     [
+      "ボブ",
+      null
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "いつ",
+      null
+     ],
+     [
+      "来",
+      "らい"
+     ],
+     [
+      "日",
+      "にち"
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "分",
+      "わ"
+     ],
+     [
+      "から",
+      null
+     ],
+     [
+      "ない",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "I don't know when Bob came to Japan.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1340600",
+   "word": "出来上がり",
+   "reading": "できあがり",
+   "furigana": [
+    [
+     "出",
+     "で"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "上",
+     "あ"
+    ],
+    [
+     "がり",
+     null
+    ]
+   ],
+   "kanji": [
+    "出",
+    "来",
+    "上"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "completion; finish",
+    "workmanship; result; outcome"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1347880",
+   "word": "小学生",
+   "reading": "しょうがくせい",
+   "furigana": [
+    [
+     "小",
+     "しょう"
+    ],
+    [
+     "学",
+     "がく"
+    ],
+    [
+     "生",
+     "せい"
+    ]
+   ],
+   "kanji": [
+    "小",
+    "学",
+    "生"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "elementary school student; primary school student; grade school student"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "10574502",
+    "ja": "この本は、小学生の時に読んだよ。",
+    "ruby": [
+     [
+      "この",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "小",
+      "しょう"
+     ],
+     [
+      "学",
+      "がく"
+     ],
+     [
+      "生",
+      "せい"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "時",
+      "とき"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "読",
+      "よ"
+     ],
+     [
+      "ん",
+      null
+     ],
+     [
+      "だ",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1414110",
+   "word": "大小",
+   "reading": "だいしょう",
+   "furigana": [
+    [
+     "大",
+     "だい"
+    ],
+    [
+     "小",
+     "しょう"
+    ]
+   ],
+   "kanji": [
+    "大",
+    "小"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "size; dimension; magnitude",
+    "large and small (sizes); various sizes",
+    "daishō (matched pair of long and short swords)"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1600920",
+   "word": "話し中",
+   "reading": "はなしちゅう",
+   "furigana": [
+    [
+     "話",
+     "はな"
+    ],
+    [
+     "し",
+     null
+    ],
+    [
+     "中",
+     "ちゅう"
+    ]
+   ],
+   "kanji": [
+    "話",
+    "中"
+   ],
+   "pos": [
+    "adj-no"
+   ],
+   "gloss_en": [
+    "busy (phone)",
+    "in talks; discussion underway"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "158811",
+    "ja": "メアリーに電話したけど話し中だった。",
+    "ruby": [
+     [
+      "メアリー",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "電話",
+      "でんわ"
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "けど",
+      null
+     ],
+     [
+      "話",
+      "はな"
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "中",
+      "ちゅう"
+     ],
+     [
+      "だっ",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": "매리에게 전화했는데 통화중이었어."
+   }
+  },
+  {
+   "id": "j1344980",
+   "word": "女の人",
+   "reading": "おんなのひと",
+   "furigana": [
+    [
+     "女",
+     "おんな"
+    ],
+    [
+     "の",
+     null
+    ],
+    [
+     "人",
+     "ひと"
+    ]
+   ],
+   "kanji": [
+    "女",
+    "人"
+   ],
+   "pos": [
+    "exp",
+    "n"
+   ],
+   "gloss_en": [
+    "woman"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "172888",
+    "ja": "今、女の人が１人入っていきましたよ。",
+    "ruby": [
+     [
+      "今",
+      "いま"
+     ],
+     [
+      "、",
+      null
+     ],
+     [
+      "女",
+      "おんな"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "人",
+      "ひと"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "１人",
+      "ひとり"
+     ],
+     [
+      "入",
+      "はい"
+     ],
+     [
+      "っ",
+      null
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "いき",
+      null
+     ],
+     [
+      "まし",
+      null
+     ],
+     [
+      "た",
+      null
+     ],
+     [
+      "よ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "A woman is going into it now.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1430040",
+   "word": "長女",
+   "reading": "ちょうじょ",
+   "furigana": [
+    [
+     "長",
+     "ちょう"
+    ],
+    [
+     "女",
+     "じょ"
+    ]
+   ],
+   "kanji": [
+    "長",
+    "女"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "eldest daughter; first-born daughter"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "192384",
+    "ja": "ルミは長女です。",
+    "ruby": [
+     [
+      "ルミ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "長",
+      "ちょう"
+     ],
+     [
+      "女",
+      "じょ"
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1185370",
+   "word": "下書き",
+   "reading": "したがき",
+   "furigana": [
+    [
+     "下",
+     "した"
+    ],
+    [
+     "書",
+     "が"
+    ],
+    [
+     "き",
+     null
+    ]
+   ],
+   "kanji": [
+    "下",
+    "書"
+   ],
+   "pos": [
+    "n",
+    "vs"
+   ],
+   "gloss_en": [
+    "draft; rough copy"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1002280",
+   "word": "お先に",
+   "reading": "おさきに",
+   "furigana": [
+    [
+     "お",
+     null
+    ],
+    [
+     "先",
+     "さき"
+    ],
+    [
+     "に",
+     null
+    ]
+   ],
+   "kanji": [
+    "先"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "gloss_en": [
+    "before; previously",
+    "ahead",
+    "pardon me for leaving (before you)"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "226990",
+    "ja": "お先にどうぞ。",
+    "ruby": [
+     [
+      "お",
+      null
+     ],
+     [
+      "先",
+      "さき"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "どうぞ",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "After you.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1596200",
+   "word": "先々月",
+   "reading": "せんせんげつ",
+   "furigana": [
+    [
+     "先",
+     "せん"
+    ],
+    [
+     "々",
+     "せん"
+    ],
+    [
+     "月",
+     "げつ"
+    ]
+   ],
+   "kanji": [
+    "先",
+    "月"
+   ],
+   "pos": [
+    "n",
+    "adv"
+   ],
+   "gloss_en": [
+    "month before last"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1372010",
+   "word": "水分",
+   "reading": "すいぶん",
+   "furigana": [
+    [
+     "水",
+     "すい"
+    ],
+    [
+     "分",
+     "ぶん"
+    ]
+   ],
+   "kanji": [
+    "水",
+    "分"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "water; liquid; fluid; moisture"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1185510",
+   "word": "下水",
+   "reading": "げすい",
+   "furigana": [
+    [
+     "下",
+     "げ"
+    ],
+    [
+     "水",
+     "すい"
+    ]
+   ],
+   "kanji": [
+    "下",
+    "水"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "drainage; ditch; gutter; sewerage",
+    "sewage; black water"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1430080",
+   "word": "長男",
+   "reading": "ちょうなん",
+   "furigana": [
+    [
+     "長",
+     "ちょう"
+    ],
+    [
+     "男",
+     "なん"
+    ]
+   ],
+   "kanji": [
+    "長",
+    "男"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "eldest son (may be the only son); first-born son"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "9314362",
+    "ja": "ご長男はおいくつですか？",
+    "ruby": [
+     [
+      "ご",
+      null
+     ],
+     [
+      "長",
+      "ちょう"
+     ],
+     [
+      "男",
+      "なん"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "お",
+      null
+     ],
+     [
+      "いく",
+      null
+     ],
+     [
+      "つ",
+      null
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "？",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1447910",
+   "word": "東西",
+   "reading": "とうざい",
+   "furigana": [
+    [
+     "東",
+     "とう"
+    ],
+    [
+     "西",
+     "ざい"
+    ]
+   ],
+   "kanji": [
+    "東",
+    "西"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "east and west",
+    "Orient and Occident; East and West",
+    "ladies and gentlemen!; your attention, please!; roll-up, roll-up"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1415090",
+   "word": "大木",
+   "reading": "たいぼく",
+   "furigana": [
+    [
+     "大",
+     "たい"
+    ],
+    [
+     "木",
+     "ぼく"
+    ]
+   ],
+   "kanji": [
+    "大",
+    "木"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "large tree"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "9734924",
+    "ja": "イチョウは大木です。",
+    "ruby": [
+     [
+      "イチョウ",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "大",
+      "たい"
+     ],
+     [
+      "木",
+      "ぼく"
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1185170",
+   "word": "下車",
+   "reading": "げしゃ",
+   "furigana": [
+    [
+     "下",
+     "げ"
+    ],
+    [
+     "車",
+     "しゃ"
+    ]
+   ],
+   "kanji": [
+    "下",
+    "車"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "alighting (from a train, bus, etc.); getting off; getting out (of a car)"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1189310",
+   "word": "何分",
+   "reading": "なにぶん",
+   "furigana": [
+    [
+     "何",
+     "なに"
+    ],
+    [
+     "分",
+     "ぶん"
+    ]
+   ],
+   "kanji": [
+    "何",
+    "分"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "some; any; (a) little; of some kind",
+    "please",
+    "anyway; anyhow; at any rate; after all"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "198117",
+    "ja": "バスは何分おきに出ていますか。",
+    "ruby": [
+     [
+      "バス",
+      null
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "何",
+      "なに"
+     ],
+     [
+      "分",
+      "ぶん"
+     ],
+     [
+      "おき",
+      null
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "ます",
+      null
+     ],
+     [
+      "か",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1599580",
+   "word": "何々",
+   "reading": "なになに",
+   "furigana": [
+    [
+     "何",
+     "なに"
+    ],
+    [
+     "々",
+     "なに"
+    ]
+   ],
+   "kanji": [
+    "何"
+   ],
+   "pos": [
+    "pn"
+   ],
+   "gloss_en": [
+    "what",
+    "so-and-so; such and such; something (or other)",
+    "what?; wait; hang on"
+   ],
+   "waller": 2,
+   "example": null
+  },
+  {
+   "id": "j1460600",
+   "word": "南北",
+   "reading": "なんぼく",
+   "furigana": [
+    [
+     "南",
+     "なん"
+    ],
+    [
+     "北",
+     "ぼく"
+    ]
+   ],
+   "kanji": [
+    "南",
+    "北"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "north and south; north to south",
+    "South Korea and North Korea"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "122409",
+    "ja": "日本は南北に長い国です。",
+    "ruby": [
+     [
+      "日本",
+      "にほん"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "南",
+      "なん"
+     ],
+     [
+      "北",
+      "ぼく"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "長",
+      "なが"
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "国",
+      "くに"
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": "Japan is a very long country from north to south.",
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1193910",
+   "word": "火山",
+   "reading": "かざん",
+   "furigana": [
+    [
+     "火",
+     "か"
+    ],
+    [
+     "山",
+     "ざん"
+    ]
+   ],
+   "kanji": [
+    "火",
+    "山"
+   ],
+   "pos": [
+    "n",
+    "adj-no"
+   ],
+   "gloss_en": [
+    "volcano"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "10561189",
+    "ja": "火山を見てみたい。",
+    "ruby": [
+     [
+      "火",
+      "か"
+     ],
+     [
+      "山",
+      "ざん"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "て",
+      null
+     ],
+     [
+      "み",
+      null
+     ],
+     [
+      "たい",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1161830",
+   "word": "一休み",
+   "reading": "ひとやすみ",
+   "furigana": [
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "休",
+     "やす"
+    ],
+    [
+     "み",
+     null
+    ]
+   ],
+   "kanji": [
+    "一",
+    "休"
+   ],
+   "pos": [
+    "n",
+    "vs",
+    "vi"
+   ],
+   "gloss_en": [
+    "(short) rest; breather; break"
+   ],
+   "waller": 2,
+   "example": {
+    "tid": "224585",
+    "ja": "ここで一休みしたいものです。",
+    "ruby": [
+     [
+      "ここ",
+      null
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "一",
+      "ひと"
+     ],
+     [
+      "休",
+      "やす"
+     ],
+     [
+      "み",
+      null
+     ],
+     [
+      "し",
+      null
+     ],
+     [
+      "たい",
+      null
+     ],
+     [
+      "もの",
+      null
+     ],
+     [
+      "です",
+      null
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "en": null,
+    "ko_tatoeba": null
+   }
+  },
+  {
+   "id": "j1497690",
+   "word": "父母",
+   "reading": "ふぼ",
+   "furigana": [
+    [
+     "父",
+     "ふ"
+    ],
+    [
+     "母",
+     "ぼ"
+    ]
+   ],
+   "kanji": [
+    "父",
+    "母"
+   ],
+   "pos": [
+    "n"
+   ],
+   "gloss_en": [
+    "father and mother; parents"
+   ],
+   "waller": 2,
+   "example": null
   }
  ]
 }

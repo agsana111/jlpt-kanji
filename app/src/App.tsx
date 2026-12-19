@@ -18,6 +18,47 @@ import { UpdateBanner } from "./components/UpdateBanner";
 import { breakState } from "./insights";
 import type { BreakPlan } from "./types";
 
+/** Deck of a study record whose card is no longer shown (a hidden variant like 見せる next to 見る). */
+const HIDDEN_DECK = "hidden";
+
+/**
+ * Point every study record at the deck its card is in now. Cards can move (실전 words that became
+ * JLPT deck cards) or be hidden (2026-12-19 variant clean-up); the record itself (schedule, history)
+ * is kept untouched, so a card that comes back later picks up where it was. Saved records are
+ * updated too, because the reminder in sw.ts counts due cards by this field.
+ */
+async function syncProgressDecks(progress: Map<string, Progress>, decks: Record<string, DeckData>) {
+  const where = new Map<string, string>();
+  for (const d of Object.values(decks)) for (const c of d.cards) where.set(c.id, d.id);
+  const moved: Progress[] = [];
+  for (const p of progress.values()) {
+    const deck = where.get(p.id) ?? HIDDEN_DECK;
+    if (p.deck !== deck) {
+      p.deck = deck;
+      moved.push(p);
+    }
+  }
+  await Promise.all(moved.map((p) => db.putProgress(p)));
+}
+
+/** Drop cards that are no longer in the session's deck from a saved session; null if it can't go on. */
+function fitSessionToDeck(s: Session, decks: Record<string, DeckData>): Session | null {
+  const deck = decks[s.deck];
+  if (!deck) return null;
+  const ok = new Set(deck.cards.map((c) => c.id));
+  const all = [s.queue, s.batchNew, s.pending, s.retry, s.seen].flat();
+  if (all.every((id) => ok.has(id))) return s;
+  const keep = (a: string[]) => a.filter((id) => ok.has(id));
+  const queue = keep(s.queue);
+  const pos = s.pos - s.queue.slice(0, s.pos).filter((id) => !ok.has(id)).length;
+  if (pos >= queue.length) return null;
+  const sameCard = queue[pos] === s.queue[s.pos];
+  return {
+    ...s, queue, pos, revealed: sameCard && s.revealed,
+    batchNew: keep(s.batchNew), pending: keep(s.pending), retry: keep(s.retry), seen: keep(s.seen),
+  };
+}
+
 export type Screen = "home" | "study" | "report" | "settings" | "search" | "freetest" | "leech" | "kanji" | "practice";
 
 export interface AppData {
@@ -60,6 +101,7 @@ export default function App() {
           decks[d.id] = await fetch(`data/${d.id}.json`).then((r) => r.json());
         }
         const progress = new Map((await db.allProgress()).map((p) => [p.id, p]));
+        await syncProgressDecks(progress, decks);
         const deckStates = await db.getDeckStates(index.map((d) => d.id));
         const settings = await db.getSettings();
         const lastBackup = (await db.getMeta<string>("lastBackup")) ?? null;
@@ -67,9 +109,11 @@ export default function App() {
         const breakPlan = (await db.getMeta<BreakPlan | null>("breakPlan")) ?? null;
         setData({ index, decks, progress, deckStates, settings, lastBackup, memos, breakPlan });
         const s = await db.getSession();
-        if (s && s.day === dayKey() && s.phase !== "report") {
-          sessionRef.current = s;
-          setSession(s);
+        const live = s && s.day === dayKey() && s.phase !== "report" ? fitSessionToDeck(s, decks) : null;
+        if (live) {
+          sessionRef.current = live;
+          setSession(live);
+          if (live !== s) await db.saveSession(live);
         } else if (s) await db.saveSession(null);
       } catch (e) {
         setError(String(e));
